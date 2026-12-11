@@ -43,7 +43,7 @@ export default function Privacy() {
             <h2>This website</h2>
             <ul>
               <li>If you join the beta, we keep your email, the page you signed up on, and your country, to send you the download and launch news. You can ask us to delete it at any time.</li>
-              <li>We do not use advertising cookies.</li>
+              <li>We count visits with Vercel Web Analytics, which sets no cookies and doesn&rsquo;t identify you. We do not use advertising cookies.</li>
             </ul>
             <h2>Contact</h2>
             <p>

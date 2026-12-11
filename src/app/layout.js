@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/next';
 import Nav from '@/components/layout/nav';
 import Footer from '@/components/layout/footer';
 import { SITE } from '@/lib/site';
@@ -40,6 +41,7 @@ export default function RootLayout({ children }) {
         <Nav />
         <main>{children}</main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );

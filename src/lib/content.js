@@ -74,7 +74,7 @@ function render(content) {
   renderer.link = function ({ href, title, tokens }) {
     const text = this.parser.parseInline(tokens);
     const t = title ? ` title="${title}"` : '';
-    const external = /^https?:\/\//.test(href) && !href.includes('tryabble.com');
+    const external = /^https?:\/\//.test(href) && !href.includes('abble.si');
     return external ? `<a href="${href}"${t} target="_blank" rel="noopener">${text}</a>` : `<a href="${href}"${t}>${text}</a>`;
   };
   renderer.table = function (token) {

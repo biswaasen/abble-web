@@ -1,4 +1,4 @@
-# tryabble.com
+# abble.si
 
 The website for abble, the fastest way to talk to your AI agents, all from the fn key on your Mac.
 

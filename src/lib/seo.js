@@ -32,7 +32,7 @@ export function siteJsonLd() {
         '@id': `${SITE.url}/#website`,
         url: SITE.url,
         name: SITE.name,
-        alternateName: ['abble for Mac', 'tryabble'],
+        alternateName: ['abble for Mac'],
         publisher: { '@id': `${SITE.url}/#organization` },
         inLanguage: 'en',
       },

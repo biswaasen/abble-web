@@ -30,7 +30,7 @@ export function ogImage({ kicker, title, cluster = 'rivals' }) {
                 {kicker.toLowerCase()}
               </span>
             )}
-            <span style={{ marginLeft: 'auto', fontSize: 22, color: '#86868b' }}>tryabble.com</span>
+            <span style={{ marginLeft: 'auto', fontSize: 22, color: '#86868b' }}>abble.si</span>
           </div>
           <div style={{ display: 'flex', fontSize: size, fontWeight: 700, lineHeight: 1.06, letterSpacing: -2 }}>{title}</div>
         </div>

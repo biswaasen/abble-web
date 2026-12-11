@@ -3,7 +3,7 @@ import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'Privacy at abble',
-  description: 'What abble and tryabble.com collect, where your voice goes, and what we never do with it. In plain words.',
+  description: 'What abble and abble.si collect, where your voice goes, and what we never do with it. In plain words.',
   path: '/privacy',
 });
 

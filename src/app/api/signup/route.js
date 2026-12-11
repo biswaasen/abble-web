@@ -15,7 +15,7 @@ export async function POST(req) {
   const url = process.env.SHEET_WEBHOOK_URL;
   const secret = process.env.SHEET_SECRET;
   if (!url || !secret) {
-    return NextResponse.json({ ok: false, error: 'Sign-ups open soon. Email hello@tryabble.com to get on the list.' }, { status: 503 });
+    return NextResponse.json({ ok: false, error: 'Sign-ups open soon. Email hello@abble.si to get on the list.' }, { status: 503 });
   }
 
   const row = {

@@ -1,8 +1,8 @@
 export const SITE = {
   name: 'abble',
-  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://tryabble.com').replace(/\/$/, ''),
-  email: 'hello@tryabble.com',
-  support: 'support@tryabble.com',
+  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://abble.si').replace(/\/$/, ''),
+  email: 'hello@abble.si',
+  support: 'support@abble.si',
   description:
     "abble is the fastest way to talk to your AI agents, all from the fn key: hold it to dictate into any app, press it twice to record a meeting with no bot in the call, and answer Claude Code's questions, commands and plans from your Mac's notch.",
   founder: 'Biswa',

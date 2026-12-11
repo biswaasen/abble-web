@@ -1,11 +1,18 @@
 const nextConfig = {
-  reactStrictMode: true,
   poweredByHeader: false,
-  agentRules: false,
   async redirects() {
+    return [{ source: '/waitlist', destination: '/download', permanent: true }];
+  },
+  async headers() {
     return [
-      { source: '/story', destination: '/', permanent: false },
-      { source: '/form', destination: '/waitlist', permanent: false },
+      {
+        source: '/(.*)',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+        ],
+      },
     ];
   },
 };

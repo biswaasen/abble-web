@@ -42,7 +42,7 @@ export default function Privacy() {
             </ul>
             <h2>This website</h2>
             <ul>
-              <li>If you sign up for early access, we keep your email, the page you signed up on, and your country, to send you the download and launch news. You can ask us to delete it at any time.</li>
+              <li>If you join the beta, we keep your email, the page you signed up on, and your country, to send you the download and launch news. You can ask us to delete it at any time.</li>
               <li>We do not use advertising cookies.</li>
             </ul>
             <h2>Contact</h2>

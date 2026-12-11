@@ -3,7 +3,7 @@ import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
-  title: 'Download abble for Mac: Get Early Access',
+  title: 'Download abble for Mac: Join the Beta',
   description: `abble's private beta opens on ${SITE.betaDate} and it launches on ${SITE.launchDate}. Leave your email to get the download. Needs ${SITE.requirements}.`,
   path: '/download',
 });
@@ -26,7 +26,7 @@ export default function Download() {
             the private beta opens on {SITE.betaDate.toLowerCase()}, and abble launches for everyone on {SITE.launchDate.toLowerCase()}. leave your
             email and we&rsquo;ll send you the download.
           </p>
-          <Signup source="download" cta="get the download" />
+          <Signup source="download" cta="join the beta" />
           <p className="fineprint">Needs {SITE.requirements}. One email when it&rsquo;s ready, nothing else.</p>
         </div>
       </section>

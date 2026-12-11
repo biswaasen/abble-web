@@ -9,6 +9,7 @@ const COLS = [
       ['/#dictation', 'Dictation'],
       ['/#meetings', 'Meetings'],
       ['/pricing', 'Pricing'],
+      ['/teams', 'Teams'],
       ['/download', 'Download'],
     ],
   },
@@ -54,7 +55,7 @@ export default function Footer() {
             <img src="/mascot96.png" alt="" width="32" height="32" />
             abble
           </Link>
-          <p className="foot-line">the fastest way to talk to your <em>agents</em>.</p>
+          <p className="foot-line">talk to <em>Claude Code</em>.<br /> type less everywhere else.</p>
         </div>
         <nav className="foot-cols" aria-label="Footer">
           {COLS.map((c) => (

@@ -35,7 +35,7 @@ export default function Plans() {
                   {p.points.map((pt) => <li key={pt}>{pt}</li>)}
                 </ul>
                 <Link href="/download" className="gbtn">
-                  <AppleMark size={20} />Download now
+                  <AppleMark size={20} />join the beta
                 </Link>
               </div>
             </div>

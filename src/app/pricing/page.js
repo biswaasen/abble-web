@@ -34,7 +34,7 @@ const FAQS = [
   },
   {
     q: 'Do you have team plans?',
-    a: `Not yet. If you want abble for a team, email ${SITE.email} and tell us how many people.`,
+    a: `Not a separate plan yet: each person uses Pro, and we set up your seats and billing with you. See abble for teams at ${SITE.url}/teams, or email ${SITE.email} and tell us how many people.`,
   },
 ];
 
@@ -51,7 +51,7 @@ export default function Pricing() {
       <section className="page-hero">
         <div className="wrap">
           <h1 className="sh">talk all you like. pay <em>{money(PRICING.pro.monthly)}</em>.</h1>
-          <p className="ss">free to start. pro costs about a quarter of wispr flow&rsquo;s price, and the speech to text runs on your own mac.</p>
+          <p className="ss">free to start. the speech to text runs on your own mac, so it works offline.</p>
         </div>
       </section>
 
@@ -106,7 +106,7 @@ export default function Pricing() {
             </table>
           </div>
           <p className="note">
-            {RIVALS.map((r) => `${r.name}: ${r.source}, checked ${r.checked}.`).join(' ')} Prices in US dollars before tax.
+            {RIVALS.map((r) => `${r.name}: ${r.source}, checked ${r.checked}.`).join(' ')} Prices in US dollars before tax; local prices differ by country.
           </p>
         </div>
       </section>

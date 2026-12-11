@@ -55,12 +55,14 @@ function files(kind) {
   return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.md')) : [];
 }
 
+const live = (p) => !p.draft && p.date <= new Date().toISOString().slice(0, 10);
+
 const newestFirst = (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
 
 export function getAll(kind) {
   return files(kind)
     .map((f) => load(kind, f))
-    .filter((p) => !p.draft)
+    .filter(live)
     .map(({ content, ...p }) => p)
     .sort(newestFirst);
 }
@@ -86,7 +88,7 @@ function render(content) {
 export function getOne(kind, slug) {
   const post = files(kind)
     .map((f) => load(kind, f))
-    .find((p) => p.slug === slug && !p.draft);
+    .find((p) => p.slug === slug && live(p));
   if (!post) return null;
   const { content, ...rest } = post;
   return { ...rest, html: render(content) };
@@ -96,7 +98,7 @@ export const pathOf = (p) => `/${p.kind}/${p.slug}`;
 
 export const topicOf = (p) => (p.kind === 'vs' ? 'comparison' : CLUSTERS[p.cluster] || 'blog');
 
-export const niceDate = (d, short = false) =>
-  new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: short ? 'short' : 'long', year: 'numeric', timeZone: 'UTC' });
+export const niceDate = (d) =>
+  new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 export const ogBackground = (cluster) => path.join(PUBLIC, 'og', `${CLUSTERS[cluster] ? cluster : 'rivals'}.jpg`);

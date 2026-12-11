@@ -7,6 +7,7 @@ export default function sitemap() {
   const pages = [
     { path: '/', priority: 1, changeFrequency: 'weekly', lastModified: latest },
     { path: '/pricing', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-11' },
+    { path: '/teams', priority: 0.8, changeFrequency: 'monthly', lastModified: '2026-12-12' },
     { path: '/download', priority: 0.8, changeFrequency: 'monthly', lastModified: '2026-12-11' },
     { path: '/blog', priority: 0.8, changeFrequency: 'weekly', lastModified: latest },
     { path: '/vs', priority: 0.7, changeFrequency: 'weekly', lastModified: latest },

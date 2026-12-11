@@ -3,23 +3,43 @@
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import AppleMark from '@/components/ui/applemark';
+import { SITE } from '@/lib/site';
+import { cue } from '@/lib/sounds';
 
-const SCENES = [
-  { id: 'dictate', key: 'hold fn', text: 'talk, and it types into any app', beats: [900, 4300, 5000], ms: 7000 },
-  { id: 'meeting', key: 'press fn twice', text: 'record any call on your mac', beats: [700, 860, 1060, 1220], ms: 5600 },
-  { id: 'agents', key: 'one click', text: 'answer claude from the notch', beats: [600, 1900, 2350, 2900], ms: 5200 },
-  { id: 'context', key: 'drag the notch', text: 'drop the call into any AI', beats: [700, 1900, 2300, 3500, 4000], ms: 7400 },
+const STORY = [
+  ['idle', 1000], ['talk', 2900], ['send', 700], ['work', 2600],
+  ['meet', 1500], ['tap1', 170], ['tap0', 130], ['tap2', 170], ['rec', 1700],
+  ['stuck', 2600], ['ask', 1700], ['press', 450], ['resume', 1900], ['shipped', 1700],
+  ['stop1', 170], ['stop0', 130], ['stop2', 170], ['end', 1100],
+  ['panel', 1300], ['grab', 500], ['fly', 1100], ['drop', 700], ['type', 2000], ['go', 2600],
 ];
+const AT = Object.fromEntries(STORY.map(([k], i) => [k, i]));
+const SOUND = { talk: 'pop', send: 'bottle', tap2: 'pop', ask: 'glass', press: 'click', shipped: 'purr', stop2: 'bottle', panel: 'purr', drop: 'blow', type: 'pop', go: 'bottle' };
+const TAP = ['fn', 'press fn twice to record'];
+const STOP = ['fn', 'press fn twice again to stop'];
+const DRAG = ['ptr', 'drag the call into Claude'];
+const TIP = {
+  idle: ['fn', 'hold fn and ask Claude'],
+  talk: ['fn', 'listening…'],
+  send: ['fn', 'let go, and it sends'],
+  work: ['cl', 'Claude gets to work'],
+  meet: ['fn', '5 pm. time for a call'],
+  tap1: TAP, tap0: TAP, tap2: TAP,
+  rec: ['fn', 'recording. no bot joins the call.'],
+  stuck: ['cl', 'meanwhile, Claude gets stuck'],
+  ask: ['ptr', 'abble brings it to the notch'],
+  press: ['ptr', 'abble brings it to the notch'],
+  resume: ['cl', 'one click, and Claude carries on'],
+  shipped: ['cl', 'and you never left the call'],
+  stop1: STOP, stop0: STOP, stop2: STOP,
+  end: ['fn', 'the transcript is ready'],
+  panel: DRAG, grab: DRAG, fly: DRAG, drop: DRAG,
+  type: ['fn', 'hold fn: write the follow-ups'],
+  go: ['cl', 'Claude has the whole call'],
+};
 
-const SAID = 'yes, it’s ready. i’ll share the link before 5 and walk everyone through it';
-const ASKED = 'write the follow-ups from this call';
-
-const ICONS = [
-  { app: 'slack', l: -9, t: -40, s: 84, d: 1.2, f: 7, glow: 'rgba(224, 30, 90, 0.38)', ml: -3, mt: -7, on: 'dictate' },
-  { app: 'cursor', l: -11, t: 36, s: 92, d: 1.4, f: 9, glow: 'rgba(0, 0, 0, 0.3)', ml: 84, mt: -7 },
-  { app: 'claude', l: 98, t: 8, s: 88, d: 1.3, f: 7.5, glow: 'rgba(217, 119, 87, 0.45)', ml: -3, mt: 91, on: 'context' },
-  { app: 'terminal', l: 97, t: 74, s: 76, d: 0.9, f: 8.5, glow: 'rgba(0, 0, 0, 0.32)', ml: 84, mt: 91, on: 'agents' },
-];
+const SAID = 'Build the orders service for shop-api, add tests, and open a PR.';
+const ASKED = 'Write the follow-ups from this call';
 
 const CROP = {
   ask: { src: '/panels/claude.png', w: 1240, h: 564, x: 161, y: 14, cw: 918, ch: 447, r: 68 },
@@ -57,9 +77,6 @@ const Svg = ({ d, size = 18, fill = false }) => (
   </svg>
 );
 const P = {
-  home: 'M4 11 12 4l8 7v9h-5v-6H9v6H4z',
-  dms: 'M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z',
-  bell: 'M12 4a5 5 0 0 0-5 5v3.5L5.5 15.5h13L17 12.5V9a5 5 0 0 0-5-5zM10 18.5a2.2 2.2 0 0 0 4 0',
   mic: 'M12 3.5a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0v-5a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v3.5',
   cam: 'M3.5 7.5A1.5 1.5 0 0 1 5 6h9a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 14 18H5a1.5 1.5 0 0 1-1.5-1.5zM15.5 10.5l5-3v9l-5-3',
   cc: 'M3.5 6.5h17v11h-17zM10 11a2 2 0 1 0 0 2M16 11a2 2 0 1 0 0 2',
@@ -73,42 +90,86 @@ const P = {
   plus: 'M12 5v14M5 12h14',
   up: 'M12 19V5M6 11l6-6 6 6',
   file: 'M7 3.5h7l4 4v13H7zM14 3.5v4h4M9.5 12h6M9.5 15.5h6',
+  click: 'M6 3v16.5l4.4-4 2.9 6.6 2.9-1.3-2.9-6.5H19z',
+  side: 'M4 5.5h16v13H4zM9.5 5.5v13',
+  folder: 'M3.5 7.5A1.5 1.5 0 0 1 5 6h4l2 2h8a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5z',
+  tune: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4',
+  clock: 'M12 20.5a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17zM12 7.5V12l3 2',
+  person: 'M12 12.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zM3 24c.6-5.6 4.3-9 9-9s8.4 3.4 9 9z',
+  vol: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11',
+  mute: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4zM16 9.5l5 5M21 9.5l-5 5',
 };
 
-function Slack({ beat, on }) {
-  const sent = beat >= 3;
+function Wait() {
+  const [sec, setSec] = useState(0);
+  useEffect(() => {
+    const id = setInterval(() => setSec((v) => Math.min(v + 5, 599)), 80);
+    return () => clearInterval(id);
+  }, []);
+  return <>{Math.floor(sec / 60)}:{String(sec % 60).padStart(2, '0')}</>;
+}
+
+const Mark = ({ size }) => <img src="/apps/claude.png" alt="" width={size} height={size} />;
+const Chip = () => <span className="cl-file"><Svg d={P.file} size={16} /><span><b>orders demo · transcript</b><small>34 min call</small></span></span>;
+
+function Claude({ has, is }) {
+  const thread = has('work');
+  const working = (thread && !has('stuck')) || is('resume');
+  let text = <span className="ph">Reply to Claude…</span>;
+  if (!thread) text = <><span className="caret" /><span className="ph">How can I help you today?</span></>;
+  if (is('talk', 'send')) text = <><Words text={SAID} run={is('talk')} done={is('send')} />{is('talk') && <span className="caret" />}</>;
+  if (is('drop')) text = <><span className="caret" /><span className="ph">Reply to Claude…</span></>;
+  if (is('type')) text = <><Words text={ASKED} run done={false} /><span className="caret" /></>;
+
   return (
-    <div className={`win sk${on ? ' on' : ''}`}>
-      <div className="win-top sk-top"><Dots /><span className="sk-search">Search shop</span></div>
-      <div className="sk-body">
-        <nav className="sk-rail">
-          <span className="sk-ws">S</span>
-          <span className="on"><Svg d={P.home} fill /><small>Home</small></span>
-          <span><Svg d={P.dms} /><small>DMs</small></span>
-          <span><Svg d={P.bell} /><small>Activity</small></span>
-        </nav>
-        <aside className="sk-side">
-          <p className="sk-team">shop</p>
-          <p className="sk-sec">Channels</p>
-          <p><i>#</i>general</p>
-          <p className="on"><i>#</i>launch</p>
-          <p><i>#</i>design</p>
-          <p className="sk-sec">Direct messages</p>
-          <p><img src="/mock/avatars/maya.jpg" alt="" width="18" height="18" />maya</p>
-          <p><img src="/mock/avatars/sam.jpg" alt="" width="18" height="18" />sam</p>
+    <div className="win cl">
+      <div className="win-top cl-top">
+        <Dots />
+        <span className="cl-toggle"><Svg d={P.side} size={16} /></span>
+        <span className="cl-title">{thread ? 'Orders service' : ''}</span>
+      </div>
+      <div className="cl-body">
+        <aside className="cl-side">
+          <p className="cl-brand">Claude</p>
+          <p className="cl-new"><b><Svg d={P.plus} size={12} /></b>New chat</p>
+          <p><Svg d={P.chat} size={15} />Chats</p>
+          <p><Svg d={P.folder} size={15} />Projects</p>
+          <p className="cl-sec">Recents</p>
+          <p className={thread ? 'now' : ''}>Orders service</p>
+          <p>Flaky login test</p>
+          <p>Launch checklist</p>
+          <div className="cl-me"><i>A</i><span>Alex<small>Max plan</small></span></div>
         </aside>
-        <main className="sk-main">
-          <header className="sk-head"><b># launch</b><span><img src="/mock/avatars/maya.jpg" alt="" width="20" height="20" /><img src="/mock/avatars/sam.jpg" alt="" width="20" height="20" /><img src="/mock/avatars/jordan.jpg" alt="" width="20" height="20" />4</span></header>
-          <div className="sk-msgs">
-            <p className="sk-day"><span>Today</span></p>
-            <div className="sk-msg"><img src="/mock/avatars/sam.jpg" alt="" width="36" height="36" /><div><p className="sk-who"><b>sam</b><time>4:12 PM</time></p><p>pushed the new checkout copy, have a look when you can</p></div></div>
-            <div className="sk-msg"><img src="/mock/avatars/maya.jpg" alt="" width="36" height="36" /><div><p className="sk-who"><b>maya</b><time>4:41 PM</time></p><p>is the orders demo still on for 5?</p><span className="sk-react">🙌 2</span></div></div>
-            <div className="sk-msg"><img src="/mock/avatars/jordan.jpg" alt="" width="36" height="36" /><div><p className="sk-who"><b>jordan</b><time>4:43 PM</time></p><p>sent the invite to everyone</p></div></div>
-            {sent && <div className="sk-msg new"><img src="/mock/avatars/you.jpg" alt="" width="36" height="36" /><div><p className="sk-who"><b>you</b><time>4:46 PM</time></p><p>{SAID}</p></div></div>}
-          </div>
-          <div className={`sk-compose${beat === 1 || beat === 2 ? ' live' : ''}`}>
-            <p>{sent ? <span className="ph">Message #launch</span> : beat === 0 ? <><span className="caret" /><span className="ph">Message #launch</span></> : <><Words text={SAID} run={on && beat === 1} done={beat >= 2} /><span className="caret" /></>}</p>
-            <div><i>+</i><i>Aa</i><i>☺</i><i>@</i><b className={beat === 2 ? 'go' : ''}>➤</b></div>
+        <main className={`cl-main${thread ? ' thread' : ''}`}>
+          {thread ? (
+            <div className="cl-thread">
+              <p className="cl-you">{SAID}</p>
+              <p className="cl-act" style={{ '--d': '0.3s' }}><i /><b>Read</b><code>src/routes/orders.ts</code></p>
+              <p className="cl-act" style={{ '--d': '1.3s' }}><i /><b>Write</b><code>src/orders/service.ts</code><em>+142</em></p>
+              {has('stuck') && (
+                <div className="cl-q">
+                  <p>Which database should the orders service use?</p>
+                  {has('resume')
+                    ? <span className="cl-ok">Postgres · answered from the notch</span>
+                    : <span className="cl-wait"><i />waiting for you · <Wait /></span>}
+                </div>
+              )}
+              {has('resume') && <p className="cl-act" style={{ '--d': '0.6s' }}><i /><b>Bash</b><code>npm test</code><em className="ok">14 passed</em></p>}
+              {has('shipped') && <p className="cl-act done"><i /><b>Opened</b><code>PR #128</code><em>ready for review</em></p>}
+              {working && <p className="cl-status" style={{ '--d': '0.2s' }}><Mark size={18} />Working…</p>}
+              {has('go') && <div className="cl-you two"><Chip /><p>{ASKED}</p></div>}
+              {has('go') && <p className="cl-status" style={{ '--d': '0.5s' }}><Mark size={18} />Thinking…</p>}
+            </div>
+          ) : (
+            <h4><Mark size={36} />Good afternoon, Alex</h4>
+          )}
+          <div className={`cl-box${is('talk', 'type') ? ' live' : ''}${is('fly') ? ' hover' : ''}`}>
+            {is('drop', 'type') && <Chip />}
+            <p>{text}</p>
+            <div className="cl-row">
+              <span><Svg d={P.plus} size={17} /><Svg d={P.tune} size={17} /><Svg d={P.clock} size={17} /></span>
+              <b className={`${is('talk', 'send', 'drop', 'type') ? 'on' : ''}${is('send') ? ' go' : ''}`}><Svg d={P.up} size={15} /></b>
+            </div>
           </div>
         </main>
       </div>
@@ -116,22 +177,18 @@ function Slack({ beat, on }) {
   );
 }
 
-const MEET = [['maya', 'Maya'], ['sam', 'Sam'], ['jordan', 'Jordan'], ['you', 'You']];
+const PEOPLE = [['Maya', '0s'], ['Sam', '-4s'], ['Jordan', ''], ['You', '-2s']];
 function Meet({ on }) {
   return (
     <div className={`win gm${on ? ' on' : ''}`}>
-      <div className="win-top gm-top">
-        <Dots />
-        <span className="gm-tab"><img src="/apps/meet.svg" alt="" width="16" height="13" />Meet – orders demo</span>
-      </div>
-      <div className="gm-url"><span>meet.google.com/<em>qpr-xnwd-fht</em></span></div>
+      <div className="win-top gm-top"><Dots /><span className="gm-title">orders demo</span></div>
       <div className="gm-body">
         <div className="gm-grid">
-          {MEET.map(([id, name], k) => (
-            <figure key={id} className={`gm-tile t${k}`}>
-              <img src={`/mock/calls/${id}.jpg`} alt="" />
+          {PEOPLE.map(([name, talk]) => (
+            <figure key={name} className={`gm-tile${talk ? ' talks' : ''}`} style={talk ? { '--talk': talk } : undefined}>
+              <span className="gm-av"><Svg d={P.person} fill /></span>
               <figcaption>{name}</figcaption>
-              {k === 2 && <span className="gm-muted"><Svg d={P.mic} size={13} /></span>}
+              {talk ? <span className="gm-talk"><i /><i /><i /></span> : <span className="gm-muted"><Svg d={P.mic} size={13} /></span>}
             </figure>
           ))}
         </div>
@@ -148,46 +205,30 @@ function Meet({ on }) {
   );
 }
 
-function Claude({ beat, on }) {
-  return (
-    <div className={`win cl${on ? ' on' : ''}`}>
-      <div className="win-top cl-top"><Dots /></div>
-      <div className="cl-body">
-        <aside className="cl-side">
-          <p className="cl-brand"><img src="/apps/claude.png" alt="" width="18" height="18" />Claude</p>
-          <p className="cl-new"><Svg d={P.plus} size={14} />New chat</p>
-          <p className="cl-sec">Recents</p>
-          <p>Orders service plan</p>
-          <p>Flaky login test</p>
-          <p>Launch checklist</p>
-        </aside>
-        <main className="cl-main">
-          <h4><img src="/apps/claude.png" alt="" width="34" height="34" />Good evening</h4>
-          <div className={`cl-box${beat >= 3 && beat < 4 ? ' hover' : ''}`}>
-            {beat >= 4 && <span className="cl-file"><Svg d={P.file} size={16} /><span><b>orders demo · transcript</b><small>34 min call</small></span></span>}
-            <p>{beat >= 5 ? <><Words text={ASKED} run={on && beat === 5} done={false} /><span className="caret" /></> : <span className="ph">How can I help you today?</span>}</p>
-            <div className="cl-row"><Svg d={P.plus} size={16} /><b><Svg d={P.up} size={15} /></b></div>
-          </div>
-        </main>
-      </div>
-    </div>
-  );
-}
-
 export default function Hero() {
-  const [sc, setSc] = useState(0);
-  const [beat, setBeat] = useState(0);
+  const [p, setP] = useState(0);
+  const [sound, setSound] = useState(false);
   const wrap = useRef(null);
+  const stage = useRef(null);
+  const audio = useRef(null);
+  const live = useRef({ sound: false, seen: true });
 
   useEffect(() => {
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const s = SCENES[sc];
-    if (reduce) { setBeat(s.id === 'agents' ? 1 : s.beats.length); return undefined; }
-    setBeat(0);
-    const timers = s.beats.map((ms, k) => setTimeout(() => setBeat(k + 1), ms));
-    timers.push(setTimeout(() => setSc((n) => (n + 1) % SCENES.length), s.ms));
-    return () => timers.forEach(clearTimeout);
-  }, [sc]);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setP(AT.ask); return undefined; }
+    const id = setTimeout(() => setP((n) => (n + 1) % STORY.length), STORY[p][1]);
+    return () => clearTimeout(id);
+  }, [p]);
+
+  useEffect(() => {
+    const name = SOUND[STORY[p][0]];
+    if (name && audio.current && live.current.sound && live.current.seen && !document.hidden) cue(audio.current, name);
+  }, [p]);
+
+  useEffect(() => {
+    const io = new IntersectionObserver(([e]) => { live.current.seen = e.isIntersecting; });
+    io.observe(stage.current);
+    return () => io.disconnect();
+  }, []);
 
   useEffect(() => {
     const el = wrap.current;
@@ -208,70 +249,77 @@ export default function Hero() {
     };
   }, []);
 
-  const id = SCENES[sc].id;
-  const fnDown = (id === 'dictate' && beat === 1) || (id === 'meeting' && (beat === 1 || beat === 3));
-  const fnText = id === 'dictate' ? (beat === 1 ? 'listening…' : 'hold fn to talk') : beat >= 4 ? 'recording' : 'press fn twice';
+  const toggle = () => {
+    const on = !sound;
+    if (on) {
+      audio.current ??= new (window.AudioContext || window.webkitAudioContext)();
+      audio.current.resume();
+      setP(0);
+    }
+    live.current.sound = on;
+    setSound(on);
+  };
+
+  const name = STORY[p][0];
+  const has = (k) => p >= AT[k];
+  const is = (...ks) => ks.includes(name);
+  const meet = has('meet') && !has('end');
+  const [key, tip] = TIP[name];
+  const down = is('talk', 'tap1', 'tap2', 'stop1', 'stop2', 'press', 'grab', 'type');
+  let cap = <Svg d={P.click} size={17} fill />;
+  if (key === 'fn') cap = 'fn';
+  if (key === 'cl') cap = <Mark size={22} />;
 
   return (
     <section className="hero2">
       <div className="hero2-text">
-        <h1>the fastest way to talk to your <em>agents</em>.</h1>
-        <p className="sub">it all runs from the fn key. hold it to dictate, press it twice to record a meeting, and answer your agents from the notch.</p>
+        <h1>talk to <em>Claude Code</em>.<br /> type less everywhere else.</h1>
+        <p className="sub">it all runs from the fn key, and your voice stays on your Mac.</p>
         <div className="cta2">
-          <div>
-            <a className="gbtn" href="/download"><AppleMark size={20} />get early access</a>
-            <small>free to try. macOS 26 or later.</small>
-          </div>
-          <div>
-            <a className="gbtn white" href="#how">see how it works</a>
-            <small>works with claude code today.</small>
-          </div>
+          <a className="gbtn" href="/download"><AppleMark size={20} />join the beta</a>
+          <a className="gbtn white" href="#how">see how it works</a>
         </div>
+        <p className="note">beta opens {SITE.betaDate.toLowerCase()}. macOS 26 or later.</p>
       </div>
 
       <div className="stage-wrap" ref={wrap}>
         <div className="icons" aria-hidden="true">
-          {ICONS.map((c) => (
-            <span
-              key={c.app}
-              className={`ic keep${c.on === id ? ' on' : ''}`}
-              style={{ '--l': c.l, '--t': c.t, '--s': c.s, '--d': c.d, '--f': c.f, '--b': 0, '--glow': c.glow, '--ml': c.ml ?? c.l, '--mt': c.mt ?? c.t }}
-            >
-              <img src={`/apps/${c.app}.png`} alt="" width={c.s} height={c.s} />
-            </span>
-          ))}
-          <span className="ic buddy" style={{ '--l': 88, '--t': -30, '--s': 86, '--d': 1.5, '--f': 6, '--b': 0, '--glow': 'rgba(47, 107, 255, 0.45)' }}>
+          <span className="ic" style={{ '--l': 88, '--t': -30, '--s': 86, '--d': 1.5, '--f': 6, '--glow': 'rgba(47, 107, 255, 0.45)' }}>
             <img src="/mascot.png" alt="" width="86" height="86" />
           </span>
         </div>
 
-        <div className={`stage s-${id} b${beat}`} role="img" aria-label="Four moments on a Mac. You hold fn and talk, and your words land in a Slack message. You press fn twice and abble records the Google Meet call from the notch. Mid-call, Claude Code asks which database to use, and one click in the notch answers it. After the call, you drag the recording out of the notch into Claude and ask for the follow-ups.">
+        <div ref={stage} className={`stage p-${name}${meet ? ' lay-meet' : ''}`} role="img" aria-label="One afternoon with abble. You hold fn and ask Claude to build the orders service, and it starts working. At 5 pm you join a call and press fn twice to record it, with no bot in the call. Claude gets stuck on which database to use, and the question appears in the notch, so one click answers it and Claude carries on while you stay in the call. When the call ends, you drag the transcript from the notch into Claude and ask it to write the follow-ups.">
           <Image src="/sky/stage.webp" alt="" fill unoptimized priority className="wall" />
           <div aria-hidden="true">
-            <Slack beat={id === 'dictate' ? beat : 0} on={id === 'dictate'} />
-            <Meet on={id === 'meeting' || id === 'agents'} />
-            <Claude beat={id === 'context' ? beat : 0} on={id === 'context'} />
+            <Claude has={has} is={is} />
+            <Meet on={meet} />
 
             <div className="hw-notch" />
-            <Panel c={CROP.listen} className="h-small" show={id === 'dictate' && beat === 1} />
-            <Panel c={CROP.rec} className="h-small" show={(id === 'meeting' && beat >= 4) || (id === 'agents' && (beat === 0 || beat >= 4))} />
-            <Panel c={CROP.ask} className="h-ask" show={id === 'agents' && beat >= 1 && beat < 4}>
-              <i className={`h-press${id === 'agents' && beat === 3 ? ' on' : ''}`} />
+            <Panel c={CROP.listen} className="h-small" show={is('talk', 'type')} />
+            <Panel c={CROP.rec} className="h-small" show={(has('tap2') && !has('ask')) || (has('resume') && !has('stop2'))} />
+            <Panel c={CROP.ask} className="h-ask" show={is('ask', 'press')}>
+              <i className={`h-press${is('press') ? ' on' : ''}`} />
             </Panel>
-            <Panel c={CROP.meet} className="h-meet" show={id === 'context' && beat >= 1 && beat < 3} />
+            <Panel c={CROP.meet} className="h-meet" show={is('panel', 'grab')} />
 
-            <span className={`ptr${id === 'agents' && beat >= 2 && beat < 4 ? ' on' : ''}${id === 'agents' && beat === 3 ? ' down' : ''}`} />
-            <span className={`drag${id === 'context' && beat >= 2 && beat < 4 ? ' on' : ''}${id === 'context' && beat >= 3 ? ' fly' : ''}`}>
+            <span className={`ptr${is('ask', 'press') ? ' on' : ''}${is('press') ? ' down' : ''}`} />
+            <span className={`drag${is('grab', 'fly') ? ' on' : ''}${has('fly') ? ' fly' : ''}`}>
               <span className="drag-chip"><Svg d={P.file} size={16} /><span><b>orders demo · transcript</b><small>34 min call</small></span></span>
               <span className="ptr on" />
             </span>
 
-            <div className={`fnkey${fnDown ? ' down' : ''}${id === 'dictate' || id === 'meeting' ? '' : ' away'}`}>
-              <kbd>fn</kbd>
-              <span>{fnText}</span>
+            <div className={`fnkey${down ? ' down' : ''}`}>
+              <kbd>{cap}</kbd>
+              <span>{tip}</span>
             </div>
           </div>
         </div>
+
+        <button type="button" className={`snd${sound ? ' on' : ''}${is('ask', 'press', 'panel', 'grab') ? ' hide' : ''}`} onClick={toggle} aria-pressed={sound}>
+          <Svg d={sound ? P.vol : P.mute} size={16} />
+          <span>{sound ? 'sound on' : 'play with sound'}</span>
+        </button>
       </div>
     </section>
   );

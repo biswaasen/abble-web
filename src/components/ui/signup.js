@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-export default function Signup({ cta = 'Get early access', source = 'site' }) {
+export default function Signup({ cta = 'join the beta', source = 'site' }) {
   const [state, setState] = useState({ busy: false, ok: false, msg: '' });
 
   async function submit(e) {

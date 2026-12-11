@@ -74,9 +74,9 @@ export default function Article({ post }) {
           <aside className="callout">
             <img src="/mascot.png" alt="" width="64" height="64" />
             <div>
-              <h3>the fastest way to talk to your <em>agents</em>.</h3>
+              <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
               <p>hold fn to dictate into any app, press it twice to record a meeting with no bot, and answer claude code from the notch. free to start.</p>
-              <Link href="/download" className="gbtn sm"><AppleMark size={15} />get early access</Link>
+              <Link href="/download" className="gbtn sm"><AppleMark size={15} />join the beta</Link>
             </div>
           </aside>
         </div>

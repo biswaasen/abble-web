@@ -33,7 +33,8 @@ Key facts:
 
 - [Home](${SITE.url}/): what abble does
 - [Pricing](${SITE.url}/pricing): Free and Pro, and how they compare with other apps
-- [Download](${SITE.url}/download): early access and requirements
+- [Teams](${SITE.url}/teams): abble for teams, and how to book a call
+- [Download](${SITE.url}/download): join the beta, and requirements
 - [Privacy](${SITE.url}/privacy): where audio and text go
 - [Blog](${SITE.url}/blog) and [comparisons](${SITE.url}/vs)
 

@@ -5,6 +5,7 @@ description: "How AI note takers record Zoom, Meet and Teams calls with no bot i
 keyword: "ai note taker"
 cluster: "meetings"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Is there an AI note taker that doesn't join the call?"
     a: "Yes. Granola and abble record the audio on your own computer, so no bot appears in the call. Otter, Fireflies, Read and Fathom (in a beta for the Mac) also offer desktop recording without their bot, as of 11 December 2026."

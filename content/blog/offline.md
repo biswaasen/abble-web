@@ -5,6 +5,7 @@ description: "Which Mac speech to text tools work offline, from Apple Dictation 
 keyword: "offline speech to text"
 cluster: "apps"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Can a Mac do speech to text without the internet?"
     a: "Yes. Apple Dictation runs on the Mac for 48 languages and regions in macOS 27, once its speech model has downloaded. Apps like abble, Superwhisper, VoiceInk, MacWhisper and Spokenly can also turn speech into text on the Mac with no connection."

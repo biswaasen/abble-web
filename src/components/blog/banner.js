@@ -9,11 +9,11 @@ const NOTCH = {
 
 const notchFor = (cluster) => (cluster === 'meetings' ? NOTCH.rec : cluster === 'agents' ? NOTCH.ask : NOTCH.listen);
 
-export default function Banner({ post, priority = false }) {
+export default function Banner({ post }) {
   const n = notchFor(post.cluster);
   return (
     <div className="banner">
-      <Image className="wall" src={post.banner} alt="" width={2240} height={880} unoptimized priority={priority} sizes="(max-width: 734px) 100vw, 1120px" />
+      <Image className="wall" src={post.banner} alt="" width={2240} height={880} unoptimized preload sizes="(max-width: 734px) 100vw, 1120px" />
       <Cut {...n} alt="" className={`banner-notch ${n.kind}`} sizes="(max-width: 734px) 60vw, 420px" />
     </div>
   );

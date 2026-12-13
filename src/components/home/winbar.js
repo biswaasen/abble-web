@@ -1,6 +1,6 @@
-export default function WinBar({ tint }) {
+export default function WinBar() {
   return (
-    <div className="win-bar" style={tint ? { background: tint } : undefined} aria-hidden="true">
+    <div className="win-bar" aria-hidden="true">
       <span className="dots"><i /><i /><i /></span>
     </div>
   );

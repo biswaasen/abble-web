@@ -5,6 +5,7 @@ description: "abble vs VoiceInk for Mac dictation: a $25 licence against $2.99, 
 keyword: "voiceink"
 cluster: "rivals"
 date: "2026-12-11"
+updated: "2026-12-13"
 rival: "VoiceInk"
 faqs:
   - q: "How much does VoiceInk cost?"

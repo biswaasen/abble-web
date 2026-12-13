@@ -123,7 +123,7 @@ function Claude({ has, is }) {
 
   return (
     <div className="win cl">
-      <div className="win-top cl-top">
+      <div className="cl-top">
         <Dots />
         <span className="cl-toggle"><Svg d={P.side} size={16} /></span>
         <span className="cl-title">{thread ? 'Orders service' : ''}</span>
@@ -140,7 +140,7 @@ function Claude({ has, is }) {
           <p>Launch checklist</p>
           <div className="cl-me"><i>A</i><span>Alex<small>Max plan</small></span></div>
         </aside>
-        <main className={`cl-main${thread ? ' thread' : ''}`}>
+        <div className={`cl-main${thread ? ' thread' : ''}`}>
           {thread ? (
             <div className="cl-thread">
               <p className="cl-you">{SAID}</p>
@@ -171,7 +171,7 @@ function Claude({ has, is }) {
               <b className={`${is('talk', 'send', 'drop', 'type') ? 'on' : ''}${is('send') ? ' go' : ''}`}><Svg d={P.up} size={15} /></b>
             </div>
           </div>
-        </main>
+        </div>
       </div>
     </div>
   );
@@ -181,7 +181,7 @@ const PEOPLE = [['Maya', '0s'], ['Sam', '-4s'], ['Jordan', ''], ['You', '-2s']];
 function Meet({ on }) {
   return (
     <div className={`win gm${on ? ' on' : ''}`}>
-      <div className="win-top gm-top"><Dots /><span className="gm-title">orders demo</span></div>
+      <div className="gm-top"><Dots /><span className="gm-title">orders demo</span></div>
       <div className="gm-body">
         <div className="gm-grid">
           {PEOPLE.map(([name, talk]) => (
@@ -290,7 +290,7 @@ export default function Hero() {
         </div>
 
         <div ref={stage} className={`stage p-${name}${meet ? ' lay-meet' : ''}`} role="img" aria-label="One afternoon with abble. You hold fn and ask Claude to build the orders service, and it starts working. At 5 pm you join a call and press fn twice to record it, with no bot in the call. Claude gets stuck on which database to use, and the question appears in the notch, so one click answers it and Claude carries on while you stay in the call. When the call ends, you drag the transcript from the notch into Claude and ask it to write the follow-ups.">
-          <Image src="/sky/stage.webp" alt="" fill unoptimized priority className="wall" />
+          <Image src="/sky/stage.webp" alt="" fill unoptimized preload className="wall" />
           <div aria-hidden="true">
             <Claude has={has} is={is} />
             <Meet on={meet} />

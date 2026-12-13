@@ -4,7 +4,7 @@ export const PRICING = {
   refundViews: 2990,
 };
 
-export const money = (n) => (Number.isInteger(n) ? `$${n}` : `$${n.toFixed(2)}`);
+const money = (n) => (Number.isInteger(n) ? `$${n}` : `$${n.toFixed(2)}`);
 
 export const PRICE = money(PRICING.price);
 export const VIEWS = PRICING.refundViews.toLocaleString('en-US');

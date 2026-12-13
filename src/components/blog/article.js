@@ -5,6 +5,7 @@ import Banner from '@/components/blog/banner';
 import PostCard from '@/components/blog/postcard';
 import { CLUSTERS, getAll, niceDate, pathOf } from '@/lib/content';
 import { JsonLd, breadcrumbJsonLd } from '@/lib/seo';
+import { PRICE } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 
 export default function Article({ post }) {
@@ -57,7 +58,7 @@ export default function Article({ post }) {
       </header>
 
       <div className="wrap article-banner">
-        <Banner post={post} priority />
+        <Banner post={post} />
       </div>
 
       <div className="article-body">
@@ -75,7 +76,7 @@ export default function Article({ post }) {
             <img src="/mascot.png" alt="" width="64" height="64" />
             <div>
               <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
-              <p>hold fn to dictate into any app, press it twice to record a meeting with no bot, and answer claude code from the notch. $2.99, paid once.</p>
+              <p>hold fn to dictate into any app, press it twice to record a meeting with no bot, and answer claude code from the notch. {PRICE}, paid once.</p>
               <Link href="/download" className="gbtn sm"><AppleMark size={15} />join the beta</Link>
             </div>
           </aside>

@@ -5,6 +5,7 @@ description: "Superwhisper pricing explained: the free plan, Pro at $8.49 a mont
 keyword: "superwhisper pricing"
 cluster: "rivals"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "How much does Superwhisper cost?"
     a: "Superwhisper has a free plan. Pro is $8.49 a month, $84.99 a year or $249.99 paid once, on its plans page as of 11 December 2026, and all three give you the same features. Enterprise pricing is by quote."

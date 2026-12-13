@@ -5,6 +5,7 @@ description: "The best Wispr Flow alternatives for Mac, from free Apple Dictatio
 keyword: "wispr flow alternatives"
 cluster: "rivals"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "What is the best free alternative to Wispr Flow on a Mac?"
     a: "Apple Dictation is free and built into every Mac. If you want a dedicated app, Superwhisper's free plan gives you unlimited dictation with local Whisper models, and Spokenly's free plan gives you unlimited transcription on your Mac."

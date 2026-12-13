@@ -5,6 +5,7 @@ description: "How to record a Zoom meeting on a Mac: local and cloud recording, 
 keyword: "how to record zoom meeting on mac"
 cluster: "meetings"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Can you record a Zoom meeting on the free plan?"
     a: "Yes, to your computer. Zoom's free Basic plan includes local recording in the desktop app for Mac, Windows and Linux. Cloud recording needs a licensed user on a Pro, Business or Enterprise account, and Basic meetings are limited to 40 minutes."

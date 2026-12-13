@@ -6,6 +6,7 @@ description: "Whisper dictation works on a Mac with the right setup, at about 2 
 keyword: "whisper dictation"
 cluster: "silent"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Can you use dictation while whispering?"
     a: "Yes. With the best cloud recognizers, normal whispers transcribe at about 2 to 9% word error rate. The usual failure is a voice detector dropping the whisper as silence, so use an app that records everything while you hold a key."

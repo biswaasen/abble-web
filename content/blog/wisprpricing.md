@@ -5,6 +5,7 @@ description: "What Wispr Flow costs in 2027, plan by plan, from its own pricing 
 keyword: "wispr flow pricing"
 cluster: "rivals"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Is Wispr Flow free?"
     a: "Yes. Wispr Flow has a free plan that needs no credit card and comes with a weekly word allowance. Wispr doesn't publish the number, and its help centre says the allowance differs by platform and account."

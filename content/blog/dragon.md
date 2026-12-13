@@ -5,6 +5,7 @@ description: "Nuance discontinued Dragon for Mac in 2018. The Mac options I'd tr
 keyword: "dragon for mac"
 cluster: "mac"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Is Dragon still available for Mac?"
     a: "No. Nuance discontinued Dragon Professional Individual for Mac effective 22 October 2018, and its knowledge base says it's no longer available to buy. Nuance's current Dragon products run on Windows, in the cloud with a Windows app, or on iOS and Android."

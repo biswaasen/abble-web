@@ -5,6 +5,7 @@ description: "The best Granola AI alternatives: Notion, Jamie, Wispr Flow, Fatho
 keyword: "granola ai alternatives"
 cluster: "meetings"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Does Granola use a bot?"
     a: "No. Granola's docs say the desktop app captures audio directly from your device, so no bot joins your call. The audio goes to Granola's transcription provider in real time and isn't saved afterwards."

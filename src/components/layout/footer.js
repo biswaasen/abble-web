@@ -50,7 +50,7 @@ export default function Footer() {
   return (
     <footer className="foot">
       <div className="wrap foot-in">
-        <div className="foot-l">
+        <div>
           <Link href="/" className="foot-brand">
             <img src="/mascot96.png" alt="" width="32" height="32" />
             abble
@@ -71,7 +71,7 @@ export default function Footer() {
         </nav>
       </div>
       <div className="wrap foot-base">
-        <span>© 2026 abble. made by {SITE.founder}.</span>
+        <span>© {new Date().getFullYear()} abble. made by {SITE.founder}.</span>
         <span>needs {SITE.requirements}.</span>
       </div>
     </footer>

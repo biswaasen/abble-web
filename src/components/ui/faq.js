@@ -1,9 +1,9 @@
 import { JsonLd, faqJsonLd } from '@/lib/seo';
 
-export default function Faq({ items, schema = true }) {
+export default function Faq({ items }) {
   return (
     <div className="faq">
-      {schema && <JsonLd data={faqJsonLd(items)} />}
+      <JsonLd data={faqJsonLd(items)} />
       {items.map((f) => (
         <details key={f.q}>
           <summary>{f.q}</summary>

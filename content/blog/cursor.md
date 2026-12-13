@@ -5,6 +5,7 @@ description: "Cursor voice mode, now in Grok Build: the dictation shortcuts, liv
 keyword: "cursor voice mode"
 cluster: "agents"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Does Cursor have a voice mode?"
     a: "Yes, two kinds. Dictation, which Cursor first called Voice Mode, turns your speech into text in the chat input, and voice chat is a live spoken call with the agent, which answers out loud. Both are still there now that Cursor is called Grok Build."

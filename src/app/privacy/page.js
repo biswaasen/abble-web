@@ -13,7 +13,7 @@ export default function Privacy() {
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">your voice is <em>yours</em>.</h1>
-          <p className="ss">last updated 11 december 2026. abble is in private beta, so this page will grow before launch.</p>
+          <p className="ss">last updated 13 december 2026. abble is in private beta, so this page will grow before launch.</p>
         </div>
       </section>
       <section className="simple">

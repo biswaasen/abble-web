@@ -5,6 +5,7 @@ description: "How to get a Zoom transcription on a Mac: which plans save a trans
 keyword: "zoom transcription"
 cluster: "meetings"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Can you get a Zoom transcript on the free plan?"
     a: "Not one you can save. Zoom's free Basic plan has live captions, but since May 2026 they can't be saved, and the meeting transcript and cloud recording transcripts need Pro or higher. Basic does include AI meeting summaries for 3 hosted meetings a month."

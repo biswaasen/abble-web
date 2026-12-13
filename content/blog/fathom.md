@@ -5,6 +5,7 @@ description: "The best Fathom alternatives, with or without a bot in your call: 
 keyword: "fathom alternatives"
 cluster: "meetings"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "What is the best free alternative to Fathom?"
     a: "Fathom's own free plan is hard to beat, with unlimited recordings and transcripts. Of the alternatives, Fireflies' free plan lists unlimited transcription with limited AI summaries, Otter's gives 300 minutes a month, and Granola's keeps 30 days of meeting history. All checked on 11 December 2026."

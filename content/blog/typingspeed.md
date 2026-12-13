@@ -5,6 +5,7 @@ description: "The average typing speed is about 52 words per minute on a keyboar
 keyword: "average typing speed"
 cluster: "work"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "What is the average typing speed?"
     a: "About 52 words per minute on a computer keyboard. A study of 168,960 volunteers by researchers at Aalto University and the University of Cambridge measured an average of 51.56 words per minute, with a standard deviation of 20.2, and a later study of 37,370 volunteers measured 36.2 on a phone."

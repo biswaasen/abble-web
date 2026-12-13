@@ -5,6 +5,7 @@ description: "Voice coding in 2027: Talon's spoken commands compared with talkin
 keyword: "voice coding"
 cluster: "agents"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "What is voice coding?"
     a: "Voice coding is writing software by speaking instead of typing. With a command tool like Talon you speak letters, symbols and editing commands. With an AI coding agent such as Claude Code, Codex or Cursor, you describe the change in plain sentences and the agent writes the code."

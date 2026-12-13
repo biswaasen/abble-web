@@ -5,6 +5,7 @@ description: "abble vs MacWhisper: a file transcription app you pay for once, ag
 keyword: "macwhisper"
 cluster: "rivals"
 date: "2026-12-11"
+updated: "2026-12-13"
 rival: "MacWhisper"
 faqs:
   - q: "How much does MacWhisper cost?"

@@ -19,7 +19,7 @@ export default function Blog() {
     .filter((g) => g.posts.length);
 
   return (
-    <div className="page blog-index">
+    <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog' }])} />
       <section className="page-hero">
         <div className="wrap">

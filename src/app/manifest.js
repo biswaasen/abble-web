@@ -2,7 +2,7 @@ import { SITE } from '@/lib/site';
 
 export default function manifest() {
   return {
-    name: 'abble: dictation for Mac',
+    name: `${SITE.name}: talk to Claude Code`,
     short_name: SITE.name,
     description: SITE.description,
     start_url: '/',

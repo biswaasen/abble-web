@@ -21,6 +21,11 @@ content/vs         comparison pages
 public/covers      post covers, 720 by 450, in blog and vs folders
 public/banners     post banners, 2240 by 880, in blog and vs folders
 public/og          share image backgrounds, one per topic, plus the notch
+public/apps        Claude's icon for the hero
+public/notch       notch screenshots from the app
+public/panels      panel screenshots from the app
+public/people      early users' photos, one per handle
+public/sky         the hero's sky backgrounds
 sheets/webhook.gs  Google Apps Script that saves sign ups to a sheet
 src/app            pages and routes
 src/components     home, blog, layout and ui pieces
@@ -44,6 +49,8 @@ faqs:
     a: Its answer.
 ---
 ```
+
+When you change a post later, add `updated: "YYYY-MM-DD"` under `date` so the byline and sitemap show it.
 
 Clusters are listed in `src/lib/content.js`. Add a cover to `public/covers/blog/<key>.webp` and a banner to `public/banners/blog/<key>.webp`. The build stops if either is missing. Set `draft: true` to hide a post and `featured: true` to put it at the top of the blog.
 

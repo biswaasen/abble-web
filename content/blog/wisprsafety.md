@@ -5,6 +5,7 @@ description: "Is Wispr Flow safe? Where your audio, screen text and transcripts 
 keyword: "is wispr flow safe"
 cluster: "rivals"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Is Wispr Flow safe to use?"
     a: "For everyday writing, yes, by the standards of cloud software. It encrypts data in transit and at rest, holds a SOC 2 Type II report, lets you switch off model training and storage, and promises not to sell your data. Every dictation is still transcribed in the cloud in the US, and on Free and Pro plans model training is on until you turn it off."

@@ -5,7 +5,7 @@ import { pathOf, topicOf } from '@/lib/content';
 export default function Featured({ p }) {
   return (
     <Link href={pathOf(p)} className="featured">
-      <Banner post={p} priority />
+      <Banner post={p} />
       <div className="featured-body">
         <div>
           <span className="tag">{topicOf(p)}</span>

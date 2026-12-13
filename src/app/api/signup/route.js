@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { SITE } from '@/lib/site';
 
 const EMAIL = /^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,24}$/i;
 
@@ -15,7 +16,7 @@ export async function POST(req) {
   const url = process.env.SHEET_WEBHOOK_URL;
   const secret = process.env.SHEET_SECRET;
   if (!url || !secret) {
-    return NextResponse.json({ ok: false, error: 'Sign-ups open soon. Email hello@abble.si to get on the list.' }, { status: 503 });
+    return NextResponse.json({ ok: false, error: `Sign-ups open soon. Email ${SITE.email} to get on the list.` }, { status: 503 });
   }
 
   const row = {

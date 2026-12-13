@@ -5,6 +5,7 @@ description: "Talk to Claude Code with your voice on a Mac: its own /voice dicta
 keyword: "claude code voice"
 cluster: "agents"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Does Claude Code have a voice mode?"
     a: "Yes. The Claude Code CLI has its own voice dictation: run /voice, then hold Space while you talk, or switch to tap mode with /voice tap. Your speech is transcribed into the prompt, and you can mix it with typing."

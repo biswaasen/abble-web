@@ -5,6 +5,7 @@ description: "abble vs Wispr Flow, written by abble: both type what you say into
 keyword: "wispr flow alternative"
 cluster: "rivals"
 date: "2026-12-11"
+updated: "2026-12-13"
 rival: "Wispr Flow"
 faqs:
   - q: "Is there a Wispr Flow alternative that works offline?"

@@ -5,6 +5,7 @@ description: "Assistive technology for dyslexia, from dictation to text to speec
 keyword: "assistive technology for dyslexia"
 cluster: "work"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "What assistive technology helps with dyslexia?"
     a: "The common tools are dictation (speech to text), text to speech, spell checking and word prediction, and reading views that change fonts, spacing and colours. The British Dyslexia Association's workplace guidance lists speech to text software, screen reading software, mind mapping software and spell checkers among typical adjustments."

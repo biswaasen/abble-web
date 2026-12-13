@@ -5,6 +5,7 @@ description: "The best voice to text apps for Mac, iPhone, Windows and Android, 
 keyword: "voice to text app"
 cluster: "apps"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "What is the best free voice to text app?"
     a: "The one that came with your device. Dictation on a Mac, iPhone or iPad, voice typing on Windows (press the Windows key and H) and Gboard voice typing on Android are all free. On a Mac, the free plans from Superwhisper and Spokenly add unlimited dictation with speech models that run on your computer."

@@ -5,6 +5,7 @@ description: "Which free speech to text apps are good: Apple Dictation, Windows 
 keyword: "speech to text app free"
 cluster: "apps"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "Is there a free speech to text app?"
     a: "Yes, and you probably have one already. Macs have Dictation, Windows 11 has voice typing (Windows key + H), Google Docs has voice typing and Android has Gboard. On a Mac, Superwhisper and Spokenly also have free plans with no word cap when they run speech models on your computer."

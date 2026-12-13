@@ -5,6 +5,7 @@ description: "The best dictation software in 2027 for Mac, Windows and phones, c
 keyword: "dictation software"
 cluster: "apps"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "What is the best free dictation software?"
     a: "On a Mac, iPhone or iPad, it's Apple's Dictation, which comes with the device. On Windows 10 and 11 it's voice typing (press the Windows key and H), and in a browser it's Google Docs voice typing. If you want an app with more control for free, Superwhisper and Spokenly both have free plans that run speech models on your computer."

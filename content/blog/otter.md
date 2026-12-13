@@ -5,6 +5,7 @@ description: "Otter.ai alternatives with and without a bot in your call: Fathom,
 keyword: "otter ai alternatives"
 cluster: "meetings"
 date: "2026-12-11"
+updated: "2026-12-13"
 faqs:
   - q: "What is the best free alternative to Otter.ai?"
     a: "Fathom's free plan lists unlimited recordings and transcripts with AI summaries, using its bot or, in a beta on the Mac, no bot. Fireflies' free plan has unlimited transcription with limited AI summaries and 400 minutes of storage, and Granola's free Basic plan keeps 30 days of meeting history. All were checked on 11 December 2026."

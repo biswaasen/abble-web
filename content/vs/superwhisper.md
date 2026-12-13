@@ -5,6 +5,7 @@ description: "abble vs Superwhisper for Mac dictation, compared on price, speech
 keyword: "superwhisper"
 cluster: "rivals"
 date: "2026-12-11"
+updated: "2026-12-13"
 rival: "Superwhisper"
 faqs:
   - q: "How much does Superwhisper cost?"

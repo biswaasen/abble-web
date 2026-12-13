@@ -26,7 +26,6 @@ public/notch       notch screenshots from the app
 public/panels      panel screenshots from the app
 public/people      early users' photos, one per handle
 public/sky         the hero's sky backgrounds
-sheets/webhook.gs  Google Apps Script that saves sign ups to a sheet
 src/app            pages and routes
 src/components     home, blog, layout and ui pieces
 src/lib            content loading, prices, SEO and site details
@@ -53,17 +52,6 @@ faqs:
 When you change a post later, add `updated: "YYYY-MM-DD"` under `date` so the byline and sitemap show it.
 
 Clusters are listed in `src/lib/content.js`. Add a cover to `public/covers/blog/<key>.webp` and a banner to `public/banners/blog/<key>.webp`. The build stops if either is missing. Set `draft: true` to hide a post and `featured: true` to put it at the top of the blog.
-
-## Sign ups
-
-The form posts to `/api/signup`, which adds a row to a Google Sheet.
-
-1. Open the sheet, then Extensions, then Apps Script, and paste `sheets/webhook.gs`.
-2. In Project settings, add a script property `SECRET` with a long random value.
-3. Deploy it as a web app that runs as you and anyone can reach.
-4. On the host, set `SHEET_WEBHOOK_URL` to the web app address and `SHEET_SECRET` to the same secret.
-
-Without them the form says sign ups open soon.
 
 ## Deploy
 

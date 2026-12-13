@@ -5,7 +5,7 @@ description: "How AI note takers record Zoom, Meet and Teams calls with no bot i
 keyword: "ai note taker"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "Is there an AI note taker that doesn't join the call?"
     a: "Yes. Granola and abble record the audio on your own computer, so no bot appears in the call. Otter, Fireflies, Read and Fathom (in a beta for the Mac) also offer desktop recording without their bot, as of 11 December 2026."
@@ -76,7 +76,7 @@ Press fn twice, or use the menu, and abble records your microphone, labelled "Yo
 
 I wanted no tile in the call and no server in the middle, which is why it works this way. It also does less today: AI summaries are planned, not built. For now you drag the meeting out of the notch into ChatGPT or Claude as a Markdown file and ask for a summary, the action items or an email to send afterwards.
 
-The transcript separates you from everyone else, not each person, and you get no video. It isn't out yet: the private beta opens on 18 January 2027 and the public launch is 16 February 2027. If you want summaries emailed to your team automatically, video or Windows today, pick another tool.
+The transcript separates you from everyone else, not each person, and you get no video. If you want summaries emailed to your team automatically, video or Windows today, pick another tool.
 
 ## Get everyone's consent first
 
@@ -92,7 +92,7 @@ The law varies. Some countries and US states require everyone on a call to agree
 
 If you want it all automatic and don't mind a bot, I'd start with Fathom, Otter, Fireflies or Read, and compare their free plans first. If you want AI notes today without a bot, Granola is built for that. If your team is on Windows or phones, any of the others covers more platforms than abble.
 
-If you already pay for Zoom, check what your plan includes first with our [Zoom transcription guide](/blog/zoom-transcription). And if you want the audio to stay on your Mac, that's what we're building abble for. You get a private transcript and, for now, do the summary step yourself. If that sounds right, [get early access](/download).
+If you already pay for Zoom, check what your plan includes first with our [Zoom transcription guide](/blog/zoom-transcription). And if you want meeting audio to stay on your Mac, that's what we're building abble for. You get a private transcript and, for now, do the summary step yourself. If that sounds right, [download abble](/download) and try it free for 14 days.
 
 ## Sources
 

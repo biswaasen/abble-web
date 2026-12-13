@@ -30,7 +30,7 @@ const FAQS = [
   },
   {
     q: 'Does abble work offline?',
-    a: "Yes. Dictation and meeting transcripts use Apple's on-device speech engine, so they work without internet and your audio stays on your Mac.",
+    a: "Yes. Online, dictation goes to abble's cloud, which doesn't keep the audio. Offline, it runs on your Mac with Apple's speech engine, so it keeps working. Meeting transcripts are always made on your Mac, and their audio stays there.",
   },
   {
     q: 'Which Macs does abble work on?',
@@ -38,11 +38,11 @@ const FAQS = [
   },
   {
     q: 'How is abble different from Wispr Flow?',
-    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and it costs ${PRICE}, paid once.`,
+    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation keeps working offline, meetings stay on your Mac, and it costs ${PRICE}, paid once.`,
   },
   {
     q: 'When can I download abble?',
-    a: `The private beta opens on ${SITE.betaDate}, and abble launches on ${SITE.launchDate}. Leave your email and we'll send you the download.`,
+    a: "Now. Download it, sign in with Google and hold fn to talk. abble is free for 14 days.",
   },
 ];
 
@@ -59,7 +59,7 @@ export default function Home() {
         <div className="medium center">
           <h2 className="sh">pay <em>once</em>.</h2>
           <Plans />
-          <p className="works2">beta opens {SITE.betaDate.toLowerCase()}. <Link href="/pricing">see pricing ›</Link> <Link href="/teams">abble for teams ›</Link></p>
+          <p className="works2">free for 14 days. <Link href="/pricing">see pricing ›</Link> <Link href="/teams">abble for teams ›</Link></p>
         </div>
       </section>
 

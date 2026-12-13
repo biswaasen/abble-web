@@ -5,7 +5,7 @@ description: "Which free speech to text apps are good: Apple Dictation, Windows 
 keyword: "speech to text app free"
 cluster: "apps"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "Is there a free speech to text app?"
     a: "Yes, and you probably have one already. Macs have Dictation, Windows 11 has voice typing (Windows key + H), Google Docs has voice typing and Android has Gboard. On a Mac, Superwhisper and Spokenly also have free plans with no word cap when they run speech models on your computer."
@@ -97,7 +97,7 @@ On a Mac, start with Apple Dictation. If you want a key you hold in any app, you
 
 If you need any of these to work with no internet, read our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text) before you rely on it. For phones and Windows, see our list of [the best voice to text apps](/blog/voice-to-text-app).
 
-abble isn't free, so it isn't on this list: it costs $2.99, paid once, and we refund that if your post about it on X reaches 2,990 views. If you're on a recent Apple silicon Mac and also want meeting transcripts and Claude Code in the notch, you can [get early access](/download) to abble. And when you're ready to pay for something better, [the best dictation software](/blog/best-dictation-software) compares the paid apps.
+abble isn't free, so it isn't on this list: it costs $2.99, paid once, and we refund that if your post about it on X reaches 2,990 views. If you're on a recent Apple silicon Mac and also want meeting transcripts and Claude Code in the notch, you can [download abble](/download) and use it free for 14 days. And when you're ready to pay for something better, [the best dictation software](/blog/best-dictation-software) compares the paid apps.
 
 ## Sources
 

@@ -5,7 +5,7 @@ description: "How to get a Zoom transcription on a Mac: which plans save a trans
 keyword: "zoom transcription"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "Can you get a Zoom transcript on the free plan?"
     a: "Not one you can save. Zoom's free Basic plan has live captions, but since May 2026 they can't be saved, and the meeting transcript and cloud recording transcripts need Pro or higher. Basic does include AI meeting summaries for 3 hosted meetings a month."
@@ -85,7 +85,7 @@ Say you're a guest on a client's Zoom call, and the client is on Basic. With abb
 
 When the call ends, stop the recording. abble transcribes both sides on your Mac, with timestamps, using Apple's speech engine. You can drag the meeting out of the notch into any app as a Markdown file, and for a summary, drop it into ChatGPT or Claude and ask. abble's own AI summaries are planned.
 
-The same steps work for Meet, Teams or any other call app. abble costs $2.99, paid once, at our launch price, for unlimited meetings ([abble pricing](/pricing)). abble needs macOS 26 on Apple silicon, and the private beta opens on 18 January 2027.
+The same steps work for Meet, Teams or any other call app. abble costs $2.99, paid once, at our launch price, for unlimited meetings ([abble pricing](/pricing)). abble needs macOS 26 on Apple silicon.
 
 Compared with Zoom's cloud recording you get no video, and compared with a bot you don't get an automatic summary yet. What you do get is a transcript that never leaves your Mac, whatever plan the host is on.
 
@@ -99,7 +99,7 @@ Say it at the start, and stop if anyone objects. Rules on recording calls differ
 
 If you host on Pro or higher, turn on Meeting transcript before your next call and decide who can save it. You get every word in a file you keep. For a recording to share as well, add the cloud audio transcript, if the meeting is in English.
 
-If you're on Basic or a guest, ask the host first. If that isn't possible, or you'd rather the transcript stayed on your Mac, that's the gap we're building abble for, and you can [get early access](/download).
+If you're on Basic or a guest, ask the host first. If that isn't possible, or you'd rather the transcript stayed on your Mac, that's the gap we're building abble for, and you can [download it](/download) and use it free for 14 days.
 
 ## Sources
 

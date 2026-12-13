@@ -5,7 +5,7 @@ description: "Nuance discontinued Dragon for Mac in 2018. The Mac options I'd tr
 keyword: "dragon for mac"
 cluster: "mac"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "Is Dragon still available for Mac?"
     a: "No. Nuance discontinued Dragon Professional Individual for Mac effective 22 October 2018, and its knowledge base says it's no longer available to buy. Nuance's current Dragon products run on Windows, in the cloud with a Windows app, or on iOS and Android."
@@ -47,7 +47,7 @@ Dragon Anywhere Mobile runs on iOS and Android, in the US and Canada only, and n
 | VoiceInk | $25 to $159, paid once | Yes, with local models |
 | MacWhisper | Free, or Pro for €64 once | Yes |
 | Wispr Flow | Free with a weekly limit, or Pro from $12 a month | No |
-| abble | [$2.99, paid once](/pricing) | Yes, by default |
+| abble | [$2.99, paid once](/pricing) | Yes, with Apple's speech engine |
 
 ## Start with what Apple gives you
 
@@ -87,7 +87,7 @@ Wispr Flow says it removes filler words, adds punctuation and formats your writi
 
 ## abble, the one we make
 
-You hold fn and talk, and the text lands in whatever app you're in. By default it uses Apple's speech engine on the Mac, so it works offline and your audio stays there; cloud speech only runs if you turn it on. It keeps your own words, text replacements and a history of what you dictated.
+You hold fn and talk, and the text lands in whatever app you're in. Your speech is turned into text in abble's cloud, and when you're offline it falls back to Apple's speech engine on the Mac, so it still works. It keeps your own words, text replacements and a history of what you dictated.
 
 Press fn twice and it records the Mac's audio in a meeting, with no bot in the call and the transcript kept on your Mac. Always get everyone's consent first. Claude Code's questions, permission requests and plans drop from the MacBook notch as cards you answer with a click or by voice; risky commands still need a click.
 
@@ -103,7 +103,7 @@ If you need to run the Mac by voice, because typing hurts or for accessibility, 
 
 If you want Dragon itself, the closest you'll get on Apple hardware is Dragon Anywhere Mobile on an iPhone or iPad (US and Canada only). Otherwise it's Dragon Professional v16 on a Windows PC.
 
-If Apple's tool misbehaves, see our fixes for [Mac dictation that isn't working](/blog/mac-dictation-not-working). [Apple Dictation vs abble](/vs/apple-dictation) covers when the free tool is enough, and [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) is the full walkthrough. abble's private beta opens on 18 January 2027, with the public launch planned for 16 February 2027. See [abble's pricing](/pricing), or [get early access](/download).
+If Apple's tool misbehaves, see our fixes for [Mac dictation that isn't working](/blog/mac-dictation-not-working). [Apple Dictation vs abble](/vs/apple-dictation) covers when the free tool is enough, and [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) is the full walkthrough. See [abble's pricing](/pricing), or [download abble](/download) and use it free for 14 days.
 
 ## Sources
 

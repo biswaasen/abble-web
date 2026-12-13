@@ -5,7 +5,7 @@ description: "How to record a Zoom meeting on a Mac: local and cloud recording, 
 keyword: "how to record zoom meeting on mac"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "Can you record a Zoom meeting on the free plan?"
     a: "Yes, to your computer. Zoom's free Basic plan includes local recording in the desktop app for Mac, Windows and Linux. Cloud recording needs a licensed user on a Pro, Business or Enterprise account, and Basic meetings are limited to 40 minutes."
@@ -70,7 +70,7 @@ abble is the Mac app we make. It's mainly for dictation, and it also records mee
 
 Because it records on your Mac rather than inside Zoom, it doesn't depend on the host's plan or recording settings, which also means asking everyone first is up to you. You get a transcript, not a video, and there are no AI summaries yet; those are planned. It costs $2.99, paid once, at our launch price, with unlimited meeting recordings and no subscription.
 
-abble needs macOS 26 or later on Apple silicon. The private beta opens on 18 January 2027 and the public launch is 16 February 2027. You can [get early access](/download).
+abble needs macOS 26 or later on Apple silicon. You can [download it](/download) and use it free for 14 days.
 
 ## Ask before you record
 

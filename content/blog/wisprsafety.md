@@ -5,7 +5,7 @@ description: "Is Wispr Flow safe? Where your audio, screen text and transcripts 
 keyword: "is wispr flow safe"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "Is Wispr Flow safe to use?"
     a: "For everyday writing, yes, by the standards of cloud software. It encrypts data in transit and at rest, holds a SOC 2 Type II report, lets you switch off model training and storage, and promises not to sell your data. Every dictation is still transcribed in the cloud in the US, and on Free and Pro plans model training is on until you turn it off."
@@ -16,7 +16,7 @@ faqs:
   - q: "Does Wispr Flow use my voice to train its AI?"
     a: "Only if Improve the model for everyone is on, which Wispr's help centre says is the default for Free and Pro and locked off for Growth and Enterprise. Wispr says its outside AI providers don't train on your data. A dictation you report to Wispr can be used for training even with sharing off."
   - q: "Does Wispr Flow work offline?"
-    a: "No. Wispr's help centre says transcription needs an internet connection, and its security page says there is no offline version. abble, the Mac app we make, uses Apple's speech engine on the Mac by default, so it works offline."
+    a: "No. Wispr's help centre says transcription needs an internet connection, and its security page says there is no offline version. abble, the Mac app we make, switches to Apple's speech engine on the Mac when there's no connection, so it works offline."
 ---
 
 Say you're a lawyer dictating a quick note about a client into Slack. Before the words appear, the audio has gone to Wispr's servers in the US, with the app's name and, by default, some of the text on your screen.
@@ -81,13 +81,13 @@ And don't report a dictation that contains anything private.
 
 ## How abble handles your voice
 
-abble is the Mac dictation app we're building. You hold fn and talk, and the text lands in any app. By default it uses Apple's speech engine on the Mac, so your audio stays there and dictation works offline. Meetings you record with a double press of fn are transcribed on the Mac too, and the transcripts stay there.
+abble is the Mac dictation app we make. You hold fn and talk, and the text lands in any app. Your dictation audio goes to abble's cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and abble doesn't keep the audio. When your Mac is offline, abble uses Apple's speech engine on the Mac instead, so dictation still works. Meetings you record with a double press of fn are recorded and transcribed on the Mac, the audio and transcripts stay there, and no bot joins the call.
 
-I made that the default for the reasons in this post. If the audio never leaves the Mac, most of these switches stop mattering. Cloud speech is something you turn on yourself: today that means adding your own Groq key, and then your audio goes to Groq.
+Only your own vocabulary list and learned words go with your dictation audio, never text from your screen.
 
-abble gives up things for that. Wispr Flow cleans up filler words and spoken corrections today, and abble's version is only planned. Wispr runs on Mac, Windows, iPhone and Android, while abble is Mac only and needs macOS 26 or later on Apple silicon. And abble isn't out yet: the private beta opens on 18 January 2027, and the public launch is 16 February 2027.
+abble is behind in places. Wispr Flow cleans up filler words and spoken corrections today, and abble's version is only planned. Wispr runs on Mac, Windows, iPhone and Android, while abble is Mac only and needs macOS 26 or later on Apple silicon.
 
-abble costs $2.99, paid once, at our launch price, against $15 a month for Wispr Flow Pro. Our [Wispr Flow pricing guide](/blog/wispr-flow-pricing) has every plan, and [abble vs Wispr Flow](/vs/wispr-flow) puts the two side by side. You can also go back to [our list of Wispr Flow alternatives](/blog/wispr-flow-alternatives), or [get early access to abble](/download).
+abble costs $2.99, paid once, at our launch price, against $15 a month for Wispr Flow Pro. Our [Wispr Flow pricing guide](/blog/wispr-flow-pricing) has every plan, and [abble vs Wispr Flow](/vs/wispr-flow) puts the two side by side. You can also go back to [our list of Wispr Flow alternatives](/blog/wispr-flow-alternatives), or [download abble](/download) and use it free for 14 days.
 
 ## Sources
 

@@ -5,7 +5,7 @@ description: "What Wispr Flow costs in 2027, plan by plan, from its own pricing 
 keyword: "wispr flow pricing"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "Is Wispr Flow free?"
     a: "Yes. Wispr Flow has a free plan that needs no credit card and comes with a weekly word allowance. Wispr doesn't publish the number, and its help centre says the allowance differs by platform and account."
@@ -71,17 +71,17 @@ I'd weigh two things before paying. The first is cost: $144 a year per person is
 
 ## abble, a $2.99 alternative
 
-abble is the Mac dictation app we're building. It lives in the MacBook's notch: you hold fn, talk and let go, and the text is pasted into whatever app you're in. By default, speech is turned into text on your Mac with Apple's own engine, so it works offline and your audio doesn't leave the machine. I made that the default because needing a connection is one of the two things I'd hold against Wispr. The other is price.
+abble is the Mac dictation app we're building. It lives in the MacBook's notch: you hold fn, talk and let go, and the text is pasted into whatever app you're in. Speech is turned into text in abble's cloud, and when you're offline it falls back to Apple's own engine on your Mac, so it still works. I built it that way because needing a connection is one of the two things I'd hold against Wispr. The other is price.
 
 abble costs $2.99, paid once. There's no subscription and nothing extra to buy: unlimited dictation, unlimited meeting recordings and Claude Code cards in the notch are all included. If you post about abble on X and the post reaches 2,990 views, send us the link at hello@abble.si and we refund the $2.99.
 
 That's our launch price, so check [abble's pricing](/pricing) for the latest. Over a year, the gap is $144 for Wispr Flow Pro billed yearly against $2.99 for abble, and abble costs nothing more after that.
 
-abble gives up some things for that price. There's no free plan, so unlike Wispr you can't start without paying. It's Mac only and needs macOS 26 on Apple silicon. It doesn't clean up ums and false starts yet, though that's planned. It supports the languages Apple's engine supports, one at a time, which is fewer than Wispr's 100 plus. And it isn't out yet: the private beta opens on 18 January 2027, and the public launch is planned for 16 February 2027.
+abble gives up some things for that price. There's no free plan, only 14 free days. It's Mac only and needs macOS 26 on Apple silicon. It doesn't clean up ums and false starts yet, though that's planned. It works in one language at a time.
 
 ## What I'd do
 
-If you only dictate now and then, start on a free plan and see if you hit the weekly limit before paying anyone. If you dictate for hours on Windows or your phone, Wispr Pro billed yearly is the plan to buy, and students should claim the 50% off. If you're on a recent Mac and mostly want your words typed, offline, abble costs $2.99 once instead of $144 a year, and you can [get early access](/download).
+If you only dictate now and then, start on a free plan and see if you hit the weekly limit before paying anyone. If you dictate for hours on Windows or your phone, Wispr Pro billed yearly is the plan to buy, and students should claim the 50% off. If you're on a recent Mac and mostly want your words typed, offline, abble costs $2.99 once instead of $144 a year, and you can [download it](/download) and use it free for 14 days.
 
 For a feature by feature look, read our [abble vs Wispr Flow comparison](/vs/wispr-flow), or go back to the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) to see other apps and their prices.
 

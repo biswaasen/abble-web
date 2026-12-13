@@ -3,7 +3,6 @@
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import AppleMark from '@/components/ui/applemark';
-import { SITE } from '@/lib/site';
 import { cue } from '@/lib/sounds';
 
 const STORY = [
@@ -274,12 +273,12 @@ export default function Hero() {
     <section className="hero2">
       <div className="hero2-text">
         <h1>talk to <em>Claude Code</em>.<br /> type less everywhere else.</h1>
-        <p className="sub">it all runs from the fn key, and your voice stays on your Mac.</p>
+        <p className="sub">it all runs from the fn key.</p>
         <div className="cta2">
-          <a className="gbtn" href="/download"><AppleMark size={20} />join the beta</a>
+          <a className="gbtn" href="/download"><AppleMark size={20} />download</a>
           <a className="gbtn white" href="#how">see how it works</a>
         </div>
-        <p className="note">beta opens {SITE.betaDate.toLowerCase()}. macOS 26 or later.</p>
+        <p className="note">free for 14 days. macOS 26 or later.</p>
       </div>
 
       <div className="stage-wrap" ref={wrap}>

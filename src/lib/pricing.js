@@ -19,7 +19,7 @@ export const PLANS = [
     points: [
       'Unlimited dictation in every app',
       'Unlimited meeting recordings, no bot in the call',
-      'Speech to text on your Mac, offline',
+      'Fast cloud speech, works offline too',
       'Claude Code in the notch',
       'No cloud plan, nothing extra to buy',
     ],

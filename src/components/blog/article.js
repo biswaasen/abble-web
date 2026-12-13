@@ -77,7 +77,7 @@ export default function Article({ post }) {
             <div>
               <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
               <p>hold fn to dictate into any app, press it twice to record a meeting with no bot, and answer claude code from the notch. {PRICE}, paid once.</p>
-              <Link href="/download" className="gbtn sm"><AppleMark size={15} />join the beta</Link>
+              <Link href="/download" className="gbtn sm"><AppleMark size={15} />download</Link>
             </div>
           </aside>
         </div>

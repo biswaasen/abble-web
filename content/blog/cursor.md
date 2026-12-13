@@ -5,7 +5,7 @@ description: "Cursor voice mode, now in Grok Build: the dictation shortcuts, liv
 keyword: "cursor voice mode"
 cluster: "agents"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "Does Cursor have a voice mode?"
     a: "Yes, two kinds. Dictation, which Cursor first called Voice Mode, turns your speech into text in the chat input, and voice chat is a live spoken call with the agent, which answers out loud. Both are still there now that Cursor is called Grok Build."
@@ -68,9 +68,9 @@ It's free, and for many languages Apple processes it on the Mac. It stops by its
 
 abble is the other route, and it's ours, so weigh this part with that in mind. You hold fn, talk and let go, and the text lands wherever your cursor is: the agent's chat, a code comment, a commit message, a pull request description or the integrated terminal. It works the same in every other app.
 
-It uses Apple's speech engine on the Mac by default, so dictation works with no connection and your audio stays put. Cloud speech is optional and off until you turn it on. You can add the library and project names you use and set text replacements for code terms, so the spoken phrase "use effect" could type `useEffect`.
+It turns your speech into text in abble's cloud and falls back to Apple's speech engine on the Mac when you're offline, so dictation still works with no connection. You can add the library and project names you use and set text replacements for code terms, so the spoken phrase "use effect" could type `useEffect`.
 
-It's Mac only and needs macOS 26 or later on Apple silicon. The private beta opens on 18 January 2027 and the public launch is on 16 February 2027. abble costs $2.99, paid once, at our launch price. There's no subscription, and dictation is unlimited.
+It's Mac only and needs macOS 26 or later on Apple silicon. abble costs $2.99, paid once, at our launch price. There's no subscription, and dictation is unlimited.
 
 ## If you run Claude Code inside Cursor
 
@@ -95,12 +95,12 @@ Most people speak far faster than they type, and our post on [average typing spe
 | Where it works | Cursor's chat input | Agents Window, IDE, web, iOS | Any text field | Any text field on the Mac |
 | Talks back | No | Yes | No | No |
 | Answers agent prompts | No | A conversation with it | No | Claude Code's only, from the notch |
-| Where audio goes | Not stated in the docs | Grok Voice, zero retention with Privacy Mode | On the Mac in many languages | On the Mac by default |
+| Where audio goes | Not stated in the docs | Grok Voice, zero retention with Privacy Mode | On the Mac in many languages | abble's cloud, or the Mac when offline |
 | Needs | Cursor | Sign in, not an API key | Nothing extra | macOS 26, Apple silicon |
 
 If you only want to speak prompts to Cursor's agent, its own dictation is already there and costs nothing extra. If you'd rather talk things through and hear progress, try voice chat. If you want one key for the chat, the editor, the terminal and every other app, use macOS Dictation or a dictation app. Our roundup of [the best dictation software](/blog/best-dictation-software) compares them.
 
-For the wider picture, see [voice coding in 2027](/blog/voice-coding). For Claude Code, start with [how to talk to Claude Code with your voice](/blog/claude-code-voice). And to hold fn and talk into Cursor on your Mac, [get early access to abble](/download).
+For the wider picture, see [voice coding in 2027](/blog/voice-coding). For Claude Code, start with [how to talk to Claude Code with your voice](/blog/claude-code-voice). And to hold fn and talk into Cursor on your Mac, [download abble](/download) and use it free for 14 days.
 
 ## Sources
 

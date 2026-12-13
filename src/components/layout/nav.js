@@ -39,7 +39,7 @@ export default function Nav() {
           {LINKS.map(([href, label]) => <Link key={href} href={href} aria-current={on(href)}>{label}</Link>)}
         </div>
         <div className="bar-r">
-          <Link href="/download" className="gbtn sm"><AppleMark size={15} />join the beta</Link>
+          <Link href="/download" className="gbtn sm"><AppleMark size={15} />download</Link>
           <button type="button" className="menu-btn" aria-expanded={open} aria-controls="menu" aria-label={open ? 'Close menu' : 'Menu'} onClick={() => setOpen(!open)}>
             <i /><i />
           </button>
@@ -48,7 +48,7 @@ export default function Nav() {
       {open && (
         <div className="sheet" id="menu">
           {LINKS.map(([href, label]) => <Link key={href} href={href} onClick={close}>{label}</Link>)}
-          <Link href="/download" className="gbtn" onClick={close}><AppleMark />join the beta</Link>
+          <Link href="/download" className="gbtn" onClick={close}><AppleMark />download</Link>
         </div>
       )}
     </div>

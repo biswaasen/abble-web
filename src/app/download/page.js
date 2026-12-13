@@ -1,33 +1,35 @@
-import Signup from '@/components/ui/signup';
+import AppleMark from '@/components/ui/applemark';
+import Command from '@/components/ui/command';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
-  title: 'Download abble for Mac: Join the Beta',
-  description: `abble's private beta opens on ${SITE.betaDate} and it launches on ${SITE.launchDate}. Leave your email to get the download. Needs ${SITE.requirements}.`,
+  title: 'Download abble for Mac',
+  description: `Download abble, free for 14 days. Sign in with Google and hold fn to talk. Needs ${SITE.requirements}.`,
   path: '/download',
 });
 
 const STEPS = [
-  ['1', 'open abble', 'it settles into your notch. allow the microphone and accessibility when macos asks.'],
-  ['fn', 'hold fn and talk', 'click into any text box, hold fn and say it. let go, and it types where your cursor is.'],
-  ['2×', 'press fn twice', 'to record a meeting with no bot in the call. claude code’s questions drop from the notch on their own.'],
+  ['1', 'move it to applications', 'open the download and drag abble into your applications folder.'],
+  ['2', 'let it open', 'paste the command above into terminal. it’s only needed until abble is notarised by apple.'],
+  ['fn', 'sign in and talk', 'continue with google, allow accessibility, then hold fn in any text box and talk.'],
 ];
 
 export default function Download() {
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Download', path: '/download' }])} />
-      <section className="page-hero download">
+      <section className="page-hero">
         <div className="wrap">
           <img className="app-icon" src="/mascot.png" alt="abble’s app icon" width="96" height="96" />
-          <h1 className="sh">abble is almost <em>ready</em>.</h1>
-          <p className="ss">
-            the private beta opens on {SITE.betaDate.toLowerCase()}, and abble launches for everyone on {SITE.launchDate.toLowerCase()}. leave your
-            email and we&rsquo;ll send you the download.
-          </p>
-          <Signup source="download" cta="join the beta" />
-          <p className="fineprint">Needs {SITE.requirements}. One email when it&rsquo;s ready, nothing else.</p>
+          <h1 className="sh">download <em>abble</em>.</h1>
+          <p className="ss">free for 14 days. it updates itself, so this is the only download you need.</p>
+          <a className="gbtn get" href={SITE.download} download>
+            <AppleMark size={20} />download for mac
+          </a>
+          <p className="fineprint">then paste this into terminal to let macos open it</p>
+          <Command text={SITE.unblock} />
+          <p className="fineprint">Needs {SITE.requirements}.</p>
         </div>
       </section>
       <section className="block">

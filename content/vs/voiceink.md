@@ -5,7 +5,7 @@ description: "abble vs VoiceInk for Mac dictation: a $25 licence against $2.99, 
 keyword: "voiceink"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 rival: "VoiceInk"
 faqs:
   - q: "How much does VoiceInk cost?"
@@ -31,29 +31,29 @@ We make abble, so this is written by us, about a rival, and I say plainly where 
 | | abble | VoiceInk |
 | --- | --- | --- |
 | Price | [$2.99, paid once](/pricing) | Paid once: $25 (1 Mac), $39 (2), $49 (3), $159 (10) |
-| Free option | None. $2.99 once, refunded if your post about abble on X reaches 2,990 views | Trial of 7 days, or build it from source |
+| Free option | 14 free days. Then $2.99 once, refunded if your post about abble on X reaches 2,990 views | Trial of 7 days, or build it from source |
 | How you dictate | Hold fn, talk, let go | Your shortcut: push to talk, toggle, hybrid or double tap; fn works alone |
-| Speech engine | Apple's engine on the Mac, or Groq with your own key | Parakeet, Whisper, Nemotron, Cohere Transcribe, SenseVoice, Apple Speech, or cloud providers |
-| Works offline | Yes, by default | Yes, with a local model |
+| Speech engine | Whisper in abble's cloud, run by Groq, or Apple's engine on the Mac offline | Parakeet, Whisper, Nemotron, Cohere Transcribe, SenseVoice, Apple Speech, or cloud providers |
+| Works offline | Yes, with Apple's engine | Yes, with a local model |
 | AI clean up of filler words | Planned | Yes, in the cloud or on the Mac with VoiceInk Refine |
 | Your own words | Custom words and text replacements | Personal dictionary, word replacements and Auto Learn |
 | Meetings | Press fn twice; no bot; transcript stays on the Mac | Not a meeting tool, it says |
 | Audio file transcription | No | Yes |
 | Claude Code | Questions, permission requests and plans as cards in the notch | No Claude Code cards described |
 | Platforms | macOS 26 on Apple silicon only | macOS 15 or later, plus a separate iPhone and iPad app |
-| Available today | No, private beta opens 18 January 2027 | Yes |
+| Available today | Yes, free for 14 days | Yes |
 
 ## What they have in common
 
 Both work in any app: Slack, Gmail, Notion, a code editor. Both let you hold a key to talk, and VoiceInk's [shortcut docs](https://tryvoiceink.com/docs/shortcuts) say you can use fn on its own, so the feel can be close. Both let you teach them names and jargon, and both keep a history of what you dictated on your Mac.
 
-They can even share an engine. Apple's speech engine on the Mac is abble's default, and VoiceInk offers it as "Apple Speech" on macOS 26. Both also let you bring your own API key for cloud speech if you want it.
+They can even share an engine. Apple's speech engine on the Mac is abble's offline fallback, and VoiceInk offers it as "Apple Speech" on macOS 26. Both can also send your audio to the cloud: abble does it for dictation when you're online, and VoiceInk does it if you pick a cloud provider.
 
 ## Paying once, at two prices
 
 VoiceInk's [pricing page](https://tryvoiceink.com/pricing) lists four licences, each paid once: Solo at $25 for one Mac, Personal at $39 for two, Extended at $49 for three, and Startup at $159 for ten. All include lifetime updates and a money back guarantee for 14 days, and you get a free trial of 7 days first. The code is public, so you can also build VoiceInk yourself for free, while the paid licence adds the signed app, automatic updates and support.
 
-abble is $2.99, paid once, at our launch price. That covers unlimited dictation, unlimited meeting recordings and Claude Code in the notch, with no subscription and nothing extra to buy. There's no free plan or trial, but if your post about abble on X reaches 2,990 views, send us the link at hello@abble.si and we refund the $2.99.
+abble is $2.99, paid once, at our launch price. That covers unlimited dictation, unlimited meeting recordings and Claude Code in the notch, with no subscription and nothing extra to buy. There's no free plan, but you get 14 free days, and if your post about abble on X reaches 2,990 views, send us the link at hello@abble.si and we refund the $2.99.
 
 As an example, take one Mac over three years. VoiceInk Solo costs $25 once, with lifetime updates. abble costs $2.99 once, so it's still $2.99 by year three. Both are paid once, and abble is the cheaper of the two. VoiceInk's case rests on what you get for the difference: open source code, AI clean up today and a wide choice of models.
 
@@ -61,9 +61,9 @@ As an example, take one Mac over three years. VoiceInk Solo costs $25 once, with
 
 VoiceInk's [local models docs](https://tryvoiceink.com/docs/local-models) say local models transcribe on your Mac, your audio never leaves it, and they work offline. You download a model first, though Apple Speech has nothing to download. Its [privacy page](https://tryvoiceink.com/docs/privacy-and-data) spells out what goes out. Cloud transcription sends your audio to that provider, and cloud AI enhancement sends your text, your vocabulary and any context a prompt uses. To keep everything local, it says to use a local model, VoiceInk Refine or Ollama (or no AI), and local Auto Learn. Screen access is optional, and screen text is shared only when a prompt asks for it.
 
-abble's default is Apple's engine on the Mac, so dictation works offline and your audio stays on the Mac. Cloud speech only happens if you add your own Groq key, and then audio goes to Groq. Your dictation history stays on the Mac.
+abble sends your dictation audio to its cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and abble doesn't keep the audio. Only your own vocabulary list and learned words go with it, never text from your screen. When you're offline, abble falls back to Apple's engine on the Mac, so dictation still works. Your dictation history stays on the Mac.
 
-VoiceInk gives you more ways to keep your voice on your machine, and abble does it without asking you to choose. For other apps that work with no connection, see our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text).
+So VoiceInk can keep your voice on your Mac all the time, with a local model. abble does that for meetings, and for dictation only when you're offline. For other apps that work with no connection, see our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text).
 
 ## Meetings and Claude Code
 
@@ -81,13 +81,13 @@ You pay once, $25 for one Mac with lifetime updates. It's open source, with the 
 
 It gives you more control, with the models in the table plus your own custom models, and modes that switch model, prompt and output by app, website or spoken trigger.
 
-It reaches more machines, too. It runs on macOS 15 or later, including Intel Macs, where it recommends cloud transcription, and it sells a separate app for iOS and iPadOS 17 or later. abble needs macOS 26 on Apple silicon and is Mac only. VoiceInk also transcribes recordings, which abble doesn't, and it's out now, while abble's private beta opens on 18 January 2027.
+It reaches more machines, too. It runs on macOS 15 or later, including Intel Macs, where it recommends cloud transcription, and it sells a separate app for iOS and iPadOS 17 or later. abble needs macOS 26 on Apple silicon and is Mac only. VoiceInk also transcribes recordings, which abble doesn't.
 
 ## Where abble is better
 
 It costs less. Both are paid once, and abble's $2.99 is below VoiceInk's $25 for one Mac. You can also get the $2.99 back: post about abble on X, and if the post reaches 2,990 views, we refund it.
 
-Meetings are built in, with no bot in the call and the transcript kept on your Mac, and Claude Code's questions reach you in the notch. You also have fewer choices to make. One engine runs on the Mac by default, with no model to pick, and speech stays there unless you add a cloud key.
+Meetings are built in, with no bot in the call and the transcript kept on your Mac, and Claude Code's questions reach you in the notch. You also have fewer choices to make. There's no model to pick, and dictation switches to the Mac on its own when you're offline.
 
 ## Which one I'd pick
 
@@ -95,7 +95,7 @@ Pick VoiceInk if you like open source, want AI clean up now (even offline), want
 
 Pick abble if you're on a recent Apple silicon Mac, want dictation and meeting transcripts without a bot in one app, use Claude Code, or want the lowest price you can pay once.
 
-abble's private beta opens on 18 January 2027, and the public launch is planned for 16 February 2027. See [abble's pricing](/pricing), or [ask for early access](/download) now. If neither fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more.
+See [abble's pricing](/pricing), or [download abble](/download) now and use it free for 14 days. If neither fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more.
 
 ## Sources
 

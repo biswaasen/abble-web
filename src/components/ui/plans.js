@@ -17,7 +17,7 @@ export default function Plans() {
             </ul>
             {p.join && (
               <Link href="/download" className="gbtn">
-                <AppleMark size={20} />join the beta
+                <AppleMark size={20} />download
               </Link>
             )}
           </div>

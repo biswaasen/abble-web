@@ -5,7 +5,7 @@ description: "Superwhisper pricing explained: the free plan, Pro at $8.49 a mont
 keyword: "superwhisper pricing"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "How much does Superwhisper cost?"
     a: "Superwhisper has a free plan. Pro is $8.49 a month, $84.99 a year or $249.99 paid once, on its plans page as of 11 December 2026, and all three give you the same features. Enterprise pricing is by quote."
@@ -78,13 +78,13 @@ abble is $2.99, paid once, at our launch price. There's no subscription and noth
 
 Free is where Superwhisper wins. Its free plan gives you unlimited dictation on local models, and abble has no free plan at all. Meetings go the other way: Superwhisper's need Pro once the trial words are gone, while abble's $2.99 covers unlimited meeting recordings.
 
-The price gap buys real things. Superwhisper runs on Mac, Windows, iPhone, Android and Linux, according to its [introduction page](https://superwhisper.com/docs/get-started/introduction); abble is Mac only and needs macOS 26 on Apple silicon. Superwhisper's AI modes work today, while abble's AI clean-up is planned. Superwhisper lets you choose your model; abble uses Apple's engine on your Mac, with cloud speech through your own Groq key. And Superwhisper is out now, while abble's private beta opens on 18 January 2027. Our [abble vs Superwhisper comparison](/vs/superwhisper) goes feature by feature.
+The price gap buys real things. Superwhisper runs on Mac, Windows, iPhone, Android and Linux, according to its [introduction page](https://superwhisper.com/docs/get-started/introduction); abble is Mac only and needs macOS 26 on Apple silicon. Superwhisper's AI modes work today, while abble's AI clean-up is planned. Superwhisper lets you choose your model; abble uses Whisper in its cloud, run by Groq, and Apple's engine on your Mac when you're offline. Our [abble vs Superwhisper comparison](/vs/superwhisper) goes feature by feature.
 
 ## What I'd do
 
 Start on Superwhisper's free plan if you use one Apple silicon Mac and mostly dictate. If you need Pro and you're sure you'll keep it three years or more, buy lifetime; otherwise pay yearly. Skip monthly unless you're testing one Pro feature for a few weeks, and if you're a student, email for the 40% first.
 
-If you're on a Mac and also want meeting transcripts and Claude Code in the notch for less, see [abble's pricing](/pricing) and [get early access](/download). To see how another rival prices the same job, read [Wispr Flow pricing](/blog/wispr-flow-pricing), and for every other option, our [list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+If you're on a Mac and also want meeting transcripts and Claude Code in the notch for less, see [abble's pricing](/pricing), or [download it](/download) and use it free for 14 days. To see how another rival prices the same job, read [Wispr Flow pricing](/blog/wispr-flow-pricing), and for every other option, our [list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

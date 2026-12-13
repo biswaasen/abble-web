@@ -5,14 +5,14 @@ description: "Otter.ai alternatives with and without a bot in your call: Fathom,
 keyword: "otter ai alternatives"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "What is the best free alternative to Otter.ai?"
     a: "Fathom's free plan lists unlimited recordings and transcripts with AI summaries, using its bot or, in a beta on the Mac, no bot. Fireflies' free plan has unlimited transcription with limited AI summaries and 400 minutes of storage, and Granola's free Basic plan keeps 30 days of meeting history. All were checked on 11 December 2026."
   - q: "Is there an Otter alternative that doesn't join the call?"
     a: "Yes. Granola, Jamie, MacWhisper Pro and abble record from your own computer, and Fathom (in a beta on the Mac), Fireflies and Read have desktop modes without their bot. Otter's own desktop app can also record without a bot, on macOS 13 or later and Windows 10 or later."
   - q: "Which Otter alternative keeps the audio on my computer?"
-    a: "MacWhisper and abble. MacWhisper says it can process everything locally, and meeting recording is part of its €64 Pro licence, while abble transcribes with Apple's speech engine on the Mac by default. Otter, Fireflies, Fathom, Read and Granola send meeting audio to the cloud for transcription."
+    a: "MacWhisper and abble. MacWhisper says it can process everything locally, and meeting recording is part of its €64 Pro licence, while abble transcribes meetings with Apple's speech engine on the Mac. Otter, Fireflies, Fathom, Read and Granola send meeting audio to the cloud for transcription."
   - q: "How much does Otter.ai cost?"
     a: "Otter's Basic plan is free, with 300 transcription minutes a month and each conversation capped at 30 minutes. Pro is $16.99 a month or $8.33 a month billed yearly, and Business is $30 a month or $19.99 a month billed yearly. These prices come from Otter's pricing page, checked 11 December 2026."
 ---
@@ -98,7 +98,7 @@ abble is a dictation app first: hold fn, talk, and the text lands in whatever ap
 
 It costs $2.99, paid once, at our launch price, with unlimited dictation and unlimited meetings. There's no subscription.
 
-It does less than Otter. You get a transcript with no AI summaries or action items, so for a summary you'd take it to an AI tool yourself. It has no Windows, iPhone or web app. And it isn't out yet: the private beta opens on 18 January 2027 and the public launch is 16 February 2027.
+It does less than Otter. You get a transcript with no AI summaries or action items, so for a summary you'd take it to an AI tool yourself. It has no Windows, iPhone or web app.
 
 ## Get consent before you record
 
@@ -112,7 +112,7 @@ Recording laws differ between countries and US states, and some require everyone
 
 For the most from a free plan, I'd pick Fathom, if a bot or a Mac beta is fine. For meetings in many languages I'd pick Fireflies, and for coaching on how you speak, Read. For AI notes with no bot, Granola, or Jamie if your data must stay in the EU.
 
-If you want the audio to stay on your Mac, pick MacWhisper at €64, or abble at $2.99 if you also want dictation, both paid once. If you already pay for Zoom, check what your plan includes first with our guide to [transcribing a Zoom meeting on a Mac](/blog/zoom-transcription). If abble fits, see [what abble costs](/pricing) or [get early access](/download).
+If you want meeting audio to stay on your Mac, pick MacWhisper at €64, or abble at $2.99 if you also want dictation, both paid once. If you already pay for Zoom, check what your plan includes first with our guide to [transcribing a Zoom meeting on a Mac](/blog/zoom-transcription). If abble fits, see [what abble costs](/pricing) or [download it](/download) and use it free for 14 days.
 
 ## Sources
 

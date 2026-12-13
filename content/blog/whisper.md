@@ -6,7 +6,7 @@ description: "Whisper dictation works on a Mac with the right setup, at about 2 
 keyword: "whisper dictation"
 cluster: "silent"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "Can you use dictation while whispering?"
     a: "Yes. With the best cloud recognizers, normal whispers transcribe at about 2 to 9% word error rate. The usual failure is a voice detector dropping the whisper as silence, so use an app that records everything while you hold a key."
@@ -68,7 +68,7 @@ These are the changes I'd make, starting with the one that matters most.
 
 Open models that run on your own machine lose far more to whispering than the best cloud services. Fine tuning fixes most of it: about 30 hours of paired whispered and normal speech took one Mandarin model from 18.93% to 4.53% character error rate. Until the models on your Mac are tuned like that, the best whisper accuracy usually comes from the cloud.
 
-abble's default engine is Apple's speech engine on the Mac, which keeps your audio on your machine and works offline. Cloud speech is optional. For harder audio you can add your own Groq key. We haven't measured Apple's engine on whispers yet. It's one of the open questions in our research.
+abble sends dictation to its cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and falls back to Apple's speech engine on the Mac when you're offline. We haven't measured either on whispers yet. It's one of the open questions in our research.
 
 ## How private is a whisper?
 
@@ -84,7 +84,7 @@ If you want to dictate quietly now, whisper close to a mic you control, into an 
 
 Our own first experiment measures accuracy against whisper loudness: normal whispers, whispers inaudible at 1 m and whispers inaudible at 30 cm. We'll run them on AirPods Pro, the MacBook's mics with voice processing on and off, and a wired earbud, across several recognizers. If no common mic reaches about 10% WER at "inaudible at 1 m", the right feature is a whisper mode, not "silent dictation". The whole plan is in [silent speech without new hardware](/blog/silent-speech).
 
-Meanwhile, you can [hold fn and dictate into any app](/download) with abble, from the beta on 18 January 2027.
+Meanwhile, you can [hold fn and dictate into any app](/download) with abble, free for 14 days.
 
 ## Sources
 

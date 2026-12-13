@@ -5,13 +5,13 @@ description: "abble vs Aqua Voice: both use fn and record meetings with no bot. 
 keyword: "aqua voice"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 rival: "Aqua Voice"
 faqs:
   - q: "How much does Aqua Voice cost?"
     a: "Aqua Voice has a free plan with 2,000 words and your first 3 meetings. Pro is $10 a month billed yearly or $12 billed monthly, and Max is $19 a month billed yearly or $24 billed monthly. Students get 70% off Pro and Max, according to Aqua's pricing page on 11 December 2026."
   - q: "Does Aqua Voice work offline?"
-    a: "No. Aqua's download page says its Avalon model runs in the cloud, so there is no offline mode. abble uses Apple's speech engine on your Mac by default and works with no internet."
+    a: "No. Aqua's download page says its Avalon model runs in the cloud, so there is no offline mode. abble also transcribes dictation in the cloud, but falls back to Apple's speech engine on your Mac, so it works with no internet."
   - q: "Is Aqua Voice available on Windows?"
     a: "Yes. Aqua Voice runs on Windows 10 or 11, macOS 12.4 or later, iPhone with iOS 26 or later, and Android 10 or later. abble is a Mac app that needs macOS 26 on Apple silicon."
   - q: "Does Aqua Voice have a meeting note taker?"
@@ -22,7 +22,7 @@ faqs:
 
 Aqua Voice and abble look alike at first. On a Mac, both use fn as the default key: hold it, talk, let go, and the text appears where your cursor is. Both record meetings without a bot joining the call, though only Aqua has a free plan.
 
-The biggest difference is where your voice goes. Aqua Voice sends it to the cloud, where its own Avalon model runs, and has no offline mode. abble uses Apple's speech engine on your Mac by default and works with no internet. Aqua also runs on Windows, iPhone and Android and edits your text with AI today; abble is Mac only, and it costs $2.99, paid once, against $120 a year for Aqua Pro. For more apps side by side, see our guide to [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives).
+Both send your dictation to the cloud, so the difference is what happens offline. Aqua Voice runs its own Avalon model there and has no offline mode. abble falls back to Apple's speech engine on your Mac and keeps working with no internet. Aqua also runs on Windows, iPhone and Android and edits your text with AI today; abble is Mac only, and it costs $2.99, paid once, against $120 a year for Aqua Pro. For more apps side by side, see our guide to [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives).
 
 ## How I looked at it
 
@@ -40,12 +40,12 @@ Both paste into whatever app you're in, and both record calls by listening on yo
 | Free plan | None. $2.99 once, refunded if your post about abble on X reaches 2,990 views | 2,000 words and your first 3 meetings |
 | Platforms | Mac only | Mac, Windows, iPhone, Android |
 | Mac needed | macOS 26 on Apple silicon | macOS 12.4 or later, Intel too |
-| Speech engine | Apple's, on your Mac, or Groq with your own key | Aqua's Avalon model, in the cloud |
-| Works offline | Yes, by default | No |
+| Speech engine | Whisper in abble's cloud, Apple's on your Mac offline | Aqua's Avalon model, in the cloud |
+| Works offline | Yes, with Apple's speech engine | No |
 | AI clean-up | Planned | Yes, plus Edit Mode |
 | Meetings | Press fn twice, no bot | Notetaker, no bot, speaker labels and notes |
 | Claude Code | Questions and permissions as cards in the notch | Dictation into it, MCP server for Claude |
-| Out now? | Private beta opens 18 January 2027 | Yes |
+| Out now? | Yes, free for 14 days | Yes |
 
 ## Where your voice goes
 
@@ -53,9 +53,9 @@ Aqua's [download page](https://aquavoice.com/download) answers this directly: Aq
 
 A feature called Deep Context uses what's on your screen to get names and terms right. Its [guide](https://aquavoice.com/guide/deep-context) says it's off by default and needs screen capture permission.
 
-abble sits at the other end. Apple's engine runs on your Mac, so dictation works on a plane and your audio doesn't leave the machine. Cloud speech is optional, today with your own Groq key, and only then does audio go out. I made the local engine the default because a dictation app hears a lot of what you say at your desk, and I'd rather that stayed on your Mac unless you choose otherwise.
+abble's dictation goes to the cloud too, where Whisper large-v3-turbo, run by Groq, turns it into text, and abble doesn't keep the audio. Only your own vocabulary list and learned words go with it, never text from your screen. When you're offline, abble falls back to Apple's speech engine on your Mac, so dictation still works on a plane.
 
-A cloud model has upsides, and Aqua's home page says Avalon ranks first of 14 dictation apps on Voice Arena. That's its own claim; I haven't tested it. If accuracy on hard names matters more to you than working offline, that's a fair reason to pick Aqua. For apps that do work with no connection, see [offline speech to text on a Mac](/blog/offline-speech-to-text).
+Aqua's home page says Avalon ranks first of 14 dictation apps on Voice Arena. That's its own claim; I haven't tested it. If accuracy on hard names matters more to you than working offline, that's a fair reason to pick Aqua. For apps that do work with no connection, see [offline speech to text on a Mac](/blog/offline-speech-to-text).
 
 ## Price
 
@@ -63,7 +63,7 @@ Aqua's [pricing page](https://aquavoice.com/pricing) has four plans. Free gives 
 
 abble has one price: $2.99, paid once, at our launch price. That includes unlimited dictation, unlimited meeting recordings and Claude Code in the notch, with no subscription, and [abble's pricing page](/pricing) has the details. If you post about abble on X and the post reaches 2,990 views, send us the link at hello@abble.si and we refund the $2.99.
 
-Over a year, that's **$120 for Aqua Pro against $2.99 for abble**, and abble costs nothing more in year two. Two things are in Aqua's favour: a free plan you can try before paying anything, and student pricing that brings Pro down to $3 a month billed yearly.
+Over a year, that's **$120 for Aqua Pro against $2.99 for abble**, and abble costs nothing more in year two. Two things are in Aqua's favour: a free plan, where abble only has 14 free days, and student pricing that brings Pro down to $3 a month billed yearly.
 
 ## An example
 
@@ -91,11 +91,11 @@ It edits your words today. Aqua takes out filler words, formats lists, follows c
 
 Its meeting notes go further, with named speakers, written notes, next steps and decisions. abble gives you a transcript, and summaries are planned.
 
-It's built for teams and regulated work too, with SSO, SCIM, zero data retention and shared dictionaries on Business, and a BAA on Max and Business. Its [languages guide](https://aquavoice.com/guide/languages) lists 50 dictation languages. And it's out now, while abble's private beta opens on 18 January 2027.
+It's built for teams and regulated work too, with SSO, SCIM, zero data retention and shared dictionaries on Business, and a BAA on Max and Business. Its [languages guide](https://aquavoice.com/guide/languages) lists 50 dictation languages.
 
 ## Where abble is better
 
-abble works offline and keeps your voice on your Mac by default. Aqua has no offline mode.
+abble works offline, with Apple's speech engine on your Mac. Aqua has no offline mode.
 
 It costs less: $2.99 paid once against $120 a year for Aqua Pro, with unlimited meetings included, where Aqua needs Max for that.
 
@@ -105,7 +105,7 @@ And it answers Claude Code from the notch. If you run Claude Code all day, the c
 
 If you work across a Mac and a Windows PC or a phone, want AI clean-up now, or want written meeting notes, pick Aqua Voice. Its free plan is enough to find out if you like it.
 
-If you're on a recent Apple silicon Mac, want your voice to stay on it, and use Claude Code, abble fits better, at $2.99 paid once. You can [get early access](/download) before the private beta opens. If you're still choosing, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) covers the rest, and [abble vs Wispr Flow](/vs/wispr-flow) compares abble with Wispr Flow.
+If you're on a recent Apple silicon Mac, want dictation that works offline, and use Claude Code, abble fits better, at $2.99 paid once. You can [download abble](/download) and use it free for 14 days. If you're still choosing, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) covers the rest, and [abble vs Wispr Flow](/vs/wispr-flow) compares abble with Wispr Flow.
 
 ## Sources
 

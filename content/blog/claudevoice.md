@@ -5,6 +5,7 @@ description: "Claude voice mode is a spoken chat, while dictation gives you text
 keyword: "claude voice mode"
 cluster: "agents"
 date: "2026-12-11"
+updated: "2026-12-14"
 faqs:
   - q: "Does Claude have a voice mode?"
     a: "Yes. Anthropic's help centre describes voice mode as a full spoken conversation: you talk to Claude, and Claude talks back. It's on every plan, in the Claude mobile apps, Claude Desktop and on the web."
@@ -72,7 +73,7 @@ Most work talk doesn't happen in Claude at all. It's Slack replies, emails, docs
 
 On a Mac, [Apple Dictation](https://support.apple.com/guide/mac-help/mh40584/mac) works anywhere you can type; turn it on in System Settings > Keyboard > Dictation. Dictation apps do the same with more control, and our roundup of [free speech to text apps](/blog/free-speech-to-text-apps) covers the ones that cost nothing.
 
-This is also where abble fits. You hold fn in any app, Claude Code included, talk and let go, and the text is pasted in. Speech runs on your Mac with Apple's engine by default, so it works offline. When Claude Code asks a question, wants permission or proposes a plan, a card drops from the notch and you answer with a click or by voice. Risky commands still need a click, and it only works with Claude Code for now.
+This is also where abble fits. You hold fn in any app, Claude Code included, talk and let go, and the text is pasted in. Speech is turned into text in abble's cloud, and it falls back to Apple's engine on your Mac when you're offline, so it still works. When Claude Code asks a question, wants permission or proposes a plan, a card drops from the notch and you answer with a click or by voice. Risky commands still need a click, and it only works with Claude Code for now.
 
 If you code by voice more broadly, [voice coding](/blog/voice-coding) compares command tools like Talon with talking to agents, and we have a separate guide to [using your voice in Cursor](/blog/cursor-voice).
 
@@ -82,7 +83,7 @@ Use voice mode when you're away from your desk, want to think out loud, and are 
 
 If you're wondering whether talking really saves time over typing, we looked at the research in [average typing speed vs speaking speed](/blog/average-typing-speed).
 
-For every way to talk to Claude Code, including answering its questions from the notch, read [how to talk to Claude Code with your voice](/blog/claude-code-voice). If you'd like to try abble's notch cards, you can [get early access](/download); the private beta opens on 18 January 2027.
+For every way to talk to Claude Code, including answering its questions from the notch, read [how to talk to Claude Code with your voice](/blog/claude-code-voice). If you'd like to try abble's notch cards, you can [download it](/download) and use it free for 14 days.
 
 ## Sources
 

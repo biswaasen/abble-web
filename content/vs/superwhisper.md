@@ -1,11 +1,11 @@
 ---
 slug: superwhisper
 title: "abble vs Superwhisper"
-description: "abble vs Superwhisper for Mac dictation, compared on price, speech on your Mac, the notch, meetings and Claude Code cards, and where Superwhisper wins."
+description: "abble vs Superwhisper for Mac dictation, compared on price, offline use, the notch, meetings and Claude Code cards, and where Superwhisper wins."
 keyword: "superwhisper"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 rival: "Superwhisper"
 faqs:
   - q: "How much does Superwhisper cost?"
@@ -31,14 +31,14 @@ We make abble, so this comparison is written by us, about a rival. I've tried to
 | Price | [$2.99, paid once](/pricing) | Free, or Pro at $8.49 a month, $84.99 a year or $249.99 once |
 | Free plan | None. $2.99 once, refunded if your post about abble on X reaches 2,990 views | Unlimited dictation with local Whisper models, up to two modes without AI, and a Pro trial of 3,000 words |
 | How you dictate | Hold fn, talk, let go | Hold the right Command key by default, or press Option and Space to start and stop |
-| Speech engine | Apple's engine on the Mac, or Groq's Whisper with your own key | Local models (Whisper, plus Parakeet and Cohere Transcribe on Pro) or cloud models |
-| Works offline | Yes, by default | Yes, with a local model |
+| Speech engine | Whisper in abble's cloud, run by Groq, or Apple's engine on the Mac offline | Local models (Whisper, plus Parakeet and Cohere Transcribe on Pro) or cloud models |
+| Works offline | Yes, with Apple's engine | Yes, with a local model |
 | AI formatting | Planned | AI modes on Pro |
 | Meetings | Included; no bot; your mic and the Mac's audio, with timestamps | Pro, Mac only; no bot; speaker labels and a summary |
 | Transcribing files | No | Yes, on Pro |
 | Claude Code | Questions and permission prompts drop from the notch as cards | Not described on the pages we read |
 | Platforms | macOS 26 on Apple silicon only | macOS 14 or later (Apple silicon or Intel), Windows, iPhone, Android, Linux |
-| Available today | No, private beta opens 18 January 2027 | Yes |
+| Available today | Yes, free for 14 days | Yes |
 
 ## What they have in common
 
@@ -54,21 +54,21 @@ Take an example. Say you dictate every day for three years. Superwhisper Pro bil
 
 ## Offline use and privacy
 
-Both apps can keep your voice on your Mac, but they get there differently.
+Both apps work offline, but they get there differently.
 
 Superwhisper's [docs](https://superwhisper.com/docs/get-started/introduction) say its local voice models transcribe without a connection. AI formatting works offline only with its local S1-mini model, and only in Message or Mail mode, while other AI processing needs the internet. Its [quickstart](https://superwhisper.com/docs/get-started/quickstart) sets up your first mode with cloud models, so if you want offline, choose a local model in settings. The pricing page also notes that offline models only run really well on Apple silicon Macs.
 
-abble has one default: Apple's speech engine on the Mac, SpeechAnalyzer, which is built into macOS 26. You don't choose a model, and your audio doesn't leave the Mac. If you'd like Whisper, you can add your own Groq API key, and only then does audio go to Groq. I went with one default over a menu of models because I think most people would rather not compare speech models before they can type.
+abble sends your dictation to its cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and abble doesn't keep the audio. Only your own vocabulary list and learned words go with it, never text from your screen. When you're offline or the cloud is busy, abble falls back to Apple's speech engine on the Mac, SpeechAnalyzer, which is built into macOS 26. You don't choose a model either way. I went with that over a menu of models because I think most people would rather not compare speech models before they can type.
 
 ## Where Superwhisper is better
 
 Superwhisper does more today, and in plenty of places it's ahead.
 
-The biggest is choice. You get local Whisper models on the free plan, Parakeet and Cohere Transcribe on Pro, cloud models, and your own API keys, where abble gives you Apple's engine or Groq's Whisper. Superwhisper also has AI modes now, built in for messages, email and more, plus custom modes with your own instructions. abble's AI clean up is planned, not shipped.
+The biggest is choice. You get local Whisper models on the free plan, Parakeet and Cohere Transcribe on Pro, cloud models, and your own API keys, where abble picks for you: Whisper in its cloud, or Apple's engine offline. Superwhisper also has AI modes now, built in for messages, email and more, plus custom modes with your own instructions. abble's AI clean up is planned, not shipped.
 
-It has a free plan, with unlimited dictation on local models, while abble has none and costs $2.99. It runs on Windows, iPhone, Android and Linux, plus macOS 14 and Intel Macs, while abble needs macOS 26 on Apple silicon. It lists more than 100 languages. abble supports what Apple's engine supports, one language at a time.
+It has a free plan, with unlimited dictation on local models, while abble has none and costs $2.99. It runs on Windows, iPhone, Android and Linux, plus macOS 14 and Intel Macs, while abble needs macOS 26 on Apple silicon. It lists more than 100 languages, and abble works in one language at a time.
 
-Its meeting notes are richer, too. Superwhisper labels each speaker and writes a summary with decisions and action items, while abble splits the transcript into "You" and "Others", and summaries are planned. Pro also transcribes audio and video files you already have, which abble doesn't. Add one licence for all your devices, and Superwhisper is a strong buy. It's also out now, while abble's private beta opens on 18 January 2027.
+Its meeting notes are richer, too. Superwhisper labels each speaker and writes a summary with decisions and action items, while abble splits the transcript into "You" and "Others", and summaries are planned. Pro also transcribes audio and video files you already have, which abble doesn't. Add one licence for all your devices, and Superwhisper is a strong buy.
 
 ## Where abble is better
 
@@ -78,7 +78,7 @@ abble also lives in the notch. Live level bars show while you talk, Esc cancels,
 
 Meetings are included in the $2.99, with no limit on recordings. In Superwhisper they're a Pro feature once the trial words run out. abble records your mic and the Mac's audio from any call app, transcribes on the Mac, and lets you drag the transcript out as a Markdown file. Always get everyone's consent before you record.
 
-You also make fewer choices. One engine is on by default, and it works offline. If you don't want to compare speech models, that's a plus.
+You also make fewer choices. There's no speech model to pick, and it still works offline. If you don't want to compare speech models, that's a plus.
 
 ## Which one I'd pick
 
@@ -86,7 +86,7 @@ Pick Superwhisper if you want your own models, custom AI modes or file transcrip
 
 Pick abble if you're on a recent Apple silicon Mac, want to pay $2.99 once instead of a subscription, use Claude Code, or want meetings and dictation together in one notch app.
 
-abble's private beta opens on 18 January 2027, and the public launch is planned for 16 February 2027. You can [ask for early access](/download) today. If you're also looking at Wispr Flow, read our [Superwhisper vs Wispr Flow comparison](/vs/superwhisper-vs-wispr-flow), or go back to the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+You can [download abble](/download) today and use it free for 14 days. If you're also looking at Wispr Flow, read our [Superwhisper vs Wispr Flow comparison](/vs/superwhisper-vs-wispr-flow), or go back to the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

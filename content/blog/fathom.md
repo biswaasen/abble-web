@@ -5,7 +5,7 @@ description: "The best Fathom alternatives, with or without a bot in your call: 
 keyword: "fathom alternatives"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "What is the best free alternative to Fathom?"
     a: "Fathom's own free plan is hard to beat, with unlimited recordings and transcripts. Of the alternatives, Fireflies' free plan lists unlimited transcription with limited AI summaries, Otter's gives 300 minutes a month, and Granola's keeps 30 days of meeting history. All checked on 11 December 2026."
@@ -85,7 +85,7 @@ abble is the Mac app we make. It's a dictation app first: hold fn, talk, and the
 
 It transcribes with Apple's speech engine on the Mac, so the transcript stays on your computer. It costs $2.99, paid once, at our launch price, with unlimited meeting recordings and unlimited dictation. There's no free plan and no subscription.
 
-What it doesn't do yet: there are no AI summaries (they're planned), no video, and no Windows or phone app. It needs macOS 26 or later on Apple silicon, and the private beta opens on 18 January 2027. You can [get early access](/download).
+What it doesn't do yet: there are no AI summaries (they're planned), no video, and no Windows or phone app. It needs macOS 26 or later on Apple silicon. You can [download it](/download) and use it free for 14 days.
 
 ## Where Fathom is still better
 

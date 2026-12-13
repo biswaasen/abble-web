@@ -13,7 +13,7 @@ export default function Privacy() {
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">your voice is <em>yours</em>.</h1>
-          <p className="ss">last updated 13 december 2026. abble is in private beta, so this page will grow before launch.</p>
+          <p className="ss">last updated 14 december 2026.</p>
         </div>
       </section>
       <section className="simple">
@@ -22,12 +22,21 @@ export default function Privacy() {
             <h2>The app</h2>
             <ul>
               <li>
-                <strong>Dictation and meeting transcripts run on your Mac</strong> by default, using Apple&rsquo;s on-device speech engine.
-                Your audio is not sent to us or anyone else in that mode.
+                <strong>Dictation goes to abble&rsquo;s cloud.</strong> When you hold fn, the audio of that dictation is sent to abble&rsquo;s
+                server, which uses Groq to turn it into text and sends the text back. abble doesn&rsquo;t keep the audio or the text. When
+                you&rsquo;re offline, dictation runs on your Mac with Apple&rsquo;s on-device speech engine instead.
               </li>
               <li>
-                <strong>Optional cloud speech.</strong> If you choose to use a cloud speech service (Groq, with your own API key), the audio of
-                that dictation is sent to that service to be turned into text. It is off until you turn it on.
+                <strong>Your words, not your screen.</strong> With the audio, abble sends your vocabulary list and the names it has learned, so
+                they&rsquo;re spelled right. It never sends text from your screen.
+              </li>
+              <li>
+                <strong>Meetings stay on your Mac.</strong> Meeting recordings and transcripts are made on your Mac with Apple&rsquo;s on-device
+                speech engine. They are not sent to us or anyone else.
+              </li>
+              <li>
+                <strong>Your account.</strong> You sign in with Google. We keep your email, your Mac&rsquo;s name and how many minutes you
+                dictate each month, to run your trial and plan.
               </li>
               <li>
                 <strong>Your history stays on your Mac.</strong> Recent dictations and meeting transcripts are saved in files on your Mac so you
@@ -41,7 +50,6 @@ export default function Privacy() {
             </ul>
             <h2>This website</h2>
             <ul>
-              <li>If you join the beta, we keep your email, the page you signed up on, and your country, to send you the download and launch news. You can ask us to delete it at any time.</li>
               <li>We count visits with Vercel Web Analytics, which sets no cookies and doesn&rsquo;t identify you. We do not use advertising cookies.</li>
             </ul>
             <h2>Contact</h2>

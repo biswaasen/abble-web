@@ -22,7 +22,7 @@ const FAQS = [
   },
   {
     q: 'Does abble need the cloud?',
-    a: "No. Dictation and meeting transcripts use Apple's speech engine on your Mac, so they work offline and your audio stays on your Mac. If you want, you can add your own Groq key for cloud speech; nothing is sent anywhere unless you do.",
+    a: "For dictation online, yes: the audio goes to abble's cloud to be turned into text, and abble doesn't keep it. Offline, dictation runs on your Mac with Apple's speech engine, and meeting transcripts always do.",
   },
   {
     q: 'Do you have team plans?',
@@ -37,7 +37,7 @@ export default function Pricing() {
       <section className="page-hero">
         <div className="wrap">
           <h1 className="sh">talk all you like. pay <em>{PRICE}</em> once.</h1>
-          <p className="ss">no subscription, no cloud plan, nothing extra. the speech to text runs on your own mac, so it works offline.</p>
+          <p className="ss">no subscription, no cloud plan, nothing extra. and it works offline too.</p>
         </div>
       </section>
 
@@ -59,7 +59,7 @@ export default function Pricing() {
                 <tr>
                   <td className="us">abble</td>
                   <td className="us">{PRICE}, paid once</td>
-                  <td className="us">On your Mac</td>
+                  <td className="us">In the cloud, or on your Mac offline</td>
                 </tr>
                 {RIVALS.map((r) => (
                   <tr key={r.name}>

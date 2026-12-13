@@ -5,12 +5,12 @@ description: "The best Wispr Flow alternatives for Mac, from free Apple Dictatio
 keyword: "wispr flow alternatives"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "What is the best free alternative to Wispr Flow on a Mac?"
     a: "Apple Dictation is free and built into every Mac. If you want a dedicated app, Superwhisper's free plan gives you unlimited dictation with local Whisper models, and Spokenly's free plan gives you unlimited transcription on your Mac."
   - q: "Is there a Wispr Flow alternative that works offline?"
-    a: "Yes. Superwhisper, VoiceInk, MacWhisper and Spokenly can all run speech models on your Mac, Apple Dictation works on the device in many languages, and abble uses Apple's speech engine on the Mac by default. Wispr Flow's own help centre says it needs an internet connection."
+    a: "Yes. Superwhisper, VoiceInk, MacWhisper and Spokenly can all run speech models on your Mac, Apple Dictation works on the device in many languages, and abble falls back to Apple's speech engine on the Mac when you're offline. Wispr Flow's own help centre says it needs an internet connection."
   - q: "Is there a one-time purchase alternative to Wispr Flow?"
     a: "Yes. VoiceInk is paid once, from $25 for one Mac. MacWhisper Pro, Spokenly Local+ ($39), Superwhisper's Lifetime plan ($249.99) and abble ($2.99) are also paid once."
   - q: "Which Wispr Flow alternatives also work on Windows?"
@@ -41,7 +41,7 @@ Dictation is also transcribed in the cloud, which rules it out if you can't send
 | Apple Dictation | Free | In many languages |
 | Spokenly | Free; Local+ $39 once; Pro $144 a year | With local models |
 | Aqua Voice | Free to start; Pro $10 a month, Max $19, billed yearly | Not stated |
-| abble | $2.99, paid once | Yes, by default |
+| abble | $2.99, paid once | Yes, with Apple's speech engine |
 
 ## If you don't want to pay
 
@@ -89,13 +89,13 @@ It's free to start with 2,000 words, though the [pricing page](https://aquavoice
 
 abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is pasted into whatever app you're in, with your custom vocabulary and text replacements applied. Esc cancels.
 
-By default it uses Apple's speech engine, built into macOS 26, so it works offline and your audio stays on the Mac. I chose that default because the cloud and the connection are two of the reasons people leave Wispr, and a local engine removes both. Add your own Groq API key to use Whisper, and only then does audio go to Groq.
+Your dictation goes to abble's cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and abble doesn't keep the audio. When you're offline, it falls back to Apple's speech engine, built into macOS 26, so dictation still works. That fixes one reason people leave Wispr, the connection, but not the cloud: abble's dictation uses one too.
 
 Press fn twice to record your mic and the Mac's audio from any call app, with no bot joining. The transcript is made on the Mac, ready to drag out as a Markdown file, but ask everyone before you record. When Claude Code asks a question or needs permission, a card drops from the notch and you answer with a click or your voice.
 
 It costs **$2.99, paid once** ([pricing](/pricing)), with no subscription. Unlimited dictation, unlimited meeting recordings and Claude Code in the notch are all included. If you post about abble on X and the post reaches 2,990 views, send us the link at hello@abble.si and we refund the $2.99.
 
-Wispr is ahead in a few places. It has a free plan, and abble doesn't. Its editing is built, and ours is only planned. It detects which of its 100 plus languages you're speaking, while abble uses one at a time, and it runs on Windows and phones. abble needs macOS 26 or later on Apple silicon, and its private beta opens on 18 January 2027, with public launch on 16 February 2027. More in [abble vs Wispr Flow](/vs/wispr-flow).
+Wispr is ahead in a few places. It has a free plan, and abble doesn't. Its editing is built, and ours is only planned. It detects which of its 100 plus languages you're speaking, while abble uses one at a time, and it runs on Windows and phones. abble needs macOS 26 or later on Apple silicon. More in [abble vs Wispr Flow](/vs/wispr-flow).
 
 ## What I'd do
 
@@ -105,7 +105,7 @@ Otherwise, I'd start with Apple Dictation, since it's free. If it keeps cutting 
 
 A worked example: say you dictate every day and keep one app for three years. Wispr Flow Pro billed yearly comes to $432, Superwhisper Lifetime is $249.99, VoiceInk on one Mac is $25, and abble would be $2.99 in total at our launch price.
 
-If you want dictation, meetings and Claude Code in one cheap Mac app that works offline, that's why we built abble, and you can [get early access](/download). Not set on a Mac? Our roundup of [the best dictation software](/blog/best-dictation-software) covers Windows and phones too.
+If you want dictation, meetings and Claude Code in one cheap Mac app that works offline, that's why we built abble, and you can [download it](/download) and use it free for 14 days. Not set on a Mac? Our roundup of [the best dictation software](/blog/best-dictation-software) covers Windows and phones too.
 
 ## Sources
 

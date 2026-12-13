@@ -5,6 +5,7 @@ description: "How to turn on and use dictation on a Mac, step by step: the short
 keyword: "how to use dictation on mac"
 cluster: "mac"
 date: "2026-12-11"
+updated: "2026-12-14"
 faqs:
   - q: "What is the keyboard shortcut for dictation on a Mac?"
     a: "Press the Microphone key in the top row if your Mac has one. If it doesn't, open System Settings > Keyboard > Dictation and look at the Shortcut menu. You can pick one from the list, such as pressing fn twice, or make your own, like Option-Z."
@@ -22,7 +23,7 @@ Say you have a long reply to write and you'd rather say it than type it. Your Ma
 
 To use dictation on a Mac, turn it on in **System Settings > Keyboard > Dictation**. Then click where you want the text, press the Microphone key or your Dictation shortcut (or choose Edit > Start Dictation), and talk. Press Esc or the shortcut again when you're done. For many languages, the whole thing runs on the Mac itself.
 
-I'm building abble, a dictation app for the Mac that uses Apple's speech engine by default, so I wanted this guide to get the details right. Every step comes from Apple's own pages for macOS 27 and macOS Tahoe 26, checked on 11 December 2026. abble is ours, and it comes up at the end.
+I'm building abble, a dictation app for the Mac that falls back to Apple's speech engine when you're offline, so I wanted this guide to get the details right. Every step comes from Apple's own pages for macOS 27 and macOS Tahoe 26, checked on 11 December 2026. abble is ours, and it comes up at the end.
 
 ## Turn on Dictation
 
@@ -114,11 +115,11 @@ It also listens in one language at a time, and Apple's guide doesn't mention rem
 
 ## What I'd do
 
-Start with Apple Dictation. It costs nothing, and you'll find out quickly whether its limits cost you time. If they do, look for a dictation app that fixes them: a key you hold while you talk, a word list for your names and jargon, text replacements, and speech handled on the Mac so nothing leaves it.
+Start with Apple Dictation. It costs nothing, and you'll find out quickly whether its limits cost you time. If they do, look for a dictation app that fixes them: a key you hold while you talk, a word list for your names and jargon, text replacements, and dictation that still works offline.
 
 That's what we built abble around. You hold fn, talk and let go, and the text lands in whatever app you're in. We chose holding a key on purpose: dictation lasts exactly as long as you hold it, so a pause to think never ends it.
 
-By default abble uses Apple's speech engine built into macOS 26, so it works offline and your audio stays on your Mac. It also records meetings without a bot in the call (get everyone's consent first) and shows Claude Code's questions as cards from the notch. It needs macOS 26 or later on Apple silicon, and early access is by invite. You can [get early access here](/download).
+abble turns your speech into text in its cloud and falls back to Apple's speech engine built into macOS 26 when you're offline, so it still works with no connection. It also records meetings without a bot in the call (get everyone's consent first) and shows Claude Code's questions as cards from the notch. It needs macOS 26 or later on Apple silicon. You can [download it](/download) and use it free for 14 days.
 
 To compare first, our guide to [the best dictation software](/blog/best-dictation-software) covers free and paid picks for Mac and Windows, and [the best Wispr Flow alternatives](/blog/wispr-flow-alternatives) goes deeper on Mac apps. [Apple Dictation vs abble](/vs/apple-dictation) puts the two side by side, and if you write code, see [how to talk to Claude Code with your voice](/blog/claude-code-voice).
 

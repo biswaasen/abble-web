@@ -5,7 +5,7 @@ description: "abble vs MacWhisper: a file transcription app you pay for once, ag
 keyword: "macwhisper"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 rival: "MacWhisper"
 faqs:
   - q: "How much does MacWhisper cost?"
@@ -38,11 +38,11 @@ MacWhisper has grown past files, though. Its [website](https://www.macwhisper.co
 
 ## What abble is built around
 
-abble starts from one key. Hold fn, talk, let go, and the text is pasted where your cursor is. Speech runs on Apple's engine on your Mac by default, so it works offline with no model to download or choose. Cloud speech is optional, with your own Groq key. Our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text) covers why that default matters.
+abble starts from one key. Hold fn, talk, let go, and the text is pasted where your cursor is. Speech goes to abble's cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, with no model to download or choose. When you're offline, abble falls back to Apple's speech engine on your Mac. Our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text) covers why working offline matters.
 
 Press fn twice and abble records a meeting, with no bot in the call, and the transcript stays on your Mac. When Claude Code asks a question, wants permission to run a command or proposes a plan, a card drops from the notch and you answer with a click or by voice. Risky commands still need a click. Claude Code is the only agent we support for now.
 
-I kept it to one key and one engine on purpose: the fewer choices before your first sentence, the more likely you are to talk instead of type. abble needs macOS 26 on Apple silicon.
+I kept it to one key and no models to pick on purpose: the fewer choices before your first sentence, the more likely you are to talk instead of type. abble needs macOS 26 on Apple silicon.
 
 ## abble and MacWhisper side by side
 
@@ -54,10 +54,10 @@ I kept it to one key and one engine on purpose: the fewer choices before your fi
 | Live dictation | Hold fn in any app | A shortcut you set, in the website version |
 | Meetings | Press fn twice, no bot | Zoom, Teams, Slack and more, no bot, in beta |
 | Files and subtitles | No | Yes, with batch jobs and YouTube links |
-| Works offline | Yes, by default | Yes, with local models |
+| Works offline | Yes, with Apple's speech engine | Yes, with local models |
 | Claude Code | Questions and permission requests in the notch | A command line tool agents can call |
 | Mac needed | macOS 26 on Apple silicon | macOS 14 or later, Intel too |
-| Out now? | Private beta opens 18 January 2027 | Yes |
+| Out now? | Yes, free for 14 days | Yes |
 
 ## Live dictation
 
@@ -89,7 +89,7 @@ Files are the big one. Batch jobs, subtitles, YouTube links, watched folders, an
 
 It gives you more choice, too: several local models plus cloud transcription, AI providers from OpenAI and Anthropic to local models through Ollama, and integrations that send transcripts to Notion, Obsidian or a webhook. A command line tool lets your own scripts and agents drive it.
 
-And it reaches further. MacWhisper runs on macOS 14 or later, Intel Macs included, supports 100 languages and has an [iPhone and iPad app](https://docs.macwhisper.com/article/33-macwhisper-for-ios). It's on sale today.
+And it reaches further. MacWhisper runs on macOS 14 or later, Intel Macs included, supports 100 languages and has an [iPhone and iPad app](https://docs.macwhisper.com/article/33-macwhisper-for-ios).
 
 ## Where abble is better
 
@@ -97,7 +97,7 @@ abble wins when you speak live and often. Holding fn in any app is the whole int
 
 It also answers Claude Code from the notch. MacWhisper's command line tool lets an agent call MacWhisper, which is the other direction. abble brings the agent's questions to you while you're doing something else.
 
-You also set up less: one engine, on by default, working offline. And it costs less. abble is paid once, like MacWhisper Pro, but it's $2.99 at our launch price, and [abble's pricing page](/pricing) has the details.
+You also set up less: no model to download or choose, and it still works offline. And it costs less. abble is paid once, like MacWhisper Pro, but it's $2.99 at our launch price, and [abble's pricing page](/pricing) has the details.
 
 ## What I'd do
 
@@ -105,7 +105,7 @@ If most of your audio already exists as files, buy MacWhisper. It's the more com
 
 If most of your speaking happens live, at your desk, into Slack, a doc or Claude Code, try abble. If you do both, you could keep MacWhisper for the archive and use abble for the day.
 
-abble's private beta opens on 18 January 2027, and the public launch is planned for 16 February 2027. You can [get early access](/download) now. Superwhisper also handles files and dictation, so see [abble vs Superwhisper](/vs/superwhisper) too, or go back to [the full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+You can [download abble](/download) now and use it free for 14 days. Superwhisper also handles files and dictation, so see [abble vs Superwhisper](/vs/superwhisper) too, or go back to [the full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

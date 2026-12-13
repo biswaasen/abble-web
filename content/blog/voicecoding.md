@@ -5,7 +5,7 @@ description: "Voice coding in 2027: Talon's spoken commands compared with talkin
 keyword: "voice coding"
 cluster: "agents"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 faqs:
   - q: "What is voice coding?"
     a: "Voice coding is writing software by speaking instead of typing. With a command tool like Talon you speak letters, symbols and editing commands. With an AI coding agent such as Claude Code, Codex or Cursor, you describe the change in plain sentences and the agent writes the code."
@@ -77,9 +77,9 @@ That's the part abble handles. Claude Code's questions, permission requests and 
 
 It works through Claude Code's hooks, in Terminal or in Cursor's or VS Code's terminal, and doesn't read or answer Codex, Cursor's own agent or other agents today.
 
-For everything else, abble is dictation. Hold fn, talk and let go, and the text lands in Terminal, the Codex composer, Cursor's chat, a code comment or a commit message. It runs on Apple's speech engine on the Mac by default, so your audio stays on your Mac. Cloud speech is off unless you turn it on, and you can add your own names and text replacements for code terms.
+For everything else, abble is dictation. Hold fn, talk and let go, and the text lands in Terminal, the Codex composer, Cursor's chat, a code comment or a commit message. It turns your speech into text in abble's cloud, with Whisper large-v3-turbo run by Groq, and falls back to Apple's speech engine on the Mac when you're offline. You can add your own names and text replacements for code terms. Only your word list and learned words go with the audio, never text from your screen.
 
-It isn't hands free, and it's Mac only, on macOS 26 or later with Apple silicon. The private beta opens on 18 January 2027 and the public launch on 16 February 2027. It costs $2.99, paid once, at our launch price, with the notch cards and unlimited dictation included.
+It isn't hands free, and it's Mac only, on macOS 26 or later with Apple silicon. It costs $2.99, paid once, at our launch price, with the notch cards and unlimited dictation included.
 
 ## An example prompt
 
@@ -91,7 +91,7 @@ With Talon you'd write that fix yourself, command by command. With the agent, th
 
 If you can't or shouldn't use a keyboard and mouse, start with Talon. If you mostly direct agents on a Mac, use hold to talk dictation for prompts, plus your agent's own voice features. If you like to think out loud, try Codex's ChatGPT Voice or Cursor's voice chat, which talk back. If you run long Claude Code sessions and switch away, the notch cards save trips back to the terminal.
 
-Whatever you use, lead with the outcome, name the file, function and test, read before you send, and approve risky commands by hand. To go deeper, see [our Claude Code voice guide](/blog/claude-code-voice). To try the notch cards, [get early access to abble](/download).
+Whatever you use, lead with the outcome, name the file, function and test, read before you send, and approve risky commands by hand. To go deeper, see [our Claude Code voice guide](/blog/claude-code-voice). To try the notch cards, [download abble](/download) and use it free for 14 days.
 
 ## Sources
 

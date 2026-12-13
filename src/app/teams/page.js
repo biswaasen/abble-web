@@ -6,7 +6,7 @@ import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'abble for Teams: Talk to Claude Code, Record Calls With No Bot',
-  description: `Give your team abble: hold fn to talk to Claude Code, answer its questions from the notch, and record calls with no bot. Speech to text stays on each Mac. abble is ${PRICE} a person, paid once. Book a call to set up your team.`,
+  description: `Give your team abble: hold fn to talk to Claude Code, answer its questions from the notch, and record calls with no bot. Call transcripts stay on each Mac. abble is ${PRICE} a person, paid once. Book a call to set up your team.`,
   path: '/teams',
 });
 
@@ -15,19 +15,19 @@ const CALL = `mailto:${SITE.email}?subject=${encodeURIComponent('Book a call: ab
 const WHY = [
   ['fn', 'everyone talks to their agents', 'hold fn to prompt Claude Code by voice. its questions, permission requests and plans drop from the notch in Terminal, Cursor and VS Code, so nobody leaves an agent waiting.'],
   ['2×', 'calls with no bot', 'press fn twice to record a call from the mac itself. nobody in the call sees a bot, and the transcript is ready to hand to Claude.'],
-  ['mac', 'voice stays on the laptop', 'speech to text runs on each mac with apple’s on-device engine, and it works offline. cloud speech only happens if someone adds their own groq key.'],
+  ['mac', 'calls stay on the laptop', 'meetings are recorded and transcribed on each mac with apple’s speech engine. dictation goes to abble’s cloud, which doesn’t keep the audio, and works offline too.'],
 ];
 
 const START = [
   ['1', 'book a call', 'tell us how many people and which agents they use. we’ll work out seats and billing with you.'],
-  ['2', 'join the beta', `the private beta opens on ${SITE.betaDate.toLowerCase()}. your whole team gets in together.`],
+  ['2', 'download abble', 'everyone downloads it and signs in with google. it’s free for 14 days.'],
   ['3', 'install and talk', `abble needs ${SITE.requirements.replace('Apple silicon', 'apple silicon')}. it settles into the notch in a minute.`],
 ];
 
 const FAQS = [
   {
     q: 'Does any audio leave the Mac?',
-    a: "Not by default. Dictation and meeting transcripts use Apple's on-device speech engine, so the audio stays on the Mac and it works offline. Cloud speech only happens if someone adds their own Groq key.",
+    a: "Dictation audio does: it goes to abble's cloud to be turned into text, and abble doesn't keep it. Offline, dictation runs on the Mac with Apple's speech engine. Meeting audio and transcripts never leave the Mac.",
   },
   {
     q: 'Does a bot join our calls?',
@@ -50,12 +50,12 @@ export default function Teams() {
       <section className="page-hero">
         <div className="wrap">
           <h1 className="sh">abble for your <em>team</em>.</h1>
-          <p className="ss">your team talks to Claude Code from the fn key. voice stays on each mac, and no bot joins your calls.</p>
+          <p className="ss">your team talks to Claude Code from the fn key. calls stay on each mac, and no bot joins them.</p>
           <div className="cta2">
             <a className="gbtn" href={CALL}>book a call</a>
             <Link className="gbtn white" href="/pricing">see pricing</Link>
           </div>
-          <p className="note">abble is {PRICE} a person, paid once. beta opens {SITE.betaDate.toLowerCase()}.</p>
+          <p className="note">abble is {PRICE} a person, paid once. free for 14 days.</p>
         </div>
       </section>
 

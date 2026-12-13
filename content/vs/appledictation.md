@@ -5,13 +5,13 @@ description: "Apple Dictation vs abble, written by us: when the free tool built 
 keyword: "apple dictation"
 cluster: "mac"
 date: "2026-12-11"
-updated: "2026-12-13"
+updated: "2026-12-14"
 rival: "Apple Dictation"
 faqs:
   - q: "Is Apple Dictation good enough?"
     a: "For short messages, notes and replies, yes. It's free, works in any app, and in macOS 27 it runs on the Mac itself for 48 languages and regions. It gets in the way on long stretches, because it stops after 30 seconds of silence and Apple's guide doesn't describe a way to teach it your own words."
   - q: "Does abble use Apple's speech engine?"
-    a: "Yes, by default, which is why dictation works offline and your audio stays on the Mac. We don't claim it hears you better than Apple Dictation in that mode. Cloud speech is something you turn on, with your own Groq key."
+    a: "For meetings, and for dictation when your Mac is offline or abble's cloud is busy, which is why dictation still works offline. We don't claim it hears you better than Apple Dictation in that mode. Otherwise dictation goes to abble's cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and abble doesn't keep the audio."
   - q: "Is abble free like Apple Dictation?"
     a: "No. Apple Dictation costs nothing and has no word limit, and abble has no free plan. abble is $2.99, paid once, for unlimited dictation and meeting recordings, and we refund it if your post about abble on X reaches 2,990 views."
   - q: "Does abble work on iPhone or older Macs?"
@@ -31,20 +31,20 @@ We make abble, so we wrote this page and it's our view. I checked every Apple fa
 | Price | Free, no word limit | [$2.99, paid once](/pricing) |
 | How you start | Microphone key, a shortcut or Edit > Start Dictation | Hold fn and talk |
 | When it stops | Esc or the shortcut again, or 30 seconds without speech | When you let go of fn |
-| Where speech becomes text | On the Mac for 48 languages and regions, on Apple's servers for others | On the Mac with Apple's engine, unless you turn on cloud speech |
+| Where speech becomes text | On the Mac for 48 languages and regions, on Apple's servers for others | In abble's cloud with Whisper, or on the Mac with Apple's engine when offline |
 | Your own words | Not described in Apple's guide | Yes, plus text replacements and a history |
 | Tidying text | Better spelling, punctuation and capitals in macOS 27 (English, M3 or later, 12GB memory) | AI clean up of filler words is planned |
 | Meetings | Doesn't record meetings | Press fn twice; no bot, and the transcript stays on the Mac |
 | Claude Code | Dictate into it like any app | Questions, permission requests and plans as cards in the notch |
 | Running the Mac by voice | Voice Control, a separate free feature | Not a feature |
 | Platforms | Mac, iPhone, iPad | Mac only, macOS 26 or later on Apple silicon |
-| Available | Now | Private beta opens 18 January 2027 |
+| Available | Now | Now, free for 14 days |
 
 ## What they have in common
 
-Both type what you say into whatever text field you're in: a note, an email, a chat box, a terminal. Both keep speech on the Mac by default, and both work offline in that mode. For Apple Dictation that holds in the languages it processes on the Mac, and the text under Dictation in System Settings > Keyboard tells you if your dictation stays on the Mac.
+Both type what you say into whatever text field you're in: a note, an email, a chat box, a terminal. Both work offline. For Apple Dictation that holds in the languages it processes on the Mac, and the text under Dictation in System Settings > Keyboard tells you if your dictation stays on the Mac.
 
-abble's default engine is Apple's own speech engine on the Mac, so the audio never leaves it. We chose that on purpose: the engine ships with macOS 26 and runs offline, so your voice has no reason to leave by default. And neither asks for a subscription: Apple Dictation is free, and abble is $2.99, paid once.
+abble normally sends dictation to its cloud, but when you're offline it switches to Apple's own speech engine, which ships with macOS 26, so you can keep dictating. And neither asks for a subscription: Apple Dictation is free, and abble is $2.99, paid once.
 
 ## When Apple Dictation is enough
 
@@ -58,13 +58,11 @@ Apple Dictation is free with no cap, while abble costs $2.99 and has no free pla
 
 It reaches more devices. Apple Dictation works on iPhone and iPad, and Apple keeps Mac dictation guides for older versions of macOS, such as [Sequoia](https://support.apple.com/guide/mac-help/mh40584/15.0/mac/15.0). abble is Mac only and needs macOS 26 or later on Apple silicon.
 
-It covers more languages. [Apple lists 63 languages and regions](https://www.apple.com/macos/feature-availability/#dictation) for Dictation in macOS 27, and some of them, like Hindi (India), aren't on its list of languages processed on the Mac, so Apple handles them on its servers. abble's default engine runs only on the Mac. If you speak a language Apple only processes on its servers, that's a good reason to stay with Apple Dictation.
+It covers more languages. [Apple lists 63 languages and regions](https://www.apple.com/macos/feature-availability/#dictation) for Dictation in macOS 27, and some of them, like Hindi (India), aren't on its list of languages processed on the Mac, so Apple handles them on its servers. We haven't confirmed those languages in abble. If you speak a language Apple only processes on its servers, that's a good reason to stay with Apple Dictation.
 
 On newer Macs it tidies your text today. In macOS 27, Apple Intelligence improves spelling, punctuation and capitalisation in English on Macs with M3 or later and at least 12GB of memory, and automatic punctuation covers 33 languages and regions. abble's AI clean up is planned, not shipped.
 
 Apple also has [Voice Control](https://support.apple.com/guide/mac-help/use-voice-control-commands-mh40719/mac), a free feature for running the whole Mac by voice. You can open apps, click, select and replace text, and add up to 1,000 vocabulary terms. abble doesn't do any of that.
-
-And Apple Dictation is available now. abble's private beta opens on 18 January 2027, and the public launch is planned for 16 February 2027.
 
 ## Where abble is better
 
@@ -76,13 +74,13 @@ Meetings are the next difference. Press fn twice and abble records the Mac's aud
 
 If you use Claude Code, a card drops from the MacBook notch when it asks a question, wants permission or proposes a plan. You answer with a click, or hold fn and say it, and risky commands still need a click. It's included in the $2.99, and our guide to [talking to Claude Code with your voice](/blog/claude-code-voice) shows how it works.
 
-Last, abble has a cloud option for when Apple's engine struggles with your accent or vocabulary. That means your own Groq key, and audio only leaves your Mac if you turn it on.
+Last, abble doesn't rely on Apple's engine when you're online. Your dictation goes to abble's cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and your own word list goes with it.
 
 ## Privacy, side by side
 
 With Apple Dictation, read the text under Dictation in Keyboard settings to see if your dictation is processed on your Mac or sent to Siri servers. Apple notes that dictating into a search box is a different case. When you first turn Dictation on, Apple asks if you'll share audio recordings to help improve Siri and Dictation, and you can change that later in Privacy and Security > Analytics and Improvements.
 
-With abble, Apple's engine turns your speech into text on your Mac, and the audio stays there unless you switch on cloud speech. Meeting transcripts stay on the Mac too.
+With abble, your dictation goes to abble's cloud to be turned into text, and abble doesn't keep the audio. Only your own vocabulary list and learned words go with it, never text from your screen. When you're offline, Apple's engine does the work on your Mac. Meetings are recorded and transcribed on the Mac, and the audio and transcript stay there.
 
 ## Price
 
@@ -98,7 +96,7 @@ Pick Apple Dictation if you dictate short things, want it on your iPhone and iPa
 
 Pick abble if you dictate for long stretches and want to hold a key instead of having dictation stop at a long pause, or if you want your own words, meeting transcripts without a bot, or Claude Code.
 
-What I'd do is start with Apple Dictation. It costs nothing, and you'll find out quickly if its limits cost you time. If they do, [get early access to abble](/download). Weighing other apps too? See [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives), or, if you're coming from Dragon, [what to use instead of Dragon for Mac](/blog/dragon-for-mac-alternatives). Everything about the free tool is in our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac).
+What I'd do is start with Apple Dictation. It costs nothing, and you'll find out quickly if its limits cost you time. If they do, [download abble](/download) and try it free for 14 days. Weighing other apps too? See [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives), or, if you're coming from Dragon, [what to use instead of Dragon for Mac](/blog/dragon-for-mac-alternatives). Everything about the free tool is in our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac).
 
 ## Sources
 

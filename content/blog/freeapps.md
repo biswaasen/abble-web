@@ -15,12 +15,12 @@ faqs:
   - q: "Does Windows have free speech to text?"
     a: "Yes. On Windows 11, put your cursor in a text box and press Windows key + H to start voice typing. Microsoft says it uses online speech recognition from Azure Speech services, so it needs a connection."
   - q: "Which free dictation apps have word limits?"
-    a: "Wispr Flow's free plan has a weekly word limit that its pricing page doesn't put a number on. Aqua Voice's free plan includes 2,000 words, and abble's free plan gives 3,000 words a week. Apple Dictation, Superwhisper Free with local models and Spokenly Free have no word cap."
+    a: "Wispr Flow's free plan has a weekly word limit that its pricing page doesn't put a number on, and Aqua Voice's free plan includes 2,000 words. Apple Dictation, Superwhisper Free with local models and Spokenly Free have no word cap."
 ---
 
 A lot of free speech to text apps come with a word counter. You talk happily for a few days, the counter fills up, and then you're asked to pay. So the question I care about is which one you can keep using for free, every day, without watching a counter.
 
-The best free speech to text app is usually already on your device: Dictation on a Mac, voice typing on Windows 11, voice typing in Google Docs and Gboard on Android. If you'd pay for something better, our guide to [the best dictation software](/blog/best-dictation-software) covers paid apps too. For a free app on a Mac, **Superwhisper and Spokenly have free plans with no word cap** when they run speech models on your computer. Wispr Flow, Aqua Voice and abble have free plans with a limit.
+The best free speech to text app is usually already on your device: Dictation on a Mac, voice typing on Windows 11, voice typing in Google Docs and Gboard on Android. If you'd pay for something better, our guide to [the best dictation software](/blog/best-dictation-software) covers paid apps too. For a free app on a Mac, **Superwhisper and Spokenly have free plans with no word cap** when they run speech models on your computer. Wispr Flow and Aqua Voice have free plans with a limit.
 
 ## How I judged them
 
@@ -41,7 +41,6 @@ Accuracy depends on your voice, your microphone and your vocabulary, so try two 
 | MacWhisper Free | Mac | A free version; tiers not spelled out | On your Mac with local models |
 | Wispr Flow Free | Mac, Windows, iPhone, Android | A weekly allowance, no number given | Online |
 | Aqua Voice Free | Mac, Windows, iOS, Android | 2,000 words | Not stated |
-| abble Free | Mac | 3,000 words a week | On the Mac by default |
 
 Four of these come with something you already use. For the apps, what matters most is whether the free plan has a cap.
 
@@ -83,13 +82,11 @@ This is the group I'd look at first if you want a proper app on a Mac.
 
 [Aqua Voice's free plan](https://aquavoice.com/pricing) includes 2,000 words, on Mac, Windows, iOS and Android. Its pricing page doesn't say whether those words reset, or where speech is processed. Pro is $10 a month billed yearly.
 
-abble is ours. You hold fn, talk and let go, and the text lands in whatever app you're in. It uses Apple's speech engine on the Mac by default, so it works offline and your audio stays on your Mac. The free plan gives you 3,000 words a week, 3 meeting recordings a month with no bot in the call, and Claude Code's questions in the notch free for 3 months. It needs macOS 26 or later on Apple silicon, and it isn't out yet: the private beta opens on 18 January 2027.
-
 ## An example: how far a free cap goes
 
 Say you dictate about 800 words on a working day: a few emails, some Slack replies, notes from a call. Over five days, that's 4,000 words.
 
-abble's 3,000 words a week would cover about three and a half of those days. Aqua Voice's 2,000 free words would cover two and a half days, and its page doesn't say whether they come back. Wispr Flow doesn't publish its number, so you can't do this sum for it.
+Aqua Voice's 2,000 free words would cover two and a half of those days, and its page doesn't say whether they come back. Wispr Flow doesn't publish its number, so you can't do this sum for it.
 
 Apple Dictation, Windows voice typing, Superwhisper Free with a local model and Spokenly Free would cover the whole week, and the one after. That's why I'd start with one of those, and only move to a capped plan when it does something they can't.
 
@@ -99,7 +96,7 @@ On a Mac, start with Apple Dictation. If you want a key you hold in any app, you
 
 If you need any of these to work with no internet, read our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text) before you rely on it. For phones and Windows, see our list of [the best voice to text apps](/blog/voice-to-text-app).
 
-If you're on a recent Apple silicon Mac and also want meeting transcripts and Claude Code in the notch, you can [get early access](/download) to abble. And when you're ready to pay for something better, [the best dictation software](/blog/best-dictation-software) compares the paid apps.
+abble isn't free, so it isn't on this list: it costs $2.99, paid once, and we refund that if your post about it on X reaches 2,990 views. If you're on a recent Apple silicon Mac and also want meeting transcripts and Claude Code in the notch, you can [get early access](/download) to abble. And when you're ready to pay for something better, [the best dictation software](/blog/best-dictation-software) compares the paid apps.
 
 ## Sources
 

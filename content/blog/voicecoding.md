@@ -78,7 +78,7 @@ It works through Claude Code's hooks, in Terminal or in Cursor's or VS Code's te
 
 For everything else, abble is dictation. Hold fn, talk and let go, and the text lands in Terminal, the Codex composer, Cursor's chat, a code comment or a commit message. It runs on Apple's speech engine on the Mac by default, so your audio stays on your Mac. Cloud speech is off unless you turn it on, and you can add your own names and text replacements for code terms.
 
-It isn't hands free, and it's Mac only, on macOS 26 or later with Apple silicon. The private beta opens on 18 January 2027 and the public launch on 16 February 2027. The free plan includes 3,000 words a week, and Pro is $3.99 a month at our prices before launch.
+It isn't hands free, and it's Mac only, on macOS 26 or later with Apple silicon. The private beta opens on 18 January 2027 and the public launch on 16 February 2027. It costs $2.99, paid once, at our launch price, with the notch cards and unlimited dictation included.
 
 ## An example prompt
 

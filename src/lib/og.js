@@ -26,7 +26,7 @@ export function ogImage({ kicker, title, cluster = 'rivals' }) {
             <img src={dataUri(pub('mascot.png'), 'image/png')} width={48} height={48} alt="" />
             <span style={{ fontSize: 30, fontWeight: 700, letterSpacing: -1 }}>abble</span>
             {kicker && (
-              <span style={{ marginLeft: 8, padding: '6px 14px', borderRadius: 10, background: '#eef3ff', color: '#2f6bff', fontSize: 22, fontWeight: 600 }}>
+              <span style={{ marginLeft: 8, padding: '6px 14px', borderRadius: 10, background: '#eaf5ff', color: '#0a6ef0', fontSize: 22, fontWeight: 600 }}>
                 {kicker.toLowerCase()}
               </span>
             )}

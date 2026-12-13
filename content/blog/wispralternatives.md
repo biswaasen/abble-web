@@ -11,7 +11,7 @@ faqs:
   - q: "Is there a Wispr Flow alternative that works offline?"
     a: "Yes. Superwhisper, VoiceInk, MacWhisper and Spokenly can all run speech models on your Mac, Apple Dictation works on the device in many languages, and abble uses Apple's speech engine on the Mac by default. Wispr Flow's own help centre says it needs an internet connection."
   - q: "Is there a one-time purchase alternative to Wispr Flow?"
-    a: "Yes. VoiceInk is paid once, from $25 for one Mac. MacWhisper Pro, Spokenly Local+ ($39) and Superwhisper's Lifetime plan ($249.99) are also paid once."
+    a: "Yes. VoiceInk is paid once, from $25 for one Mac. MacWhisper Pro, Spokenly Local+ ($39), Superwhisper's Lifetime plan ($249.99) and abble ($2.99) are also paid once."
   - q: "Which Wispr Flow alternatives also work on Windows?"
     a: "Superwhisper, Spokenly and Aqua Voice all list Windows apps, and Spokenly has a Linux app too. VoiceInk, MacWhisper and abble are Mac apps."
 ---
@@ -40,7 +40,7 @@ Dictation is also transcribed in the cloud, which rules it out if you can't send
 | Apple Dictation | Free | In many languages |
 | Spokenly | Free; Local+ $39 once; Pro $144 a year | With local models |
 | Aqua Voice | Free to start; Pro $10 a month, Max $19, billed yearly | Not stated |
-| abble | Free, 3,000 words a week; Pro $3.99 a month or $36 a year | Yes, by default |
+| abble | $2.99, paid once | Yes, by default |
 
 ## If you don't want to pay
 
@@ -92,9 +92,9 @@ By default it uses Apple's speech engine, built into macOS 26, so it works offli
 
 Press fn twice to record your mic and the Mac's audio from any call app, with no bot joining. The transcript is made on the Mac, ready to drag out as a Markdown file, but ask everyone before you record. When Claude Code asks a question or needs permission, a card drops from the notch and you answer with a click or your voice.
 
-It's free for 3,000 words a week and 3 meeting recordings a month, and Pro is **$3.99 a month or $36 a year** ([pricing](/pricing)), about a quarter of Wispr's price.
+It costs **$2.99, paid once** ([pricing](/pricing)), with no subscription. Unlimited dictation, unlimited meeting recordings and Claude Code in the notch are all included. If you post about abble on X and the post reaches 2,990 views, send us the link at hello@abble.si and we refund the $2.99.
 
-Wispr is ahead in a few places. Its editing is built, and ours is only planned. It detects which of its 100 plus languages you're speaking, while abble uses one at a time, and it runs on Windows and phones. abble needs macOS 26 or later on Apple silicon, and its private beta opens on 18 January 2027, with public launch on 16 February 2027. More in [abble vs Wispr Flow](/vs/wispr-flow).
+Wispr is ahead in a few places. It has a free plan, and abble doesn't. Its editing is built, and ours is only planned. It detects which of its 100 plus languages you're speaking, while abble uses one at a time, and it runs on Windows and phones. abble needs macOS 26 or later on Apple silicon, and its private beta opens on 18 January 2027, with public launch on 16 February 2027. More in [abble vs Wispr Flow](/vs/wispr-flow).
 
 ## What I'd do
 
@@ -102,7 +102,7 @@ I'd stay with Wispr Flow if I relied on its editing, switched languages a lot, o
 
 Otherwise, I'd start with Apple Dictation, since it's free. If it keeps cutting you off, try Superwhisper's or Spokenly's free plan before paying for anything.
 
-A worked example: say you dictate every day and keep one app for three years. Wispr Flow Pro billed yearly comes to $432, Superwhisper Lifetime is $249.99, VoiceInk on one Mac is $25, and abble Pro billed yearly would be $108 at our prices before launch.
+A worked example: say you dictate every day and keep one app for three years. Wispr Flow Pro billed yearly comes to $432, Superwhisper Lifetime is $249.99, VoiceInk on one Mac is $25, and abble would be $2.99 in total at our launch price.
 
 If you want dictation, meetings and Claude Code in one cheap Mac app that works offline, that's why we built abble, and you can [get early access](/download). Not set on a Mac? Our roundup of [the best dictation software](/blog/best-dictation-software) covers Windows and phones too.
 

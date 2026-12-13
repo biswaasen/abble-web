@@ -78,7 +78,7 @@ That costs nothing and needs no new app. If one step doesn't suit you, swap it: 
 
 ## Where abble fits
 
-abble is the Mac app we make. Hold fn anywhere, talk, let go, and the text lands in whatever app you're using. By default it uses Apple's speech engine on your Mac, so it works offline. It's Mac only, for macOS 26 or later on Apple silicon. The free plan includes 3,000 words a week, and Pro is $3.99 a month before launch.
+abble is the Mac app we make. Hold fn anywhere, talk, let go, and the text lands in whatever app you're using. By default it uses Apple's speech engine on your Mac, so it works offline. It's Mac only, for macOS 26 or later on Apple silicon. It costs $2.99, paid once, at our launch price, with no subscription.
 
 Of the four kinds of tools above, it only does dictation. It doesn't read text aloud, and it doesn't tidy your wording for you yet; that's planned. If Apple's own Dictation already works for you, you may not need it. If you'd like to try it, the private beta opens on 18 January 2027 and you can [get early access](/download). For other options, our roundups of [the best dictation software](/blog/best-dictation-software) and [voice to text apps for Mac, iPhone and Windows](/blog/voice-to-text-app) cover free and paid picks.
 

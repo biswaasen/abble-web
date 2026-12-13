@@ -87,11 +87,11 @@ So I'd choose Superwhisper if privacy, offline use or price matters most, or you
 
 ## Where abble fits
 
-abble is a dictation app for the Mac that lives in the MacBook's notch: hold fn, talk, let go. Pro is $3.99 a month or $36 a year at our prices before launch, which undercuts both (see [abble's plans](/pricing)). It's offline by default, because it uses Apple's speech engine on the Mac, so you have no model to choose and your audio stays on your Mac.
+abble is a dictation app for the Mac that lives in the MacBook's notch: hold fn, talk, let go. It costs $2.99, paid once, at our launch price, which undercuts both Pro plans (see [abble's pricing](/pricing)). It's offline by default, because it uses Apple's speech engine on the Mac, so you have no model to choose and your audio stays on your Mac.
 
-Two more things set it apart. Claude Code's questions and permission prompts drop from the notch, and you answer with a click or your voice. And the free plan includes 3 meeting recordings a month, with no bot, transcribed on the Mac. Always get everyone's consent before you record.
+Two more things set it apart. Claude Code's questions and permission prompts drop from the notch, and you answer with a click or your voice. And meeting recordings are unlimited, with no bot, transcribed on the Mac. Always get everyone's consent before you record.
 
-Where it falls short: it needs macOS 26 on Apple silicon, its AI editing is still planned, and it only supports the languages Apple's engine handles, one at a time. The private beta opens on 18 January 2027. Compare it in detail in [abble vs Superwhisper](/vs/superwhisper) and [abble vs Wispr Flow](/vs/wispr-flow), or see the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+Where it falls short: it has no free plan, it needs macOS 26 on Apple silicon, its AI editing is still planned, and it only supports the languages Apple's engine handles, one at a time. The private beta opens on 18 January 2027. Compare it in detail in [abble vs Superwhisper](/vs/superwhisper) and [abble vs Wispr Flow](/vs/wispr-flow), or see the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

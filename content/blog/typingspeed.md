@@ -85,7 +85,7 @@ These studies don't measure quite the same thing. Typing studies count five char
 
 Take 1,000 words, counting input time only. On a phone at 36.2 words per minute that's about 28 minutes, and on a computer keyboard at 51.56 about 19. The fastest tenth of typists, at 89.56, need about 11. Speech recognition with corrections, at the lab's 153, takes about 6.5.
 
-For scale, abble's free plan includes 3,000 words a week. At the average typing speed that's about 58 minutes of keystrokes, and at the lab dictation speed about 20 minutes of talking.
+For scale, say you write 3,000 words a week. At the average typing speed that's about 58 minutes of keystrokes, and at the lab dictation speed about 20 minutes of talking.
 
 Typing still wins for small edits, since one character is quicker with a key than a sentence, and for symbols and code syntax, unless you use a command tool like Talon or describe the change to an AI agent; our post on [voice coding](/blog/voice-coding) covers both. An open office or a quiet train isn't the place to dictate a private email. And any speech engine can trip on names and jargon, though a personal word list helps.
 
@@ -95,7 +95,7 @@ If you write a lot, I'd talk the long parts and keep the keyboard for edits. On 
 
 abble, our Mac app, is built for this. Hold fn, talk and let go, and the text lands in any app. It runs on Apple's speech engine on the Mac by default, so it works offline and your audio stays put, and you can add your own words and text replacements. It's Mac only, on macOS 26 or later with Apple silicon.
 
-Beyond the free plan, Pro is $3.99 a month or $36 a year at our prices before launch. The private beta opens on 18 January 2027 and the public launch is on 16 February 2027. [Get early access](/download) to try it.
+It costs $2.99, paid once, at our launch price, with unlimited dictation and no subscription. The private beta opens on 18 January 2027 and the public launch is on 16 February 2027. [Get early access](/download) to try it.
 
 ## Sources
 

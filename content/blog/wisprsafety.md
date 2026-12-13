@@ -82,11 +82,11 @@ And don't report a dictation that contains anything private.
 
 abble is the Mac dictation app we're building. You hold fn and talk, and the text lands in any app. By default it uses Apple's speech engine on the Mac, so your audio stays there and dictation works offline. Meetings you record with a double press of fn are transcribed on the Mac too, and the transcripts stay there.
 
-I made that the default for the reasons in this post. If the audio never leaves the Mac, most of these switches stop mattering. Cloud speech is something you turn on yourself: today that means adding your own Groq key, and then your audio goes to Groq. Pro also has a planned cloud accuracy mode, up to 25 hours a month.
+I made that the default for the reasons in this post. If the audio never leaves the Mac, most of these switches stop mattering. Cloud speech is something you turn on yourself: today that means adding your own Groq key, and then your audio goes to Groq.
 
 abble gives up things for that. Wispr Flow cleans up filler words and spoken corrections today, and abble's version is only planned. Wispr runs on Mac, Windows, iPhone and Android, while abble is Mac only and needs macOS 26 or later on Apple silicon. And abble isn't out yet: the private beta opens on 18 January 2027, and the public launch is 16 February 2027.
 
-abble is free for 3,000 words a week, and Pro is $3.99 a month at our prices before launch, against $15 for Wispr Flow Pro. Our [Wispr Flow pricing guide](/blog/wispr-flow-pricing) has every plan, and [abble vs Wispr Flow](/vs/wispr-flow) puts the two side by side. You can also go back to [our list of Wispr Flow alternatives](/blog/wispr-flow-alternatives), or [get early access to abble](/download).
+abble costs $2.99, paid once, at our launch price, against $15 a month for Wispr Flow Pro. Our [Wispr Flow pricing guide](/blog/wispr-flow-pricing) has every plan, and [abble vs Wispr Flow](/vs/wispr-flow) puts the two side by side. You can also go back to [our list of Wispr Flow alternatives](/blog/wispr-flow-alternatives), or [get early access to abble](/download).
 
 ## Sources
 

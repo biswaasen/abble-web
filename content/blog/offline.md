@@ -13,7 +13,7 @@ faqs:
   - q: "How do I know if Mac dictation is processed on my Mac?"
     a: "Turn Dictation on, open System Settings, choose Keyboard and read the text under Dictation. It tells you if your dictation is processed on your Mac. If your language isn't on Apple's list for dictation on the device, it needs a connection."
   - q: "What is the best free offline speech to text app for Mac?"
-    a: "Apple Dictation is free and comes with every Mac. For an app, Superwhisper's free plan includes unlimited dictation with local Whisper models, and Spokenly's free plan includes unlimited transcription on the device. abble's free plan gives 3,000 words a week, processed on the Mac by default."
+    a: "Apple Dictation is free and comes with every Mac. For an app, Superwhisper's free plan includes unlimited dictation with local Whisper models, and Spokenly's free plan includes unlimited transcription on the device. abble isn't free, but for $2.99, paid once, it also processes speech on the Mac by default."
   - q: "Can AI clean-up of filler words work offline?"
     a: "Sometimes. VoiceInk Refine runs on the Mac with no API key or internet, on Apple silicon with at least 8 GB of memory. Superwhisper's AI formatting works offline only with its local S1-mini model in Message or Mail mode, and abble's AI clean up is planned."
 ---
@@ -29,7 +29,7 @@ I'm building abble, one of the apps here, so keep that in mind when you reach it
 | Tool | Offline? | What to know | Price |
 | --- | --- | --- | --- |
 | Apple Dictation | Yes, for 48 of 63 languages and regions | A speech model downloads first | Free |
-| abble (ours) | Yes, by default | Cloud speech only if you add it | Free for 3,000 words a week; Pro $3.99 a month or $36 a year |
+| abble (ours) | Yes, by default | Cloud speech only if you add it | $2.99, paid once |
 | Superwhisper | With a local model | Setup starts you on cloud models | Free; Pro from $8.49 a month |
 | VoiceInk | With a local model | Download a model, or use Apple Speech on macOS 26 | $25 once for one Mac |
 | MacWhisper | Yes | Built for transcribing files | Free; Pro €64 once |
@@ -56,9 +56,9 @@ It has limits. Dictation stops after 30 seconds of silence, listens for one lang
 
 You hold fn, talk and let go, and the text is pasted into whatever app you're in. The default is Apple's speech engine on the Mac, so dictation works offline and your audio stays on the Mac.
 
-I made that the default on purpose, so keeping your voice private doesn't depend on finding the right setting. Cloud speech is something you opt into: today that means adding your own Groq API key, and only then does audio go to Groq. A cloud accuracy mode on Pro, up to 25 hours a month, is planned.
+I made that the default on purpose, so keeping your voice private doesn't depend on finding the right setting. Cloud speech is something you opt into: today that means adding your own Groq API key, and only then does audio go to Groq. There's no cloud plan to buy from us.
 
-Meetings stay local too. Press fn twice and abble records the Mac's audio, no bot joins the call, and the transcript stays on your Mac, along with your dictation history. abble needs macOS 26 or later on Apple silicon, the Pro prices in the table are our prices before launch, and AI clean up of filler words is planned. The private beta opens on 18 January 2027, and you can [get early access to abble](/download) now.
+Meetings stay local too. Press fn twice and abble records the Mac's audio, no bot joins the call, and the transcript stays on your Mac, along with your dictation history. abble needs macOS 26 or later on Apple silicon, the $2.99 in the table is our launch price, and AI clean up of filler words is planned. The private beta opens on 18 January 2027, and you can [get early access to abble](/download) now.
 
 ## Superwhisper and VoiceInk need a local model
 
@@ -99,7 +99,7 @@ An app can transcribe offline and still send something out, usually through text
 
 For short notes in a supported language, use Apple Dictation. For a free app with more control, use Superwhisper or Spokenly with a local model. To pay once, pick VoiceInk, which can also clean up text on the Mac with Refine. For recordings, use MacWhisper.
 
-If you want dictation and meeting transcripts that stay on a recent Apple silicon Mac by default, that's why I built abble. You can [ask for early access](/download) before the private beta opens on 18 January 2027. For price, platforms and clean up across every major app, see [the best dictation software](/blog/best-dictation-software).
+If you want dictation and meeting transcripts that stay on a recent Apple silicon Mac by default, for $2.99 paid once, that's why I built abble. You can [ask for early access](/download) before the private beta opens on 18 January 2027. For price, platforms and clean up across every major app, see [the best dictation software](/blog/best-dictation-software).
 
 ## Sources
 

@@ -42,7 +42,7 @@ Prices are the cheapest paid plan for one person, per user per month, from each 
 | Read | Yes; desktop app without one | 5 transcripts a month, up to an hour each | $15 billed yearly, $19.75 monthly | Mac, Windows, iPhone, Android |
 | Granola | No | 30 days of meeting history | $14, billed monthly | Mac, Windows, iPhone, Android |
 | Jamie | No | 10 AI notes a month, up to 30 minutes each | €21 billed yearly, €25 monthly | Mac, Windows, iPhone, web |
-| abble | No | 3 recordings a month | [$3.99 a month or $36 a year](/pricing) | Mac only |
+| abble | No | None | [$2.99, paid once](/pricing) | Mac only |
 
 ## Alternatives that bring a bot
 
@@ -82,7 +82,7 @@ The free plan gives you 10 AI notes a month for meetings up to 30 minutes. Plus 
 
 abble is the Mac app we make. It's a dictation app first: hold fn, talk, and the words land in whatever app you're using. Press fn twice and it records the call from your Mac, with any call app, and no bot joins.
 
-It transcribes with Apple's speech engine on the Mac, so the transcript stays on your computer. The free plan includes 3 meeting recordings a month and 3,000 dictated words a week. Pro is $3.99 a month or $36 a year before launch, on up to 3 Macs.
+It transcribes with Apple's speech engine on the Mac, so the transcript stays on your computer. It costs $2.99, paid once, at our launch price, with unlimited meeting recordings and unlimited dictation. There's no free plan and no subscription.
 
 What it doesn't do yet: there are no AI summaries (they're planned), no video, and no Windows or phone app. It needs macOS 26 or later on Apple silicon, and the private beta opens on 18 January 2027. You can [get early access](/download).
 
@@ -90,7 +90,7 @@ What it doesn't do yet: there are no AI summaries (they're planned), no video, a
 
 Fathom's free plan lists unlimited recordings, and its help centre lists unlimited storage on both individual plans. Summaries come free too, with fewer templates after your fifth call of the month. Fireflies also lists unlimited free transcription, but limits summaries and keeps only 400 minutes of storage for the whole team.
 
-Take an example. Say you hold five customer calls a week on Google Meet, each about 45 minutes, so about 20 a month. On Fathom's free plan, all 20 get recorded, transcribed and summarised. Read's free plan would cover 5 of them. Otter's 300 free minutes would stop each call at 30 minutes and run out after 10. Jamie's free plan allows 10 notes of up to 30 minutes, and abble's covers 3 calls. Fireflies would transcribe them, but 900 minutes of meetings is more than its 400 minutes of free storage.
+Take an example. Say you hold five customer calls a week on Google Meet, each about 45 minutes, so about 20 a month. On Fathom's free plan, all 20 get recorded, transcribed and summarised. Read's free plan would cover 5 of them. Otter's 300 free minutes would stop each call at 30 minutes and run out after 10. Jamie's free plan allows 10 notes of up to 30 minutes. abble has no free plan, but for $2.99, paid once, it records and transcribes all 20, without summaries. Fireflies would transcribe them, but 900 minutes of meetings is more than its 400 minutes of free storage.
 
 So if the bot doesn't bother you, or you're on a Mac and fine with a beta, staying on Fathom's free plan may be the right call. The alternatives earn their place when the bot, Windows, Teams or your data matter more than the free allowance.
 

@@ -38,7 +38,7 @@ I'm building abble, a Mac dictation app in this list, so weigh my view of it acc
 | MacWhisper | Mac, iPhone, iPad | Free; Pro €64, paid once | On your Mac |
 | Spokenly | Mac, Windows, Linux, iPhone, Android | Free; Local+ $39 once; Pro $144 a year | Local or cloud |
 | Aqua Voice | Mac, Windows, iPhone, Android | Free to start; Pro $10 a month yearly | Not stated |
-| abble (ours) | Mac, macOS 26 on Apple silicon | Free for 3,000 words a week; Pro $3.99 a month | On the Mac by default |
+| abble (ours) | Mac, macOS 26 on Apple silicon | $2.99, paid once | On the Mac by default |
 
 ## What I'd look at first
 
@@ -46,7 +46,7 @@ Accuracy is what everyone asks about, and it's the hardest to compare. I found n
 
 Privacy is the bigger difference, and it's easy to check. A cloud app sends your audio to a server. A local app runs the speech model on your computer, so your words never leave it and it works on a plane. Our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text) goes deeper.
 
-Personal subscriptions run from $3.99 a month for abble Pro to $15 a month for Wispr Flow Pro billed monthly, with top tiers like Aqua Voice Max costing more. VoiceInk, MacWhisper Pro and Spokenly Local+ are paid once, and Superwhisper offers both.
+Personal subscriptions run from $8.49 a month for Superwhisper Pro to $15 a month for Wispr Flow Pro billed monthly, with top tiers like Aqua Voice Max costing more. VoiceInk, MacWhisper Pro and Spokenly Local+ are paid once, and so is abble, at $2.99. Superwhisper offers both.
 
 ## Start with what came with your computer
 
@@ -84,7 +84,7 @@ On an iPhone, turn on Enable Dictation in Settings under General and Keyboard. [
 
 Say you work on a Mac and dictate about 500 words a day, mostly Slack replies and notes after calls. That's 3,500 words a week, a figure I picked to keep the maths simple.
 
-Apple Dictation does it for free. abble's free plan stops at 3,000 words a week, so you'd need Pro at $36 a year. Superwhisper's free plan covers it with local models, VoiceInk is $25 once for one Mac, and Wispr Flow Pro billed yearly is $144 a year. Paying more buys extras: Wispr Flow's clean up, Superwhisper's control, or abble's meetings and Claude Code cards.
+Apple Dictation does it for free, and so does Superwhisper's free plan with local models. abble is $2.99, paid once, with no word limit, VoiceInk is $25 once for one Mac, and Wispr Flow Pro billed yearly is $144 a year. Paying more buys extras: Wispr Flow's clean up, Superwhisper's control, or abble's meetings and Claude Code cards.
 
 ## What I'd do
 
@@ -92,7 +92,7 @@ If you dictate now and then, or write mostly in Docs or Word, use what you alrea
 
 On a Mac, if you dictate daily, try two of Superwhisper's free plan, VoiceInk's trial and Wispr Flow's free tier, and keep whichever gets your words right. If privacy comes first, stay local with Superwhisper, VoiceInk, Spokenly or abble.
 
-I built abble for people who want dictation, meetings without a bot and Claude Code cards in one Mac app for $3.99 a month. Early access is by invite for now, and you can [get early access here](/download).
+I built abble for people who want dictation, meetings without a bot and Claude Code cards in one Mac app for $2.99, paid once. Early access is by invite for now, and you can [get early access here](/download).
 
 ## Sources
 

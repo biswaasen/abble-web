@@ -75,7 +75,7 @@ When Claude Code asks a question, wants permission or proposes a plan, a blue ca
 
 One rule we didn't bend: risky commands like `rm -rf` or `sudo` need a click. A word said across the room shouldn't be enough to delete a folder.
 
-abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. The private beta opens on 18 January 2027 and the public launch is on 16 February 2027. Claude Code cards are free for everyone for the first three months, then part of Pro at $3.99 a month; see [pricing](/pricing).
+abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. The private beta opens on 18 January 2027 and the public launch is on 16 February 2027. abble costs $2.99, paid once, with the Claude Code cards, unlimited dictation and unlimited meeting recordings all included; see [pricing](/pricing).
 
 Dictation runs on Apple's speech engine on the Mac by default, so your audio stays there, unless you add your own Groq API key to use Whisper. Then it goes to Groq.
 
@@ -93,7 +93,7 @@ You switch to your browser. In plan mode, a card shows Claude's plan, and you ho
 | Where audio goes | Anthropic's servers | On the Mac, many languages | On the Mac by default |
 | Answers Claude's questions | No | No | Yes, from the notch |
 | Needs | A Claude.ai account | Nothing extra | macOS 26, Apple silicon |
-| Cost | Included, not counted against usage | Free | Free plan, Pro $3.99 a month |
+| Cost | Included, not counted against usage | Free | $2.99, paid once |
 
 Only `/voice` runs on Linux and Windows, so start there if that's your system, or if you only want to speak prompts. If you want your speech to stay on your Mac, use macOS Dictation or an app that runs on the device. If you run long sessions and switch away while Claude works, the notch cards save you the trips back.
 

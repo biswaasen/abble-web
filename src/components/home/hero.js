@@ -284,7 +284,7 @@ export default function Hero() {
 
       <div className="stage-wrap" ref={wrap}>
         <div className="icons" aria-hidden="true">
-          <span className="ic" style={{ '--l': 88, '--t': -30, '--s': 86, '--d': 1.5, '--f': 6, '--glow': 'rgba(47, 107, 255, 0.25)' }}>
+          <span className="ic" style={{ '--l': 88, '--t': -30, '--s': 86, '--d': 1.5, '--f': 6, '--glow': 'rgba(255, 184, 0, 0.3)' }}>
             <img src="/mascot.png" alt="" width="86" height="86" />
           </span>
         </div>

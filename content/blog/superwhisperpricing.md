@@ -1,7 +1,7 @@
 ---
 slug: superwhisper-pricing
 title: "Superwhisper pricing explained"
-description: "Superwhisper pricing explained: the free plan, Pro at $8.49 a month, $84.99 a year or $249.99 once, student discounts, and how it compares with abble Pro."
+description: "Superwhisper pricing explained: the free plan, Pro at $8.49 a month, $84.99 a year or $249.99 once, student discounts, and how it compares with abble."
 keyword: "superwhisper pricing"
 cluster: "rivals"
 date: "2026-12-11"
@@ -15,7 +15,7 @@ faqs:
   - q: "Does Superwhisper have a student discount?"
     a: "Yes. Verified students, educators, academic institutions and nonprofits get 40% off list price. You have to email support before you buy, and it only works on purchases from superwhisper.com, not the App Store."
   - q: "Can I use one Superwhisper license on multiple devices?"
-    a: "Yes. One Pro licence covers all your devices, with no limit on Macs or Windows PCs, and it also works on iPhone and Android. abble Pro covers up to 3 Macs."
+    a: "Yes. One Pro licence covers all your devices, with no limit on Macs or Windows PCs, and it also works on iPhone and Android."
 ---
 
 Superwhisper pricing comes down to one Pro plan sold three ways. You can pay $8.49 a month, $84.99 a year or $249.99 once, and you get exactly the same features whichever you pick. Superwhisper also has a free plan, and team pricing on request.
@@ -24,7 +24,7 @@ So the real question is how to pay. Yearly is cheapest if you'll use it for one 
 
 ## How I looked at it
 
-I read Superwhisper's [plans page](https://superwhisper.com/docs/billing/plans) in its docs, its [pricing page](https://superwhisper.com/pricing) and its [enterprise page](https://superwhisper.com/for-enterprise), checked 11 December 2026. Every price below comes from one of those. We make abble, a rival Mac dictation app, and I compare Superwhisper with abble Pro near the end, so read that section as ours.
+I read Superwhisper's [plans page](https://superwhisper.com/docs/billing/plans) in its docs, its [pricing page](https://superwhisper.com/pricing) and its [enterprise page](https://superwhisper.com/for-enterprise), checked 11 December 2026. Every price below comes from one of those. We make abble, a rival Mac dictation app, and I compare Superwhisper with abble near the end, so read that section as ours.
 
 ## What the free plan includes
 
@@ -49,10 +49,9 @@ The plans page pitches monthly at $8.49 for trying Pro features. Yearly is $84.9
 | Superwhisper Pro, monthly | $8.49 a month | $101.88 | $305.64 | $509.40 |
 | Superwhisper Pro, yearly | $84.99 a year | $84.99 | $254.97 | $424.95 |
 | Superwhisper Pro, lifetime | $249.99 once | $249.99 | $249.99 | $249.99 |
-| abble Pro, monthly | $3.99 a month | $47.88 | $143.64 | $239.40 |
-| abble Pro, yearly | $36 a year | $36 | $108 | $180 |
+| abble | $2.99, paid once | $2.99 | $2.99 | $2.99 |
 
-The totals assume today's prices hold, and abble's are our prices before launch.
+The totals assume today's prices hold, and abble's is our launch price.
 
 Lifetime costs a little less than three yearly payments, and about the same as 30 monthly ones. So I'd read the table this way: if you're unsure you'll still use it in two years, pay yearly. If you're sure you will in three, lifetime is the cheaper path, and it keeps paying off after that.
 
@@ -72,11 +71,11 @@ Say you're a student who dictates essays and transcribes the odd recorded lectur
 
 At list price, three years of yearly Pro is $254.97 and lifetime is $249.99, close to a tie. The student discount is 40% off list price, so yearly drops to about $51 a year, or about $153 over the three years. Ask support whether it applies to lifetime too before you choose. Either way, ask before you pay, because Superwhisper won't apply it afterwards.
 
-## How it compares with abble Pro
+## How it compares with abble
 
-abble Pro is $3.99 a month or $36 a year at our prices before launch, on up to 3 Macs. Over three years that's $108, against $254.97 for Superwhisper's yearly plan. abble has no lifetime option, and at today's prices our yearly plan would take about seven years to reach Superwhisper's lifetime price.
+abble is $2.99, paid once, at our launch price. There's no subscription and nothing extra to buy: unlimited dictation, unlimited meeting recordings and Claude Code in the notch are all included. Over three years that's still $2.99, against $254.97 for Superwhisper's yearly plan and $249.99 for its lifetime licence. If you post about abble on X and the post reaches 2,990 views, send us the link at hello@abble.si and we refund the $2.99.
 
-The free plans work differently. Superwhisper gives you unlimited dictation on local models; abble gives you 3,000 words a week. But abble's free plan includes 3 meeting recordings a month, where Superwhisper's meetings need Pro once the trial words are gone, and Claude Code's questions in the notch are free for the first 3 months.
+Free is where Superwhisper wins. Its free plan gives you unlimited dictation on local models, and abble has no free plan at all. Meetings go the other way: Superwhisper's need Pro once the trial words are gone, while abble's $2.99 covers unlimited meeting recordings.
 
 The price gap buys real things. Superwhisper runs on Mac, Windows, iPhone, Android and Linux, according to its [introduction page](https://superwhisper.com/docs/get-started/introduction); abble is Mac only and needs macOS 26 on Apple silicon. Superwhisper's AI modes work today, while abble's AI clean-up is planned. Superwhisper lets you choose your model; abble uses Apple's engine on your Mac, with cloud speech through your own Groq key. And Superwhisper is out now, while abble's private beta opens on 18 January 2027. Our [abble vs Superwhisper comparison](/vs/superwhisper) goes feature by feature.
 
@@ -84,7 +83,7 @@ The price gap buys real things. Superwhisper runs on Mac, Windows, iPhone, Andro
 
 Start on Superwhisper's free plan if you use one Apple silicon Mac and mostly dictate. If you need Pro and you're sure you'll keep it three years or more, buy lifetime; otherwise pay yearly. Skip monthly unless you're testing one Pro feature for a few weeks, and if you're a student, email for the 40% first.
 
-If you're on a Mac and also want meeting transcripts and Claude Code in the notch for less, see [abble's plans](/pricing) and [get early access](/download). To see how another rival prices the same job, read [Wispr Flow pricing](/blog/wispr-flow-pricing), and for every other option, our [list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+If you're on a Mac and also want meeting transcripts and Claude Code in the notch for less, see [abble's pricing](/pricing) and [get early access](/download). To see how another rival prices the same job, read [Wispr Flow pricing](/blog/wispr-flow-pricing), and for every other option, our [list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

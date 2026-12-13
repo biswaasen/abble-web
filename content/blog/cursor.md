@@ -69,7 +69,7 @@ abble is the other route, and it's ours, so weigh this part with that in mind. Y
 
 It uses Apple's speech engine on the Mac by default, so dictation works with no connection and your audio stays put. Cloud speech is optional and off until you turn it on. You can add the library and project names you use and set text replacements for code terms, so the spoken phrase "use effect" could type `useEffect`.
 
-It's Mac only and needs macOS 26 or later on Apple silicon. The private beta opens on 18 January 2027 and the public launch is on 16 February 2027. The free plan includes 3,000 words a week, and Pro is $3.99 a month or $36 a year at our prices before launch.
+It's Mac only and needs macOS 26 or later on Apple silicon. The private beta opens on 18 January 2027 and the public launch is on 16 February 2027. abble costs $2.99, paid once, at our launch price. There's no subscription, and dictation is unlimited.
 
 ## If you run Claude Code inside Cursor
 

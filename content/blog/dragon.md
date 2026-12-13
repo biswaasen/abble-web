@@ -46,7 +46,7 @@ Dragon Anywhere Mobile runs on iOS and Android, in the US and Canada only, and n
 | VoiceInk | $25 to $159, paid once | Yes, with local models |
 | MacWhisper | Free, or Pro for €64 once | Yes |
 | Wispr Flow | Free with a weekly limit, or Pro from $12 a month | No |
-| abble | Free, or [Pro at $3.99 a month](/pricing) | Yes, by default |
+| abble | [$2.99, paid once](/pricing) | Yes, by default |
 
 ## Start with what Apple gives you
 
@@ -90,11 +90,11 @@ You hold fn and talk, and the text lands in whatever app you're in. By default i
 
 Press fn twice and it records the Mac's audio in a meeting, with no bot in the call and the transcript kept on your Mac. Always get everyone's consent first. Claude Code's questions, permission requests and plans drop from the MacBook notch as cards you answer with a click or by voice; risky commands still need a click.
 
-It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. The free plan gives you 3,000 words a week and 3 meeting recordings a month. Pro is $3.99 a month or $36 a year at our prices before launch.
+It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. It costs $2.99, paid once, at our launch price, with unlimited dictation and unlimited meeting recordings. There's no subscription.
 
 ## What a year costs, as an example
 
-Say you dictate on one Mac and want more than the free tools. For a year, VoiceInk is $25 paid once, abble Pro is $36 at our price before launch, Superwhisper Pro is $84.99, and Wispr Flow Pro comes to $144 at $12 a month billed yearly.
+Say you dictate on one Mac and want more than the free tools. For a year, abble is $2.99 paid once at our launch price, VoiceInk is $25 paid once, Superwhisper Pro is $84.99, and Wispr Flow Pro comes to $144 at $12 a month billed yearly.
 
 ## What I'd do
 
@@ -102,7 +102,7 @@ If you need to run the Mac by voice, because typing hurts or for accessibility, 
 
 If you want Dragon itself, the closest you'll get on Apple hardware is Dragon Anywhere Mobile on an iPhone or iPad (US and Canada only). Otherwise it's Dragon Professional v16 on a Windows PC.
 
-If Apple's tool misbehaves, see our fixes for [Mac dictation that isn't working](/blog/mac-dictation-not-working). [Apple Dictation vs abble](/vs/apple-dictation) covers when the free tool is enough, and [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) is the full walkthrough. abble's private beta opens on 18 January 2027, with the public launch planned for 16 February 2027. See [abble's plans and pricing](/pricing), or [get early access](/download).
+If Apple's tool misbehaves, see our fixes for [Mac dictation that isn't working](/blog/mac-dictation-not-working). [Apple Dictation vs abble](/vs/apple-dictation) covers when the free tool is enough, and [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) is the full walkthrough. abble's private beta opens on 18 January 2027, with the public launch planned for 16 February 2027. See [abble's pricing](/pricing), or [get early access](/download).
 
 ## Sources
 

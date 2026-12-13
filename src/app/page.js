@@ -4,14 +4,14 @@ import Features from '@/components/home/features';
 import Love from '@/components/home/love';
 import Faq from '@/components/ui/faq';
 import Plans from '@/components/ui/plans';
-import { PRICING, money } from '@/lib/pricing';
+import { PRICE, VIEWS } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: "abble: Answer AI Agents and Dictate from Your Mac's Notch",
   description:
-    "Talk to Claude Code and type less everywhere else, all from your Mac's fn key: hold it to dictate in any app, press it twice to record a meeting with no bot, and answer your agent from the notch. Free to start.",
+    `Talk to Claude Code and type less everywhere else, all from your Mac's fn key: hold it to dictate in any app, press it twice to record a meeting with no bot, and answer your agent from the notch. ${PRICE}, paid once.`,
   path: '/',
 });
 
@@ -25,8 +25,8 @@ const FAQS = [
     a: "Claude Code today, in Terminal, Cursor and VS Code: its questions, permission requests and plans drop from the notch as cards. In the Claude app, the notch tells you a session needs you and opens it. You can dictate prompts into any agent's chat box.",
   },
   {
-    q: 'Is abble free?',
-    a: `Yes. The free plan gives you ${PRICING.free.wordsPerWeek.toLocaleString('en-US')} words a week, ${PRICING.free.meetingsPerMonth} meeting recordings a month, and Claude Code in the notch for ${PRICING.extrasMonths} months. Pro is ${money(PRICING.pro.monthly)} a month or ${money(PRICING.pro.yearly)} a year.`,
+    q: 'How much does abble cost?',
+    a: `${PRICE}, paid once. No subscription, no cloud plan and nothing extra: unlimited dictation, meetings and Claude Code in the notch are all included. Post about abble on X, and when your post reaches ${VIEWS} views, we refund your ${PRICE}.`,
   },
   {
     q: 'Does abble work offline?',
@@ -38,7 +38,7 @@ const FAQS = [
   },
   {
     q: 'How is abble different from Wispr Flow?',
-    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and Pro costs ${money(PRICING.pro.monthly)} a month.`,
+    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and it costs ${PRICE}, paid once.`,
   },
   {
     q: 'When can I download abble?',
@@ -57,9 +57,9 @@ export default function Home() {
 
       <section className="pricing2" id="pricing">
         <div className="medium center">
-          <h2 className="sh">free to <em>start</em>.</h2>
+          <h2 className="sh">pay <em>once</em>.</h2>
           <Plans />
-          <p className="works2">beta opens {SITE.betaDate.toLowerCase()}. <Link href="/pricing">compare every plan ›</Link> <Link href="/teams">abble for teams ›</Link></p>
+          <p className="works2">beta opens {SITE.betaDate.toLowerCase()}. <Link href="/pricing">see pricing ›</Link> <Link href="/teams">abble for teams ›</Link></p>
         </div>
       </section>
 

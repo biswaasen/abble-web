@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import Faq from '@/components/ui/faq';
-import { PRICING, money } from '@/lib/pricing';
+import { PRICE } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'abble for Teams: Talk to Claude Code, Record Calls With No Bot',
-  description: `Give your team abble: hold fn to talk to Claude Code, answer its questions from the notch, and record calls with no bot. Speech to text stays on each Mac. Pro is ${money(PRICING.pro.monthly)} a person a month. Book a call to set up your team.`,
+  description: `Give your team abble: hold fn to talk to Claude Code, answer its questions from the notch, and record calls with no bot. Speech to text stays on each Mac. abble is ${PRICE} a person, paid once. Book a call to set up your team.`,
   path: '/teams',
 });
 
@@ -15,7 +15,7 @@ const CALL = `mailto:${SITE.email}?subject=${encodeURIComponent('Book a call: ab
 const WHY = [
   ['fn', 'everyone talks to their agents', 'hold fn to prompt Claude Code by voice. its questions, permission requests and plans drop from the notch in Terminal, Cursor and VS Code, so nobody leaves an agent waiting.'],
   ['2×', 'calls with no bot', 'press fn twice to record a call from the mac itself. nobody in the call sees a bot, and the transcript is ready to hand to Claude.'],
-  ['mac', 'voice stays on the laptop', 'speech to text runs on each mac with apple’s on-device engine, and it works offline. cloud mode stays off unless someone turns it on.'],
+  ['mac', 'voice stays on the laptop', 'speech to text runs on each mac with apple’s on-device engine, and it works offline. cloud speech only happens if someone adds their own groq key.'],
 ];
 
 const START = [
@@ -27,7 +27,7 @@ const START = [
 const FAQS = [
   {
     q: 'Does any audio leave the Mac?',
-    a: "Not by default. Dictation and meeting transcripts use Apple's on-device speech engine, so the audio stays on the Mac and it works offline. Pro has an optional cloud accuracy mode, and it stays off unless someone turns it on.",
+    a: "Not by default. Dictation and meeting transcripts use Apple's on-device speech engine, so the audio stays on the Mac and it works offline. Cloud speech only happens if someone adds their own Groq key.",
   },
   {
     q: 'Does a bot join our calls?',
@@ -39,7 +39,7 @@ const FAQS = [
   },
   {
     q: 'Is there a team plan?',
-    a: `Not a separate plan yet. Each person uses Pro, at ${money(PRICING.pro.monthly)} a month or ${money(PRICING.pro.yearly)} a year. Book a call or email ${SITE.email}, and we'll set up your seats and billing with you.`,
+    a: `No separate plan. Each person gets abble for ${PRICE}, paid once. Book a call or email ${SITE.email}, and we'll set up your seats and billing with you.`,
   },
 ];
 
@@ -55,7 +55,7 @@ export default function Teams() {
             <a className="gbtn" href={CALL}>book a call</a>
             <Link className="gbtn white" href="/pricing">see pricing</Link>
           </div>
-          <p className="note">pro is {money(PRICING.pro.monthly)} a person a month. beta opens {SITE.betaDate.toLowerCase()}.</p>
+          <p className="note">abble is {PRICE} a person, paid once. beta opens {SITE.betaDate.toLowerCase()}.</p>
         </div>
       </section>
 

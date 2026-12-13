@@ -26,9 +26,8 @@ export default function Privacy() {
                 Your audio is not sent to us or anyone else in that mode.
               </li>
               <li>
-                <strong>Optional cloud speech.</strong> If you choose to use a cloud speech service (today, Groq with your own API key; later,
-                cloud accuracy mode on Pro), the audio of that dictation is sent to that service to be turned into text. It is off until you
-                turn it on.
+                <strong>Optional cloud speech.</strong> If you choose to use a cloud speech service (Groq, with your own API key), the audio of
+                that dictation is sent to that service to be turned into text. It is off until you turn it on.
               </li>
               <li>
                 <strong>Your history stays on your Mac.</strong> Recent dictations and meeting transcripts are saved in files on your Mac so you

@@ -75,7 +75,7 @@ export default function Article({ post }) {
             <img src="/mascot.png" alt="" width="64" height="64" />
             <div>
               <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
-              <p>hold fn to dictate into any app, press it twice to record a meeting with no bot, and answer claude code from the notch. free to start.</p>
+              <p>hold fn to dictate into any app, press it twice to record a meeting with no bot, and answer claude code from the notch. $2.99, paid once.</p>
               <Link href="/download" className="gbtn sm"><AppleMark size={15} />join the beta</Link>
             </div>
           </aside>

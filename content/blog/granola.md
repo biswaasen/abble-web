@@ -9,7 +9,7 @@ faqs:
   - q: "Does Granola use a bot?"
     a: "No. Granola's docs say the desktop app captures audio directly from your device, so no bot joins your call. The audio goes to Granola's transcription provider in real time and isn't saved afterwards."
   - q: "Is there a free alternative to Granola?"
-    a: "Fathom's free plan lists unlimited recordings and AI summaries, with a bot or, in a beta on the Mac, without one. Otter's free plan gives 300 minutes a month and its desktop app records without a bot, and Jamie's free plan covers 10 AI notes a month. abble's free plan includes 3 meeting recordings a month, with transcripts but no AI summaries."
+    a: "Fathom's free plan lists unlimited recordings and AI summaries, with a bot or, in a beta on the Mac, without one. Otter's free plan gives 300 minutes a month and its desktop app records without a bot, and Jamie's free plan covers 10 AI notes a month. abble has no free plan; it costs $2.99, paid once, for unlimited meeting recordings, with transcripts but no AI summaries."
   - q: "Is there a Granola alternative that keeps audio on my Mac?"
     a: "Yes. MacWhisper says it can process everything locally, and meeting recording is part of its €64 Pro licence. abble transcribes meetings with Apple's speech engine on the Mac by default, so the audio and transcript stay there, while Granola, Notion, Wispr Flow, Fathom and Otter transcribe in the cloud."
   - q: "Does Granola have dictation?"
@@ -47,7 +47,7 @@ Prices are per user per month.
 | Fathom | Yes; Mac beta has none | Fathom's cloud | Unlimited recordings, with AI summaries | Premium: $16 billed yearly, $20 monthly |
 | Otter | Yes; desktop app has none | Otter's cloud | 300 minutes a month, 30 per conversation | Pro: $8.33 billed yearly, $16.99 monthly |
 | MacWhisper | No (Pro only) | On your Mac, with local models | No meeting recording | Pro: €64, paid once |
-| abble | No | On your Mac, with Apple's speech engine | 3 meeting recordings a month | [Pro: $3.99 a month or $36 a year](/pricing) |
+| abble | No | On your Mac, with Apple's speech engine | None | [$2.99, paid once](/pricing) |
 
 Everything here except MacWhisper and abble also runs on Windows and phones. abble needs macOS 26 on Apple silicon.
 
@@ -99,11 +99,11 @@ MacWhisper says it can process everything locally, without data leaving your Mac
 
 Hold fn and abble types your words into any app. Press fn twice and it records a meeting from the Mac's audio, with any call app and no bot. It transcribes with Apple's speech engine, so the audio and transcript stay on your Mac, and dictation works offline.
 
-The free plan includes 3 meeting recordings a month and 3,000 dictated words a week. Pro is $3.99 a month or $36 a year at our prices before launch, with unlimited dictation and meetings on up to 3 Macs. abble also shows Claude Code's questions and permission requests as cards in the notch.
+It costs $2.99, paid once, at our launch price, with unlimited dictation and unlimited meetings. There's no subscription. abble also shows Claude Code's questions and permission requests as cards in the notch.
 
 Granola is better in clear ways. It writes AI notes, while abble makes a transcript. It has shared folders, speaker names and integrations for teams, and it runs on far more devices.
 
-Its voice typing has no word limit, unlike abble's free plan. And Granola is available now, while abble's private beta opens on 18 January 2027 and the public launch is 16 February 2027.
+Its voice typing is free with no word limit, while abble costs $2.99. And Granola is available now, while abble's private beta opens on 18 January 2027 and the public launch is 16 February 2027.
 
 ## Get consent before you record
 
@@ -115,9 +115,9 @@ Granola can send an automated chat message, and Notion can play a consent messag
 
 If your team lives in Notion, use its Notetaker. If your data must stay in the EU, use Jamie. For dictation and meeting notes in one subscription, Wispr Flow. For a strong free plan with a bot some of the time, Fathom or Otter.
 
-To keep the audio on your Mac, pick MacWhisper to pay once, or abble at $3.99 a month with dictation built in. And if you like Granola's AI notes, stay. None of the local options write them for you.
+To keep the audio on your Mac, pick MacWhisper at €64 or abble at $2.99 with dictation built in, both paid once. And if you like Granola's AI notes, stay. None of the local options write them for you.
 
-If abble fits, check [abble's plans](/pricing) or [get early access](/download).
+If abble fits, check [abble's pricing](/pricing) or [get early access](/download).
 
 ## Sources
 

@@ -32,7 +32,7 @@ We read each vendor's pricing page, help centre and docs on 11 December 2026 and
 | Windows voice typing | Windows 10 and 11 | Free | No |
 | Windows voice access | Windows 11 (22H2 or later) | Free | Yes, after a download |
 | Gboard voice typing | Android | Free | Not stated by Google |
-| abble (ours) | Mac, macOS 26 on Apple silicon | Free for 3,000 words a week; Pro $3.99 a month or $36 a year | Yes, by default |
+| abble (ours) | Mac, macOS 26 on Apple silicon | $2.99, paid once | Yes, by default |
 | Superwhisper | Mac, Windows, iPhone, Android | Free; Pro $8.49 a month, $84.99 a year or $249.99 once | Yes, with local models |
 | Wispr Flow | Mac, Windows, iPhone, Android | Free with a weekly limit; Pro $15 a month, or $12 a month yearly | No |
 | VoiceInk | Mac, plus a separate iPhone and iPad app | $25 to $159 once, for the Mac | Yes, with local models |
@@ -45,7 +45,7 @@ abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is paste
 
 It also does two things most dictation apps don't. Press fn twice and it records a meeting from the Mac's audio, with no bot joining the call and the transcript kept on your Mac. And Claude Code's questions, permission requests and plans drop from the notch as cards you answer with a click or by holding fn and speaking. Risky commands still need a click.
 
-Pro is $3.99 a month or $36 a year at our prices before launch, for unlimited dictation and meetings on up to 3 Macs. The free plan includes 3 meeting recordings a month. It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. The private beta opens on 18 January 2027, and you can [get early access to abble](/download) now.
+It costs $2.99, paid once, at our launch price, with unlimited dictation, unlimited meeting recordings and Claude Code in the notch included. There's no free plan, but if you post about abble on X and the post reaches 2,990 views, send us the link at hello@abble.si and we refund the $2.99. It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. The private beta opens on 18 January 2027, and you can [get early access to abble](/download) now.
 
 If you dictate only now and then, Apple Dictation is already on your Mac. Turn it on under Keyboard in System Settings, then press the Microphone key or your shortcut. Apple listed 48 languages and regions with dictation on the device in macOS 27. It stops after 30 seconds of silence and listens for one language at a time. Our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) has every step.
 
@@ -83,7 +83,7 @@ Start with where your voice goes. Cloud apps send audio to a server, while local
 
 ## What I'd do
 
-If you dictate now and then, use what each device came with, and on Windows turn on voice access if you need to work offline. For one app on your computer and phone, choose Superwhisper or Wispr Flow. On a Mac, if you hate subscriptions, VoiceInk.
+If you dictate now and then, use what each device came with, and on Windows turn on voice access if you need to work offline. For one app on your computer and phone, choose Superwhisper or Wispr Flow. On a Mac, if you hate subscriptions, VoiceInk and abble are both paid once.
 
 If you're on a recent Apple silicon Mac and want dictation, meetings and Claude Code in one app that works offline, that's what I'm building with abble. You can [ask for early access](/download) before the private beta opens on 18 January 2027. For Word's Dictate, Dragon and other desktop tools, read the full roundup of [the best dictation software](/blog/best-dictation-software).
 

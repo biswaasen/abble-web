@@ -9,7 +9,7 @@ faqs:
   - q: "Is there an AI note taker that doesn't join the call?"
     a: "Yes. Granola and abble record the audio on your own computer, so no bot appears in the call. Otter, Fireflies, Read and Fathom (in a beta for the Mac) also offer desktop recording without their bot, as of 11 December 2026."
   - q: "Is there a free AI note taker?"
-    a: "Several have free plans. Fathom's includes unlimited recordings and AI summaries, Otter's gives 300 transcription minutes a month, Read's covers 5 meetings a month, and Granola's Basic plan keeps 30 days of notes. abble's free plan includes 3 meeting recordings a month, with transcripts but no AI summaries yet."
+    a: "Several have free plans. Fathom's includes unlimited recordings and AI summaries, Otter's gives 300 transcription minutes a month, Read's covers 5 meetings a month, and Granola's Basic plan keeps 30 days of notes. abble has no free plan; it costs $2.99, paid once, for unlimited meeting recordings, with transcripts but no AI summaries yet."
   - q: "Where does an AI note taker send my audio?"
     a: "Most send it to the cloud. Otter, Fireflies, Fathom and Read process meetings on their own cloud services, and Granola streams audio to a transcription provider that doesn't keep it. abble transcribes on your Mac with Apple's speech engine, so the audio stays there."
   - q: "Do I need permission to use an AI note taker?"
@@ -57,15 +57,15 @@ Prices are for the cheapest paid plan, per user per month.
 | Fathom | Bot, or Mac app in beta | Fathom's cloud, on Google Cloud | Unlimited recordings, with AI summaries | Premium: $16 billed yearly, $20 monthly |
 | Read | Bot or desktop app | Read's cloud | 5 meeting transcripts a month | Pro: $15 billed yearly |
 | Granola | Desktop app only | A transcription provider; audio isn't saved | Basic, with 30 days of history | Business: $14 |
-| abble | Mac app only | On your Mac, with Apple's speech engine | 3 meeting recordings a month | Pro: $3.99 a month or $36 a year |
+| abble | Mac app only | On your Mac, with Apple's speech engine | None | $2.99, paid once |
 
-Every tool here writes AI summaries except abble, where they're planned. [Fireflies' free plan](https://fireflies.ai/pricing) has unlimited transcription for bot meetings, the Chrome extension and the mobile app, but caps storage and summaries. Granola's Business plan is billed monthly; its [pricing page](https://www.granola.ai/pricing) shows no yearly price. Our prices are set before launch and may change; see [abble pricing](/pricing).
+Every tool here writes AI summaries except abble, where they're planned. [Fireflies' free plan](https://fireflies.ai/pricing) has unlimited transcription for bot meetings, the Chrome extension and the mobile app, but caps storage and summaries. Granola's Business plan is billed monthly; its [pricing page](https://www.granola.ai/pricing) shows no yearly price. abble's $2.99 is our launch price; see [abble pricing](/pricing).
 
 Every tool but abble runs on Mac and Windows and has a phone app, though Fathom's and Granola's are for meetings in person. abble runs only on a Mac with macOS 26 and Apple silicon.
 
 Take an example. Say you have a weekly client call that runs 45 minutes, and you don't want to pay. [Otter's free plan](https://otter.ai/pricing) would cut each call off at 30 minutes. [Read's](https://www.read.ai/plans-pricing) 5 transcripts a month cover the weekly call and not much else.
 
-[Fathom's free plan](https://www.fathom.ai/pricing) has no listed cap, if you're fine with a bot or a Mac beta. Granola's Basic plan keeps 30 days of history, which suits this week's call better than last quarter's. abble's free plan covers 3 calls a month, so the fourth needs Pro at $3.99.
+[Fathom's free plan](https://www.fathom.ai/pricing) has no listed cap, if you're fine with a bot or a Mac beta. Granola's Basic plan keeps 30 days of history, which suits this week's call better than last quarter's. abble has no free plan. It costs $2.99, paid once, and records every call. If you post about abble on X and the post reaches 2,990 views, send us the link at hello@abble.si and we refund the $2.99.
 
 ## Where abble fits
 

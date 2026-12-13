@@ -84,7 +84,7 @@ Say you're a guest on a client's Zoom call, and the client is on Basic. With abb
 
 When the call ends, stop the recording. abble transcribes both sides on your Mac, with timestamps, using Apple's speech engine. You can drag the meeting out of the notch into any app as a Markdown file, and for a summary, drop it into ChatGPT or Claude and ask. abble's own AI summaries are planned.
 
-The same steps work for Meet, Teams or any other call app. The free plan includes 3 meeting recordings a month, and Pro is $3.99 a month before launch for unlimited meetings ([abble pricing](/pricing)). abble needs macOS 26 on Apple silicon, and the private beta opens on 18 January 2027.
+The same steps work for Meet, Teams or any other call app. abble costs $2.99, paid once, at our launch price, for unlimited meetings ([abble pricing](/pricing)). abble needs macOS 26 on Apple silicon, and the private beta opens on 18 January 2027.
 
 Compared with Zoom's cloud recording you get no video, and compared with a bot you don't get an automatic summary yet. What you do get is a transcript that never leaves your Mac, whatever plan the host is on.
 

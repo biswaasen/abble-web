@@ -67,7 +67,7 @@ These are the changes I'd make, starting with the one that matters most.
 
 Open models that run on your own machine lose far more to whispering than the best cloud services. Fine tuning fixes most of it: about 30 hours of paired whispered and normal speech took one Mandarin model from 18.93% to 4.53% character error rate. Until the models on your Mac are tuned like that, the best whisper accuracy usually comes from the cloud.
 
-abble's default engine is Apple's speech engine on the Mac, which keeps your audio on your machine and works offline. Cloud speech is optional. For harder audio you can add your own Groq key, and a cloud accuracy mode on Pro is planned. We haven't measured Apple's engine on whispers yet. It's one of the open questions in our research.
+abble's default engine is Apple's speech engine on the Mac, which keeps your audio on your machine and works offline. Cloud speech is optional. For harder audio you can add your own Groq key. We haven't measured Apple's engine on whispers yet. It's one of the open questions in our research.
 
 ## How private is a whisper?
 

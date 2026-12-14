@@ -96,7 +96,7 @@ If you write a lot, I'd talk the long parts and keep the keyboard for edits. On 
 
 abble, our Mac app, is built for this. Hold fn, talk and let go, and the text lands in any app. It turns speech into text in abble's cloud and falls back to Apple's speech engine on the Mac when you're offline, and you can add your own words and text replacements. It's Mac only, on macOS 26 or later with Apple silicon.
 
-It costs $2.99, paid once, at our launch price, with unlimited dictation and no subscription. [Download it](/download) and use it free for 14 days.
+It costs $2.99 a month, with 60 hours of dictation a month, and you can cancel anytime. [Download it](/download) and use it free for 7 days, no card needed.
 
 ## Sources
 

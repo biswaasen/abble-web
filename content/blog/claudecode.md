@@ -76,7 +76,7 @@ When Claude Code asks a question, wants permission or proposes a plan, a blue ca
 
 One rule we didn't bend: risky commands like `rm -rf` or `sudo` need a click. A word said across the room shouldn't be enough to delete a folder.
 
-abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. abble costs $2.99, paid once, with the Claude Code cards, unlimited dictation and unlimited meeting recordings all included; see [pricing](/pricing).
+abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. abble costs $2.99 a month after 7 free days, with the Claude Code cards, 60 hours of dictation a month and unlimited meeting recordings all included; see [pricing](/pricing).
 
 Dictation goes to abble's cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and abble doesn't keep the audio. When you're offline, it runs on Apple's speech engine on the Mac. The Claude Code cards stay on the Mac.
 
@@ -94,13 +94,13 @@ You switch to your browser. In plan mode, a card shows Claude's plan, and you ho
 | Where audio goes | Anthropic's servers | On the Mac, many languages | abble's cloud, or the Mac when offline |
 | Answers Claude's questions | No | No | Yes, from the notch |
 | Needs | A Claude.ai account | Nothing extra | macOS 26, Apple silicon |
-| Cost | Included, not counted against usage | Free | $2.99, paid once |
+| Cost | Included, not counted against usage | Free | $2.99 a month |
 
 Only `/voice` runs on Linux and Windows, so start there if that's your system, or if you only want to speak prompts. If you want your speech to stay on your Mac, use macOS Dictation or an app that runs on the device. If you run long sessions and switch away while Claude works, the notch cards save you the trips back.
 
 Whichever you pick, say the goal first. Read the transcript before you press Enter, since file names and libraries are where any speech engine slips, and leave auto send off until you trust it. And read every command before you allow it.
 
-For the wider picture, see [voice coding in 2027](/blog/voice-coding). To try the notch cards, [download abble](/download) and use it free for 14 days.
+For the wider picture, see [voice coding in 2027](/blog/voice-coding). To try the notch cards, [download abble](/download) and use it free for 7 days.
 
 ## Sources
 

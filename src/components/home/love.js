@@ -2,7 +2,6 @@ import { TESTIMONIALS, photo } from '@/lib/testimonials';
 import WinBar from '@/components/home/winbar';
 
 export default function Love() {
-
   return (
     <section className="love" id="love">
       <div className="wrap">

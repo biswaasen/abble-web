@@ -2,16 +2,17 @@ import Link from 'next/link';
 import Hero from '@/components/home/hero';
 import Features from '@/components/home/features';
 import Love from '@/components/home/love';
+import Free from '@/components/home/free';
 import Faq from '@/components/ui/faq';
 import Plans from '@/components/ui/plans';
-import { PRICE, VIEWS } from '@/lib/pricing';
+import { MONTHLY, PRICE } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
-  title: "abble: Answer AI Agents and Dictate from Your Mac's Notch",
+  title: "abble pings you when your agents need an answer, and you're watching YouTube",
   description:
-    `Talk to Claude Code and type less everywhere else, all from your Mac's fn key: hold it to dictate in any app, press it twice to record a meeting with no bot, and answer your agent from the notch. ${PRICE}, paid once.`,
+    `abble drops Claude Code's questions from your Mac's notch, so you can step away until your agent needs you. Hold fn to dictate in any app, press it twice to record a meeting with no bot. Free for 7 days, then ${MONTHLY}, or 3 months free for a post on X.`,
   path: '/',
 });
 
@@ -26,7 +27,7 @@ const FAQS = [
   },
   {
     q: 'How much does abble cost?',
-    a: `${PRICE}, paid once. No subscription, no cloud plan and nothing extra: unlimited dictation, meetings and Claude Code in the notch are all included. Post about abble on X, and when your post reaches ${VIEWS} views, we refund your ${PRICE}.`,
+    a: `Free for 7 days, then ${PRICE} a month, the same everywhere. That covers 60 hours of dictation a month, unlimited meeting recordings and Claude Code in the notch. Post about abble on X and get 3 months free.`,
   },
   {
     q: 'Does abble work offline?',
@@ -38,11 +39,11 @@ const FAQS = [
   },
   {
     q: 'How is abble different from Wispr Flow?',
-    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation keeps working offline, meetings stay on your Mac, and it costs ${PRICE}, paid once.`,
+    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation keeps working offline, meetings stay on your Mac, and it costs ${PRICE} a month.`,
   },
   {
     q: 'When can I download abble?',
-    a: "Now. Download it, sign in with Google and hold fn to talk. abble is free for 14 days.",
+    a: "Now. Download it, sign in with Google and hold fn to talk. abble is free for 7 days.",
   },
 ];
 
@@ -53,13 +54,15 @@ export default function Home() {
 
       <Features />
 
+      <Free />
+
       <Love />
 
       <section className="pricing2" id="pricing">
         <div className="medium center">
-          <h2 className="sh">pay <em>once</em>.</h2>
+          <h2 className="sh">one plan. <em>or free</em>.</h2>
           <Plans />
-          <p className="works2">free for 14 days. <Link href="/pricing">see pricing ›</Link> <Link href="/teams">abble for teams ›</Link></p>
+          <p className="works2">free for 7 days. <Link href="/pricing">see pricing ›</Link> <Link href="/teams">abble for teams ›</Link></p>
         </div>
       </section>
 

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { JsonLd, faqJsonLd } from '@/lib/seo';
 
 export default function Faq({ items }) {
@@ -7,7 +8,7 @@ export default function Faq({ items }) {
       {items.map((f) => (
         <details key={f.q}>
           <summary>{f.q}</summary>
-          <p>{f.a}</p>
+          <p>{f.a}{f.link && <> <Link href={f.link[0]}>{f.link[1]} ›</Link></>}</p>
         </details>
       ))}
     </div>

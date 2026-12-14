@@ -46,7 +46,7 @@ export function siteJsonLd() {
         url: SITE.url,
         image: `${SITE.url}/icon512.png`,
         publisher: { '@id': `${SITE.url}/#organization` },
-        offers: { '@type': 'Offer', name: 'abble, paid once', price: String(PRICING.price), priceCurrency: PRICING.currency },
+        offers: { '@type': 'Offer', name: 'abble, monthly', price: String(PRICING.price), priceCurrency: PRICING.currency },
       },
     ],
   };

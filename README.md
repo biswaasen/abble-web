@@ -11,25 +11,28 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:3000.
+Then open http://localhost:3000. `npm run build` checks that every page builds.
 
 ## Layout
 
 ```
 content/blog       blog posts, one Markdown file each
 content/vs         comparison pages
+public             the app icon and the mascot, in two sizes each
 public/covers      post covers, 720 by 450, in blog and vs folders
 public/banners     post banners, 2240 by 880, in blog and vs folders
 public/og          share image backgrounds, one per topic, plus the notch
-public/apps        Claude's icon for the hero
+public/apps        Claude's icon for the hero and the features
 public/notch       notch screenshots from the app
 public/panels      panel screenshots from the app
-public/people      early users' photos, one per handle
+public/people      early users' photos, one per handle, and the hero call's mascot avatars
 public/sky         the hero's sky backgrounds
 src/app            pages and routes
 src/components     home, blog, layout and ui pieces
 src/lib            content loading, prices, SEO and site details
 ```
+
+The download link, the names on `/wall` and the words and numbers on `/post` come from the abble Worker; its address is in `src/lib/site.js`.
 
 ## Writing a post
 

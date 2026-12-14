@@ -7,4 +7,3 @@ out
 .claude
 .DS_Store
 npm-debug.log*
-sheets/*.local.gs

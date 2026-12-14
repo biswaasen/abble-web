@@ -88,11 +88,11 @@ So I'd choose Superwhisper if privacy, offline use or price matters most, or you
 
 ## Where abble fits
 
-abble is a dictation app for the Mac that lives in the MacBook's notch: hold fn, talk, let go. It costs $2.99, paid once, at our launch price, which undercuts both Pro plans (see [abble's pricing](/pricing)). It sends dictation to its cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, so you have no model to choose, and it falls back to Apple's speech engine on the Mac when you're offline.
+abble is a dictation app for the Mac that lives in the MacBook's notch: hold fn, talk, let go. It costs $2.99 a month, or $35.88 a year, which is less than either Pro plan billed monthly or yearly, though Superwhisper's lifetime licence costs less than abble after about seven years (see [abble's pricing](/pricing)). It sends dictation to its cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, so you have no model to choose, and it falls back to Apple's speech engine on the Mac when you're offline.
 
 Two more things set it apart. Claude Code's questions and permission prompts drop from the notch, and you answer with a click or your voice. And meeting recordings are unlimited, with no bot, transcribed on the Mac. Always get everyone's consent before you record.
 
-Where it falls short: it has no free plan, it needs macOS 26 on Apple silicon, its AI editing is still planned, and it works in one language at a time. You can [download it](/download) and try it free for 14 days. Compare it in detail in [abble vs Superwhisper](/vs/superwhisper) and [abble vs Wispr Flow](/vs/wispr-flow), or see the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+Where it falls short: it has no free plan, it needs macOS 26 on Apple silicon, its AI editing is still planned, and it works in one language at a time. You can [download it](/download) and try it free for 7 days. Compare it in detail in [abble vs Superwhisper](/vs/superwhisper) and [abble vs Wispr Flow](/vs/wispr-flow), or see the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

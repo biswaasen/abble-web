@@ -3,6 +3,10 @@
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import AppleMark from '@/components/ui/applemark';
+import Cut from '@/components/ui/cut';
+import Hunt from '@/components/ui/hunt';
+import Offer from '@/components/ui/offer';
+import { PRICE } from '@/lib/pricing';
 import { cue } from '@/lib/sounds';
 
 const STORY = [
@@ -12,6 +16,7 @@ const STORY = [
   ['stop1', 170], ['stop0', 130], ['stop2', 170], ['end', 1100],
   ['panel', 1300], ['grab', 500], ['fly', 1100], ['drop', 700], ['type', 2000], ['go', 2600],
 ];
+const HANDOFF = `mailto:?subject=${encodeURIComponent('abble for my Mac')}&body=${encodeURIComponent('https://abble.si/download')}`;
 const AT = Object.fromEntries(STORY.map(([k], i) => [k, i]));
 const SOUND = { talk: 'pop', send: 'bottle', tap2: 'pop', ask: 'glass', press: 'click', shipped: 'purr', stop2: 'bottle', panel: 'purr', drop: 'blow', type: 'pop', go: 'bottle' };
 const TAP = ['fn', 'press fn twice to record'];
@@ -41,18 +46,17 @@ const SAID = 'Build the orders service for shop-api, add tests, and open a PR.';
 const ASKED = 'Write the follow-ups from this call';
 
 const CROP = {
-  ask: { src: '/panels/claude.png', w: 1240, h: 564, x: 161, y: 14, cw: 918, ch: 447, r: 68 },
-  meet: { src: '/panels/meeting.png', w: 1240, h: 788, x: 161, y: 14, cw: 918, ch: 671, r: 68 },
-  listen: { src: '/notch/listening.png', w: 760, h: 150, x: 84, y: 0, cw: 592, ch: 76, r: 18 },
-  rec: { src: '/notch/recording.png', w: 592, h: 76, x: 0, y: 0, cw: 592, ch: 76, r: 18 },
+  ask: { src: '/panels/question.png', w: 1240, h: 840, x: 161, y: 14, cw: 918, ch: 723, r: 68 },
+  meet: { src: '/panels/call.png', w: 1240, h: 726, x: 161, y: 14, cw: 918, ch: 609, r: 68 },
+  listen: { src: '/notch/talk.png', w: 1240, h: 256, x: 324, y: 0, cw: 592, ch: 76, r: 18 },
+  rec: { src: '/notch/rec.png', w: 1240, h: 256, x: 284, y: 0, cw: 672, ch: 76, r: 18 },
 };
 
 function Panel({ c, show, className, children }) {
   return (
-    <div className={`cut ${className}${show ? ' show' : ''}`} style={{ '--x': c.x, '--y': c.y, '--cw': c.cw, '--ch': c.ch, '--w': c.w, '--r': c.r }}>
-      <Image src={c.src} width={c.w} height={c.h} alt="" sizes="(max-width: 734px) 92vw, 640px" />
+    <Cut {...c} alt="" sizes="(max-width: 734px) 92vw, 640px" className={`${className}${show ? ' show' : ''}`}>
       {children}
-    </div>
+    </Cut>
   );
 }
 
@@ -70,6 +74,28 @@ function Words({ text, run, done }) {
 }
 
 const Dots = () => <span className="dots"><i /><i /><i /></span>;
+
+const LINES = [
+  ['abble pings you when', 'your ', 'agent', ' needs you.'],
+  ['hold fn and talk,', 'abble ', 'types', ' for you.'],
+  ['press fn twice,', 'abble ', 'records', ' the call.'],
+];
+
+function Lines() {
+  const [i, setI] = useState(0);
+  useEffect(() => {
+    const id = setInterval(() => setI((n) => (n + 1) % LINES.length), 3400);
+    return () => clearInterval(id);
+  }, []);
+  const last = (i + LINES.length - 1) % LINES.length;
+  return (
+    <span className="lines" aria-hidden="true">
+      {LINES.map(([a, b, c, d], k) => (
+        <span key={c} className={k === i ? 'on' : k === last ? 'off' : ''}>{a}<br />{b}<em>{c}</em>{d}</span>
+      ))}
+    </span>
+  );
+}
 const Svg = ({ d, size = 18, fill = false }) => (
   <svg viewBox="0 0 24 24" width={size} height={size} aria-hidden="true">
     <path d={d} fill={fill ? 'currentColor' : 'none'} stroke={fill ? 'none' : 'currentColor'} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
@@ -94,7 +120,6 @@ const P = {
   folder: 'M3.5 7.5A1.5 1.5 0 0 1 5 6h4l2 2h8a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5z',
   tune: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4',
   clock: 'M12 20.5a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17zM12 7.5V12l3 2',
-  person: 'M12 12.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zM3 24c.6-5.6 4.3-9 9-9s8.4 3.4 9 9z',
   vol: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11',
   mute: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4zM16 9.5l5 5M21 9.5l-5 5',
 };
@@ -109,7 +134,7 @@ function Wait() {
 }
 
 const Mark = ({ size }) => <img src="/apps/claude.png" alt="" width={size} height={size} />;
-const Chip = () => <span className="cl-file"><Svg d={P.file} size={16} /><span><b>orders demo · transcript</b><small>34 min call</small></span></span>;
+const Chip = ({ className = 'cl-file' }) => <span className={className}><Svg d={P.file} size={16} /><span><b>launch roadmap · transcript</b><small>34 min call</small></span></span>;
 
 function Claude({ has, is }) {
   const thread = has('work');
@@ -180,19 +205,19 @@ const PEOPLE = [['Maya', '0s'], ['Sam', '-4s'], ['Jordan', ''], ['You', '-2s']];
 function Meet({ on }) {
   return (
     <div className={`win gm${on ? ' on' : ''}`}>
-      <div className="gm-top"><Dots /><span className="gm-title">orders demo</span></div>
+      <div className="gm-top"><Dots /><span className="gm-title">launch roadmap</span></div>
       <div className="gm-body">
         <div className="gm-grid">
           {PEOPLE.map(([name, talk]) => (
             <figure key={name} className={`gm-tile${talk ? ' talks' : ''}`} style={talk ? { '--talk': talk } : undefined}>
-              <span className="gm-av"><Svg d={P.person} fill /></span>
+              <span className="gm-av"><img src={`/people/${name.toLowerCase()}.png`} alt="" width="80" height="80" /></span>
               <figcaption>{name}</figcaption>
               {talk ? <span className="gm-talk"><i /><i /><i /></span> : <span className="gm-muted"><Svg d={P.mic} size={13} /></span>}
             </figure>
           ))}
         </div>
         <div className="gm-bar">
-          <span className="gm-time">5:02 PM | orders demo</span>
+          <span className="gm-time">5:02 PM | launch roadmap</span>
           <span className="gm-ctl">
             <i><Svg d={P.mic} /></i><i><Svg d={P.cam} /></i><i><Svg d={P.cc} /></i><i><Svg d={P.hand} /></i><i><Svg d={P.share} /></i><i><Svg d={P.more} /></i>
             <i className="gm-end"><Svg d={P.end} fill /></i>
@@ -272,13 +297,19 @@ export default function Hero() {
   return (
     <section className="hero2">
       <div className="hero2-text">
-        <h1>talk to <em>Claude Code</em>.<br /> type less everywhere else.</h1>
-        <p className="sub">it all runs from the fn key.</p>
+        <Offer href="#free" />
+        <h1>
+          <span className="sr">keep watching YouTube. abble pings you when your agent needs you, types for you when you hold fn and talk, and records the call when you press fn twice.</span>
+          <span className="first" aria-hidden="true">keep watching <em className="red">YouTube</em>.</span>
+          <Lines />
+        </h1>
         <div className="cta2">
           <a className="gbtn" href="/download"><AppleMark size={20} />download</a>
           <a className="gbtn white" href="#how">see how it works</a>
         </div>
-        <p className="note">free for 14 days. macOS 26 or later.</p>
+        <a className="handoff" href={HANDOFF}>on your phone? email abble to your Mac</a>
+        <p className="note">free for 7 days, then {PRICE} a month. macOS 26 or later.</p>
+        <Hunt />
       </div>
 
       <div className="stage-wrap" ref={wrap}>
@@ -304,7 +335,7 @@ export default function Hero() {
 
             <span className={`ptr${is('ask', 'press') ? ' on' : ''}${is('press') ? ' down' : ''}`} />
             <span className={`drag${is('grab', 'fly') ? ' on' : ''}${has('fly') ? ' fly' : ''}`}>
-              <span className="drag-chip"><Svg d={P.file} size={16} /><span><b>orders demo · transcript</b><small>34 min call</small></span></span>
+              <Chip className="drag-chip" />
               <span className="ptr on" />
             </span>
 

@@ -35,8 +35,9 @@ export default function Privacy() {
                 speech engine. They are not sent to us or anyone else.
               </li>
               <li>
-                <strong>Your account.</strong> You sign in with Google. We keep your email, your Mac&rsquo;s name and how many minutes you
-                dictate each month, to run your trial and plan.
+                <strong>Your account.</strong> You sign in with Google. We keep your email, your Mac&rsquo;s name and how many minutes and
+                words you dictate, to run your trial, plan and word prizes. We count the words, not keep them. If you add a name to the wall,
+                it&rsquo;s shown at abble.si/wall until you remove it.
               </li>
               <li>
                 <strong>Your history stays on your Mac.</strong> Recent dictations and meeting transcripts are saved in files on your Mac so you

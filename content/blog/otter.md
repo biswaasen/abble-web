@@ -46,7 +46,7 @@ Prices are per user per month.
 | Granola | No | A transcription provider; audio isn't saved | Basic, with 30 days of history | Business: $14, billed monthly |
 | Jamie | No | Jamie says data stays in the EU | 10 AI notes a month, meetings up to 30 minutes | Plus: €21 billed yearly, €25 monthly |
 | MacWhisper | No (Pro only) | On your Mac, with local models | App without meeting recording | Pro: €64, paid once |
-| abble | No | On your Mac, with Apple's speech engine | None | [$2.99, paid once](/pricing) |
+| abble | No | On your Mac, with Apple's speech engine | None, 7 free days, or 3 months free for a post on X | [$2.99 a month](/pricing) |
 
 Fathom covers Mac, Windows and iPhone, MacWhisper only the Mac, and abble a Mac with macOS 26 and Apple silicon. The others run on Mac, Windows, iPhone and Android.
 
@@ -96,7 +96,7 @@ Pro costs €64, paid once, with lifetime updates. MacWhisper says it can proces
 
 abble is a dictation app first: hold fn, talk, and the text lands in whatever app you're using. Press fn twice and it records the Mac's audio from any call app, with no bot. It transcribes on the Mac with Apple's speech engine, so the audio and transcript stay on your computer.
 
-It costs $2.99, paid once, at our launch price, with unlimited dictation and unlimited meetings. There's no subscription.
+It costs $2.99 a month after 7 free days, with 60 hours of dictation a month and unlimited meetings. You can cancel anytime.
 
 It does less than Otter. You get a transcript with no AI summaries or action items, so for a summary you'd take it to an AI tool yourself. It has no Windows, iPhone or web app.
 
@@ -112,7 +112,7 @@ Recording laws differ between countries and US states, and some require everyone
 
 For the most from a free plan, I'd pick Fathom, if a bot or a Mac beta is fine. For meetings in many languages I'd pick Fireflies, and for coaching on how you speak, Read. For AI notes with no bot, Granola, or Jamie if your data must stay in the EU.
 
-If you want meeting audio to stay on your Mac, pick MacWhisper at €64, or abble at $2.99 if you also want dictation, both paid once. If you already pay for Zoom, check what your plan includes first with our guide to [transcribing a Zoom meeting on a Mac](/blog/zoom-transcription). If abble fits, see [what abble costs](/pricing) or [download it](/download) and use it free for 14 days.
+If you want meeting audio to stay on your Mac, pick MacWhisper at €64 paid once, or abble at $2.99 a month if you also want dictation. If you already pay for Zoom, check what your plan includes first with our guide to [transcribing a Zoom meeting on a Mac](/blog/zoom-transcription). If abble fits, see [what abble costs](/pricing) or [download it](/download) and use it free for 7 days.
 
 ## Sources
 

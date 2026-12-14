@@ -68,9 +68,9 @@ Any app that records your screen or system audio needs permission first. You'll 
 
 abble is the Mac app we make. It's mainly for dictation, and it also records meetings. Press fn twice during a Zoom call and abble records it from your Mac, with no bot joining the meeting. It transcribes with Apple's speech engine on the Mac, so the transcript stays on your computer.
 
-Because it records on your Mac rather than inside Zoom, it doesn't depend on the host's plan or recording settings, which also means asking everyone first is up to you. You get a transcript, not a video, and there are no AI summaries yet; those are planned. It costs $2.99, paid once, at our launch price, with unlimited meeting recordings and no subscription.
+Because it records on your Mac rather than inside Zoom, it doesn't depend on the host's plan or recording settings, which also means asking everyone first is up to you. You get a transcript, not a video, and there are no AI summaries yet; those are planned. It costs $2.99 a month after 7 free days, with unlimited meeting recordings, and you can cancel anytime.
 
-abble needs macOS 26 or later on Apple silicon. You can [download it](/download) and use it free for 14 days.
+abble needs macOS 26 or later on Apple silicon. You can [download it](/download) and use it free for 7 days.
 
 ## Ask before you record
 

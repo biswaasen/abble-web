@@ -40,8 +40,8 @@ const COLS = [
       ['/blog', 'Blog'],
       ['/vs', 'Comparisons'],
       ['/privacy', 'Privacy'],
+      [SITE.hunt, 'Product Hunt'],
       [`mailto:${SITE.email}`, SITE.email],
-      [`mailto:${SITE.support}`, SITE.support],
     ],
   },
 ];
@@ -63,7 +63,7 @@ export default function Footer() {
               <h4>{c.title.toLowerCase()}</h4>
               <ul>
                 {c.links.map(([href, label]) => (
-                  <li key={href}>{href.startsWith('mailto:') ? <a href={href}>{label}</a> : <Link href={href}>{label}</Link>}</li>
+                  <li key={href}>{href.startsWith('/') ? <Link href={href}>{label}</Link> : <a href={href}>{label}</a>}</li>
                 ))}
               </ul>
             </div>

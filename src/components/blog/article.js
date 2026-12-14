@@ -76,8 +76,11 @@ export default function Article({ post }) {
             <img src="/mascot.png" alt="" width="64" height="64" />
             <div>
               <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
-              <p>hold fn to dictate into any app, press it twice to record a meeting with no bot, and answer claude code from the notch. {PRICE}, paid once.</p>
-              <Link href="/download" className="gbtn sm"><AppleMark size={15} />download</Link>
+              <p>hold fn to dictate into any app, press it twice to record a meeting with no bot, and answer claude code from the notch. free for 7 days, then {PRICE} a month.</p>
+              <div className="callout-go">
+                <Link href="/download" className="gbtn sm"><AppleMark size={15} />download</Link>
+                <Link href="/post" className="callout-free">or 3 months free for a post on X ›</Link>
+              </div>
             </div>
           </aside>
         </div>

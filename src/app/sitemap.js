@@ -9,6 +9,8 @@ export default function sitemap() {
     { path: '/pricing', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-14' },
     { path: '/teams', priority: 0.8, changeFrequency: 'monthly', lastModified: '2026-12-14' },
     { path: '/download', priority: 0.8, changeFrequency: 'monthly', lastModified: '2026-12-14' },
+    { path: '/post', priority: 0.6, changeFrequency: 'monthly', lastModified: '2026-12-14' },
+    { path: '/wall', priority: 0.5, changeFrequency: 'daily', lastModified: '2026-12-14' },
     { path: '/blog', priority: 0.8, changeFrequency: 'weekly', lastModified: latest },
     { path: '/vs', priority: 0.7, changeFrequency: 'weekly', lastModified: latest },
     { path: '/privacy', priority: 0.3, changeFrequency: 'yearly', lastModified: '2026-12-14' },

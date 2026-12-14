@@ -109,7 +109,7 @@ My advice is to fix the settings first and give the free tool a fair run. If its
 
 We make one called abble. You hold fn to dictate into any app, and it listens for as long as you hold the key, however long you pause. It turns speech into text in abble's cloud and falls back to Apple's speech engine on the Mac when you're offline, so it still works with no connection, and it keeps your own words and text replacements. It needs macOS 26 or later on Apple silicon.
 
-You can [download it](/download) and use it free for 14 days, or read our comparison of [when the free Apple Dictation is enough](/vs/apple-dictation). Coming from Dragon? See [what to use now that Dragon for Mac is gone](/blog/dragon-for-mac-alternatives). For everything else about Dictation itself, from voice commands to languages, see [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac).
+You can [download it](/download) and use it free for 7 days, or read our comparison of [when the free Apple Dictation is enough](/vs/apple-dictation). Coming from Dragon? See [what to use now that Dragon for Mac is gone](/blog/dragon-for-mac-alternatives). For everything else about Dictation itself, from voice commands to languages, see [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac).
 
 ## Sources
 

@@ -21,7 +21,7 @@ const ROWS = [
     say: <p className="fr-me">make the login test retry</p>,
     screen: (
       <Screen>
-        <Cut src="/notch/listening.png" w={760} h={150} x={84} y={0} cw={592} ch={76} r={18} width="44%" sizes={SIZES} alt="" className="fr-notch" />
+        <Cut src="/notch/talk.png" w={1240} h={256} x={324} y={0} cw={592} ch={76} r={18} width="44%" sizes={SIZES} alt="" className="fr-notch" />
         <div className="fr-app">
           <div className="fr-app-bar"><span className="dots"><i /><i /><i /></span><img src="/apps/claude.png" alt="" width="16" height="16" />Claude</div>
           <h4>How can I help you this evening?</h4>
@@ -39,7 +39,7 @@ const ROWS = [
     say: <p className="fr-rec"><i />recording · 34:12</p>,
     screen: (
       <Screen wall="0% 100%">
-        <Cut src="/panels/meeting.png" w={1240} h={788} x={161} y={14} cw={918} ch={671} r={68} width="70%" sizes={SIZES} alt="" />
+        <Cut src="/panels/call.png" w={1240} h={726} x={161} y={14} cw={918} ch={609} r={68} width="70%" sizes={SIZES} alt="" />
       </Screen>
     ),
   },
@@ -48,13 +48,13 @@ const ROWS = [
     title: <>hold <kbd>fn</kbd><br />to answer your agents.</>,
     say: (
       <>
-        <p className="fr-them">Claude: run this command?</p>
+        <p className="fr-them">Claude: install dependencies?</p>
         <p className="fr-me">allow</p>
       </>
     ),
     screen: (
       <Screen wall="100% 100%">
-        <Cut src="/panels/permission.png" w={1240} h={644} x={161} y={14} cw={918} ch={527} r={68} width="74%" sizes={SIZES} alt="" />
+        <Cut src="/panels/allow.png" w={1240} h={608} x={161} y={14} cw={918} ch={491} r={68} width="74%" sizes={SIZES} alt="" />
       </Screen>
     ),
   },

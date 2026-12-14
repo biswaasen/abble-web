@@ -1,12 +1,13 @@
 import Link from 'next/link';
 import Faq from '@/components/ui/faq';
+import Steps from '@/components/ui/steps';
 import { PRICE } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'abble for Teams: Talk to Claude Code, Record Calls With No Bot',
-  description: `Give your team abble: hold fn to talk to Claude Code, answer its questions from the notch, and record calls with no bot. Call transcripts stay on each Mac. abble is ${PRICE} a person, paid once. Book a call to set up your team.`,
+  description: `Give your team abble: hold fn to talk to Claude Code, answer its questions from the notch, and record calls with no bot. Call transcripts stay on each Mac. abble is ${PRICE} a person a month. Book a call to set up your team.`,
   path: '/teams',
 });
 
@@ -20,7 +21,7 @@ const WHY = [
 
 const START = [
   ['1', 'book a call', 'tell us how many people and which agents they use. we’ll work out seats and billing with you.'],
-  ['2', 'download abble', 'everyone downloads it and signs in with google. it’s free for 14 days.'],
+  ['2', 'download abble', 'everyone downloads it and signs in with google. it’s free for 7 days.'],
   ['3', 'install and talk', `abble needs ${SITE.requirements.replace('Apple silicon', 'apple silicon')}. it settles into the notch in a minute.`],
 ];
 
@@ -39,7 +40,7 @@ const FAQS = [
   },
   {
     q: 'Is there a team plan?',
-    a: `No separate plan. Each person gets abble for ${PRICE}, paid once. Book a call or email ${SITE.email}, and we'll set up your seats and billing with you.`,
+    a: `No separate plan. Each person gets abble for ${PRICE} a month. Book a call or email ${SITE.email}, and we'll set up your seats and billing with you.`,
   },
 ];
 
@@ -55,37 +56,21 @@ export default function Teams() {
             <a className="gbtn" href={CALL}>book a call</a>
             <Link className="gbtn white" href="/pricing">see pricing</Link>
           </div>
-          <p className="note">abble is {PRICE} a person, paid once. free for 14 days.</p>
+          <p className="note">abble is {PRICE} a person a month. free for 7 days.</p>
         </div>
       </section>
 
       <section className="block">
         <div className="wrap">
           <h2 className="sh sh-s">why teams pick <em>abble</em>.</h2>
-          <ol className="steps">
-            {WHY.map(([k, t, d]) => (
-              <li key={t}>
-                <b>{k}</b>
-                <h3>{t}</h3>
-                <p>{d}</p>
-              </li>
-            ))}
-          </ol>
+          <Steps items={WHY} />
         </div>
       </section>
 
       <section className="block">
         <div className="wrap">
           <h2 className="sh sh-s">how a team <em>starts</em>.</h2>
-          <ol className="steps">
-            {START.map(([k, t, d]) => (
-              <li key={t}>
-                <b>{k}</b>
-                <h3>{t}</h3>
-                <p>{d}</p>
-              </li>
-            ))}
-          </ol>
+          <Steps items={START} />
         </div>
       </section>
 

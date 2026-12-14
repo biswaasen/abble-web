@@ -50,9 +50,9 @@ The plans page pitches monthly at $8.49 for trying Pro features. Yearly is $84.9
 | Superwhisper Pro, monthly | $8.49 a month | $101.88 | $305.64 | $509.40 |
 | Superwhisper Pro, yearly | $84.99 a year | $84.99 | $254.97 | $424.95 |
 | Superwhisper Pro, lifetime | $249.99 once | $249.99 | $249.99 | $249.99 |
-| abble | $2.99, paid once | $2.99 | $2.99 | $2.99 |
+| abble | $2.99 a month | $35.88 | $107.64 | $179.40 |
 
-The totals assume today's prices hold, and abble's is our launch price.
+The totals assume today's prices hold, and leave out abble's 7 free days and the 3 free months for a post on X.
 
 Lifetime costs a little less than three yearly payments, and about the same as 30 monthly ones. So I'd read the table this way: if you're unsure you'll still use it in two years, pay yearly. If you're sure you will in three, lifetime is the cheaper path, and it keeps paying off after that.
 
@@ -74,9 +74,9 @@ At list price, three years of yearly Pro is $254.97 and lifetime is $249.99, clo
 
 ## How it compares with abble
 
-abble is $2.99, paid once, at our launch price. There's no subscription and nothing extra to buy: unlimited dictation, unlimited meeting recordings and Claude Code in the notch are all included. Over three years that's still $2.99, against $254.97 for Superwhisper's yearly plan and $249.99 for its lifetime licence. If you post about abble on X and the post reaches 2,990 views, send us the link at hello@abble.si and we refund the $2.99.
+abble is $2.99 a month after 7 free days with no card needed, and you can cancel anytime. That includes 60 hours of dictation a month, unlimited meeting recordings and Claude Code in the notch. Over three years that's $107.64, against $254.97 for Superwhisper's yearly plan and $249.99 for its lifetime licence. By five years it's $179.40 against lifetime's $249.99, and lifetime only becomes cheaper past about seven years. If you post about abble on X, in a public post that mentions abble, you get 3 months free, once per person.
 
-Free is where Superwhisper wins. Its free plan gives you unlimited dictation on local models, and abble has no free plan at all. Meetings go the other way: Superwhisper's need Pro once the trial words are gone, while abble's $2.99 covers unlimited meeting recordings.
+Free is where Superwhisper wins. Its free plan gives you unlimited dictation on local models, and abble has no free plan at all. Meetings go the other way: Superwhisper's need Pro once the trial words are gone, while abble's $2.99 a month covers unlimited meeting recordings.
 
 The price gap buys real things. Superwhisper runs on Mac, Windows, iPhone, Android and Linux, according to its [introduction page](https://superwhisper.com/docs/get-started/introduction); abble is Mac only and needs macOS 26 on Apple silicon. Superwhisper's AI modes work today, while abble's AI clean-up is planned. Superwhisper lets you choose your model; abble uses Whisper in its cloud, run by Groq, and Apple's engine on your Mac when you're offline. Our [abble vs Superwhisper comparison](/vs/superwhisper) goes feature by feature.
 
@@ -84,7 +84,7 @@ The price gap buys real things. Superwhisper runs on Mac, Windows, iPhone, Andro
 
 Start on Superwhisper's free plan if you use one Apple silicon Mac and mostly dictate. If you need Pro and you're sure you'll keep it three years or more, buy lifetime; otherwise pay yearly. Skip monthly unless you're testing one Pro feature for a few weeks, and if you're a student, email for the 40% first.
 
-If you're on a Mac and also want meeting transcripts and Claude Code in the notch for less, see [abble's pricing](/pricing), or [download it](/download) and use it free for 14 days. To see how another rival prices the same job, read [Wispr Flow pricing](/blog/wispr-flow-pricing), and for every other option, our [list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+If you're on a Mac and also want meeting transcripts and Claude Code in the notch for less than Superwhisper's monthly or yearly plan, see [abble's pricing](/pricing), or [download it](/download) and use it free for 7 days. To see how another rival prices the same job, read [Wispr Flow pricing](/blog/wispr-flow-pricing), and for every other option, our [list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

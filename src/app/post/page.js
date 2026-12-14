@@ -7,7 +7,7 @@ const STANDARD = {
   title: 'Get 3 months free',
   detail: 'Post about abble on X. Reach 299 views, get 3 months free.',
   button: 'Post',
-  url: 'https://x.com/intent/post?url=https%3A%2F%2Fabble.si',
+  url: 'https://x.com/intent/post?url=https%3A%2F%2Fabble.si&via=ogbiswa',
   months: 3,
   views: 299,
   steps: [
@@ -15,7 +15,7 @@ const STANDARD = {
     'When it reaches {views} views, paste the link in abble: Settings, Get {months} months free.',
     'We check it by hand and add {months} months, usually within a day.',
   ],
-  example: "I've been using abble on my Mac: hold fn, talk, and it types anywhere. abble.si",
+  example: "I've been using abble by @ogbiswa on my Mac: hold fn, talk, and it types anywhere. abble.si",
   rules: ['The post is public and mentions abble.', 'Keep it up for the {months} months.', 'One per person and per X account.'],
 };
 

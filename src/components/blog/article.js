@@ -79,7 +79,7 @@ export default function Article({ post }) {
               <p>hold fn to dictate into any app, press it twice to record a meeting with no bot, and answer claude code from the notch. {trial()}.</p>
               <div className="callout-go">
                 <Link href="/download" className="gbtn sm"><AppleMark size={15} />download</Link>
-                <Link href="/post" className="callout-free">or your money back for a post on X ›</Link>
+                <Link href="/post" className="callout-free">or $0 for a post on X ›</Link>
               </div>
             </div>
           </aside>

@@ -296,7 +296,7 @@ export default function Hero({ note }) {
   return (
     <section className="hero2">
       <div className="hero2-text">
-        <Offer href="#free" />
+        <Offer />
         <h1>
           <span className="sr">keep watching YouTube. abble pings you when your agent needs you, types for you when you hold fn and talk, and records the call when you press fn twice.</span>
           <span className="first" aria-hidden="true">keep watching <em className="red">YouTube</em>.</span>

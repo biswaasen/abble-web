@@ -12,39 +12,30 @@ export const PRICE = `$${PRICING.price}`;
 export function launch() {
   if (!LAUNCH || new Date().toISOString().slice(0, 10) > LAUNCH.ends) return null;
   const until = new Date(`${LAUNCH.ends}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
-  return { price: `$${LAUNCH.price}`, until, line: `$${LAUNCH.price} launch price until ${until}, then ${PRICE}` };
+  return { price: `$${LAUNCH.price}`, until, ends: `${LAUNCH.ends}T23:59:59Z`, line: `$${LAUNCH.price} launch price until ${until}, then ${PRICE}` };
+}
+
+export function now() {
+  return launch()?.price ?? PRICE;
 }
 
 export function trial() {
   const sale = launch();
-  return sale ? `free for 7 days. ${sale.line}` : `free for 7 days, then ${PRICE} once`;
+  return sale ? `free for 7 days, then ${sale.price} once, down from ${PRICE} until ${sale.until}` : `free for 7 days, then ${PRICE} once`;
 }
 
-export const PLANS = [
-  {
-    id: 'once',
-    name: 'abble',
-    blurb: 'Everything it does. Pay once, keep it.',
-    points: [
-      '7 days free, no card',
-      'Dictation in every app, on your Mac',
-      'Unlimited meeting recordings, no bot in the call',
-      'Claude Code in the notch',
-      'Works offline, every 1.x update included',
-    ],
-  },
-  {
-    id: 'post',
-    name: 'or get your money back',
-    blurb: `Post about abble on X. Reach ${VIEWS} views and we refund you in full.`,
-    deal: true,
-    points: [
-      'buy abble, then post about it on X with the link',
-      `at ${VIEWS} views, paste the link in abble`,
-      'we check it by hand and refund you in full, usually within a day',
-      'the post stays up, once per person',
-    ],
-  },
+export const PAY = [
+  'yours to keep, every 1.x update',
+  'dictation in every app, offline',
+  'meeting notes, no bot in the call',
+  'claude code in the notch',
+];
+
+export const POST = [
+  'everything in abble, for life',
+  'post on X, in your own words',
+  `at ${VIEWS} views, paste the link in abble`,
+  'bought already? you get 100% back',
 ];
 
 export const RIVALS = [

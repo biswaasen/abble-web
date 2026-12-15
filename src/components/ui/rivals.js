@@ -7,9 +7,9 @@ export default function Rivals() {
     <div className="rivals">
       <div className="rival us">
         <p className="rival-name"><img src="/mascot96.png" alt="" width="24" height="24" />abble</p>
-        <p className="rival-price"><b>{PRICE}</b>once</p>
+        <p className="rival-price">{sale && <s>{PRICE}</s>}<b>{sale ? sale.price : PRICE}</b>once</p>
         <ul>
-          {sale && <li>{sale.price} until {sale.until}</li>}
+          {sale && <li>launch price until {sale.until}</li>}
           <li>yours to keep, no subscription</li>
           <li>on your Mac, offline too</li>
           <li>Claude Code and meeting notes included</li>

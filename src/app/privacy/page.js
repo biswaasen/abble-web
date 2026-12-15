@@ -36,8 +36,8 @@ export default function Privacy() {
               </li>
               <li>
                 <strong>Your account.</strong> You sign in with Google. abble&rsquo;s server keeps your email, your devices and your purchase, to
-                run your trial and your copy of abble. It never receives your text or audio. If you ask for your money back, we keep the link to
-                your post on X so we can check it.
+                run your trial and your copy of abble. It never receives your text or audio. If you post about abble on X to get it free or
+                your money back, we keep the link to your post so we can check it.
               </li>
               <li>
                 <strong>Your history stays on your Mac.</strong> Recent dictations and meeting transcripts are saved in files on your Mac so you

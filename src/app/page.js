@@ -2,10 +2,10 @@ import Link from 'next/link';
 import Hero from '@/components/home/hero';
 import Features from '@/components/home/features';
 import Love from '@/components/home/love';
-import Free from '@/components/home/free';
 import Faq from '@/components/ui/faq';
+import Left from '@/components/ui/left';
 import Plans from '@/components/ui/plans';
-import { PRICE, VIEWS, launch, trial } from '@/lib/pricing';
+import { PRICE, VIEWS, launch } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -29,7 +29,7 @@ const FAQS = [
   },
   {
     q: 'How much does abble cost?',
-    a: `Free for 7 days, then ${PRICE} once, the same for everyone. No subscription: it's yours to keep, with every 1.x update.${sale ? ` Until ${sale.until}, the launch price is ${sale.price}.` : ''} Post about abble on X after you buy it, and when the post reaches ${VIEWS} views, we refund you in full.`,
+    a: `Free for 7 days, then ${PRICE} once, the same for everyone. No subscription: it's yours to keep, with every 1.x update.${sale ? ` Until ${sale.until}, the launch price is ${sale.price}.` : ''} Or post about abble on X instead: when the post reaches ${VIEWS} views, abble is yours for life. Bought it already? You get 100% back.`,
   },
   {
     q: 'Does abble work offline?',
@@ -52,17 +52,15 @@ const FAQS = [
 export default function Home() {
   return (
     <div className="home">
-      <Hero note={trial()} />
+      <Hero note={sale ? <>free for 7 days, then <s>{PRICE}</s> {sale.price} once, <Left ends={sale.ends} until={sale.until} /></> : `free for 7 days, then ${PRICE} once`} />
 
       <Features />
-
-      <Free />
 
       <Love />
 
       <section className="pricing2" id="pricing">
         <div className="medium center">
-          <h2 className="sh">pay once. <em>or free</em>.</h2>
+          <h2 className="sh">pay once. or <em>post once</em>.</h2>
           <Plans />
           <p className="works2">free for 7 days. <Link href="/pricing">see pricing ›</Link> <Link href="/teams">abble for teams ›</Link></p>
         </div>

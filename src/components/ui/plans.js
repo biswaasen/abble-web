@@ -1,41 +1,36 @@
 import Link from 'next/link';
 import AppleMark from '@/components/ui/applemark';
-import Deal from '@/components/ui/deal';
+import Left from '@/components/ui/left';
+import Price from '@/components/ui/price';
 import XMark from '@/components/ui/xmark';
-import { PLANS, PRICE, launch } from '@/lib/pricing';
+import { PAY, POST, PRICE, VIEWS, launch } from '@/lib/pricing';
 
 export default function Plans() {
   const sale = launch();
   return (
     <div className="plans">
-      {PLANS.map((p) => (
-        <div key={p.id} className={`plan${p.deal ? ' plan-deal' : ''}`}>
-          <div className="plan-body">
-            <h3>{p.name}</h3>
-            <p className="blurb">{p.blurb}</p>
-            {p.deal ? (
-              <Deal className="deal price" />
-            ) : (
-              <>
-                <p className="price">{sale ? sale.price : PRICE}</p>
-                <p className="per">{sale ? `once. launch price until ${sale.until}, then ${PRICE}.` : 'once. yours to keep, no subscription.'}</p>
-              </>
-            )}
-            <ul>
-              {p.points.map((pt) => <li key={pt}>{pt}</li>)}
-            </ul>
-            {p.deal ? (
-              <Link href="/post" className="gbtn xbtn">
-                <XMark size={16} />post
-              </Link>
-            ) : (
-              <Link href="/download" className="gbtn">
-                <AppleMark size={20} />download
-              </Link>
-            )}
-          </div>
-        </div>
-      ))}
+      <div className="plan">
+        <p className="plan-name">pay once</p>
+        <Price was={sale && PRICE} now={sale ? sale.price : PRICE} />
+        <p className="per">{sale ? <>launch price <Left ends={sale.ends} until={sale.until} /></> : 'once. no subscription.'}</p>
+        <Link href="/download" className="gbtn">
+          <AppleMark size={20} />download, 7 days free
+        </Link>
+        <ul>
+          {PAY.map((p) => <li key={p}>{p}</li>)}
+        </ul>
+      </div>
+      <div className="plan plan-free">
+        <p className="plan-name">post once</p>
+        <Price was={sale ? sale.price : PRICE} now="$0" />
+        <p className="per">post on X, reach {VIEWS} views</p>
+        <Link href="/post" className="gbtn">
+          <XMark size={16} />post on X
+        </Link>
+        <ul>
+          {POST.map((p) => <li key={p}>{p}</li>)}
+        </ul>
+      </div>
     </div>
   );
 }

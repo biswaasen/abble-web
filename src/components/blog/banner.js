@@ -13,7 +13,7 @@ export default function Banner({ post }) {
   const n = notchFor(post.cluster);
   return (
     <div className="banner">
-      <Image className="wall" src={post.banner} alt="" width={2240} height={880} unoptimized preload sizes="(max-width: 734px) 100vw, 1120px" />
+      <Image className="backdrop" src={post.banner} alt="" width={2240} height={880} unoptimized preload sizes="(max-width: 734px) 100vw, 1120px" />
       <Cut {...n} alt="" className={`banner-notch ${n.kind}`} sizes="(max-width: 734px) 60vw, 420px" />
     </div>
   );

@@ -4,19 +4,19 @@ import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 const STANDARD = {
-  title: 'Get 3 months free',
-  detail: 'Post about abble on X. Reach 299 views, get 3 months free.',
+  title: 'Get your money back',
+  body: 'Post about abble on X. Reach 999 views and we refund you in full.',
+  detail: 'At 999 views on X, we refund you in full.',
   button: 'Post',
   url: 'https://x.com/intent/post?url=https%3A%2F%2Fabble.si&via=ogbiswa',
-  months: 3,
-  views: 299,
+  views: 999,
   steps: [
-    'Post about abble on X with the link.',
-    'When it reaches {views} views, paste the link in abble: Settings, Get {months} months free.',
-    'We check it by hand and add {months} months, usually within a day.',
+    'Buy abble, then post about it on X with the link, in your own words.',
+    'When it reaches {views} views, paste the link in abble: Settings, Get your money back.',
+    'We check it by hand and refund you in full, usually within a day.',
   ],
   example: "I've been using abble by @ogbiswa on my Mac: hold fn, talk, and it types anywhere. abble.si",
-  rules: ['The post is public and mentions abble.', 'Keep it up for the {months} months.', 'One per person and per X account.'],
+  rules: ['You bought abble.', 'The post is public, mentions abble and stays up.', 'One per person and per X account.'],
 };
 
 const kind = (value) => (Array.isArray(value) ? value.length > 0 && value.every((v) => typeof v === 'string') && 'list' : typeof value);
@@ -34,13 +34,13 @@ async function row() {
 async function offer() {
   const data = await row();
   const o = Object.fromEntries(Object.entries(STANDARD).map(([key, value]) => [key, kind(data?.[key]) === kind(value) ? data[key] : value]));
-  const fill = (text) => text.replaceAll('{views}', o.views.toLocaleString('en-US')).replaceAll('{months}', String(o.months));
-  return { ...o, title: fill(o.title), detail: fill(o.detail), button: fill(o.button), example: fill(o.example), steps: o.steps.map(fill), rules: o.rules.map(fill) };
+  const fill = (text) => text.replaceAll('{views}', o.views.toLocaleString('en-US'));
+  return { ...o, title: fill(o.title), body: fill(o.body), detail: fill(o.detail), button: fill(o.button), example: fill(o.example), steps: o.steps.map(fill), rules: o.rules.map(fill) };
 }
 
 export async function generateMetadata() {
-  const { title, detail } = await offer();
-  return pageMeta({ title, description: detail, path: '/post' });
+  const { title, body } = await offer();
+  return pageMeta({ title, description: body, path: '/post' });
 }
 
 export default async function Post() {

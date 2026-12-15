@@ -6,7 +6,6 @@ import AppleMark from '@/components/ui/applemark';
 import Cut from '@/components/ui/cut';
 import Hunt from '@/components/ui/hunt';
 import Offer from '@/components/ui/offer';
-import { PRICE } from '@/lib/pricing';
 import { cue } from '@/lib/sounds';
 
 const STORY = [
@@ -229,7 +228,7 @@ function Meet({ on }) {
   );
 }
 
-export default function Hero() {
+export default function Hero({ note }) {
   const [p, setP] = useState(0);
   const [sound, setSound] = useState(false);
   const wrap = useRef(null);
@@ -308,7 +307,7 @@ export default function Hero() {
           <a className="gbtn white" href="#how">see how it works</a>
         </div>
         <a className="handoff" href={HANDOFF}>on your phone? email abble to your Mac</a>
-        <p className="note">free for 7 days, then {PRICE} a month. macOS 26 or later.</p>
+        <p className="note">{note}. macOS 26 or later.</p>
         <Hunt />
       </div>
 
@@ -320,7 +319,7 @@ export default function Hero() {
         </div>
 
         <div ref={stage} className={`stage p-${name}${meet ? ' lay-meet' : ''}`} role="img" aria-label="One afternoon with abble. You hold fn and ask Claude to build the orders service, and it starts working. At 5 pm you join a call and press fn twice to record it, with no bot in the call. Claude gets stuck on which database to use, and the question appears in the notch, so one click answers it and Claude carries on while you stay in the call. When the call ends, you drag the transcript from the notch into Claude and ask it to write the follow-ups.">
-          <Image src="/sky/stage.webp" alt="" fill unoptimized preload className="wall" />
+          <Image src="/sky/stage.webp" alt="" fill unoptimized preload className="backdrop" />
           <div aria-hidden="true">
             <Claude has={has} is={is} />
             <Meet on={meet} />

@@ -5,7 +5,7 @@ description: "How to get a Zoom transcription on a Mac: which plans save a trans
 keyword: "zoom transcription"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "Can you get a Zoom transcript on the free plan?"
     a: "Not one you can save. Zoom's free Basic plan has live captions, but since May 2026 they can't be saved, and the meeting transcript and cloud recording transcripts need Pro or higher. Basic does include AI meeting summaries for 3 hosted meetings a month."
@@ -83,9 +83,9 @@ The other route is an app that records on your Mac, capturing your microphone an
 
 Say you're a guest on a client's Zoom call, and the client is on Basic. With abble, you join the call as usual and press fn twice, or start a recording from the menu. abble records your microphone as "You" and the Mac's audio as "Others". You don't change any Zoom settings, and nobody sees a bot.
 
-When the call ends, stop the recording. abble transcribes both sides on your Mac, with timestamps, using Apple's speech engine. You can drag the meeting out of the notch into any app as a Markdown file, and for a summary, drop it into ChatGPT or Claude and ask. abble's own AI summaries are planned.
+When the call ends, stop the recording. abble transcribes both sides on your Mac, with timestamps. You can drag the meeting out of the notch into any app as a Markdown file, and for a summary, drop it into ChatGPT or Claude and ask. abble's own AI summaries are planned.
 
-The same steps work for Meet, Teams or any other call app. abble costs $2.99 a month after 7 free days, with unlimited meetings ([abble pricing](/pricing)). abble needs macOS 26 on Apple silicon.
+The same steps work for Meet, Teams or any other call app. abble costs $9 once after 7 free days, with unlimited meetings ([abble pricing](/pricing)). abble needs macOS 26 on Apple silicon.
 
 Compared with Zoom's cloud recording you get no video, and compared with a bot you don't get an automatic summary yet. What you do get is a transcript that never leaves your Mac, whatever plan the host is on.
 

@@ -5,7 +5,7 @@ description: "Nuance discontinued Dragon for Mac in 2018. The Mac options I'd tr
 keyword: "dragon for mac"
 cluster: "mac"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "Is Dragon still available for Mac?"
     a: "No. Nuance discontinued Dragon Professional Individual for Mac effective 22 October 2018, and its knowledge base says it's no longer available to buy. Nuance's current Dragon products run on Windows, in the cloud with a Windows app, or on iOS and Android."
@@ -47,7 +47,7 @@ Dragon Anywhere Mobile runs on iOS and Android, in the US and Canada only, and n
 | VoiceInk | $25 to $159, paid once | Yes, with local models |
 | MacWhisper | Free, or Pro for €64 once | Yes |
 | Wispr Flow | Free with a weekly limit, or Pro from $12 a month | No |
-| abble | [$2.99 a month](/pricing) | Yes, with Apple's speech engine |
+| abble | [$9 once](/pricing) | Yes, on the Mac |
 
 ## Start with what Apple gives you
 
@@ -87,15 +87,15 @@ Wispr Flow says it removes filler words, adds punctuation and formats your writi
 
 ## abble, the one we make
 
-You hold fn and talk, and the text lands in whatever app you're in. Your speech is turned into text in abble's cloud, and when you're offline it falls back to Apple's speech engine on the Mac, so it still works. It keeps your own words, text replacements and a history of what you dictated.
+You hold fn and talk, and the text lands in whatever app you're in. Your speech is turned into text on the Mac, with Apple's speech engine as a backup, so it works offline and the audio never leaves your Mac. It keeps your own words, text replacements and a history of what you dictated.
 
 Press fn twice and it records the Mac's audio in a meeting, with no bot in the call and the transcript kept on your Mac. Always get everyone's consent first. Claude Code's questions, permission requests and plans drop from the MacBook notch as cards you answer with a click or by voice; risky commands still need a click.
 
-It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. It costs $2.99 a month after 7 free days, with 60 hours of dictation a month and unlimited meeting recordings. You can cancel anytime.
+It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. It costs $9 once after 7 free days, with unlimited meeting recordings. It's yours to keep, with no subscription.
 
 ## What a year costs, as an example
 
-Say you dictate on one Mac and want more than the free tools. For a year, VoiceInk is $25 paid once, abble is $35.88 at $2.99 a month, Superwhisper Pro is $84.99, and Wispr Flow Pro comes to $144 at $12 a month billed yearly.
+Say you dictate on one Mac and want more than the free tools. For a year, VoiceInk is $25 paid once, abble is $9 paid once, Superwhisper Pro is $84.99, and Wispr Flow Pro comes to $144 at $12 a month billed yearly.
 
 ## What I'd do
 

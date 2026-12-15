@@ -3,7 +3,7 @@ import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'Privacy at abble',
-  description: 'What abble and abble.si collect, where your voice goes, and what we never do with it. In plain words.',
+  description: 'What abble and abble.si collect, why your voice stays on your Mac, and what we never do with it. In plain words.',
   path: '/privacy',
 });
 
@@ -13,7 +13,7 @@ export default function Privacy() {
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">your voice is <em>yours</em>.</h1>
-          <p className="ss">last updated 14 december 2026.</p>
+          <p className="ss">last updated 15 december 2026.</p>
         </div>
       </section>
       <section className="simple">
@@ -22,22 +22,22 @@ export default function Privacy() {
             <h2>The app</h2>
             <ul>
               <li>
-                <strong>Dictation goes to abble&rsquo;s cloud.</strong> When you hold fn, the audio of that dictation is sent to abble&rsquo;s
-                server, which uses Groq to turn it into text and sends the text back. abble doesn&rsquo;t keep the audio or the text. When
-                you&rsquo;re offline, dictation runs on your Mac with Apple&rsquo;s on-device speech engine instead.
+                <strong>Dictation stays on your Mac.</strong> When you hold fn, abble turns your voice into text on your Mac with an on-device
+                speech model, or with Apple&rsquo;s on-device speech engine as a backup. The audio and the text are not sent to us or anyone else,
+                so dictation works offline too.
               </li>
               <li>
-                <strong>Your words, not your screen.</strong> With the audio, abble sends your vocabulary list and the names it has learned, so
-                they&rsquo;re spelled right. It never sends text from your screen.
+                <strong>Your words, not your screen.</strong> Your vocabulary list and the names abble learns stay on your Mac. abble never sends
+                text from your screen.
               </li>
               <li>
-                <strong>Meetings stay on your Mac.</strong> Meeting recordings and transcripts are made on your Mac with Apple&rsquo;s on-device
-                speech engine. They are not sent to us or anyone else.
+                <strong>Meetings stay on your Mac.</strong> Meeting recordings and transcripts are made on your Mac. They are not sent to us or
+                anyone else.
               </li>
               <li>
-                <strong>Your account.</strong> You sign in with Google. We keep your email, your Mac&rsquo;s name and how many minutes and
-                words you dictate, to run your trial, plan and word prizes. We count the words, not keep them. If you add a name to the wall,
-                it&rsquo;s shown at abble.si/wall until you remove it.
+                <strong>Your account.</strong> You sign in with Google. abble&rsquo;s server keeps your email, your devices and your purchase, to
+                run your trial and your copy of abble. It never receives your text or audio. If you ask for your money back, we keep the link to
+                your post on X so we can check it.
               </li>
               <li>
                 <strong>Your history stays on your Mac.</strong> Recent dictations and meeting transcripts are saved in files on your Mac so you

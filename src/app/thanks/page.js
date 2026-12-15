@@ -2,7 +2,7 @@ import { pageMeta } from '@/lib/seo';
 
 export const metadata = pageMeta({
   title: 'Thanks for backing abble',
-  description: 'Your abble plan is set. Go back to abble in your notch.',
+  description: 'abble is yours to keep. Go back to abble in your notch.',
   path: '/thanks',
   noindex: true,
 });

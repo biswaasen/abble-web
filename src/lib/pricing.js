@@ -1,41 +1,48 @@
 export const PRICING = {
   currency: 'USD',
-  price: 2.99,
+  price: 9,
 };
 
-export const PRICE = `$${PRICING.price}`;
-export const QUARTER = `$${(PRICING.price * 3).toFixed(2)}`;
-export const MONTHLY = `${PRICE} a month`;
-export const YEAR = `$${(PRICING.price * 12).toFixed(2)}`;
+const LAUNCH = { price: 2.99, ends: '2026-12-30' };
 
-export const WALL = 'or say 100,000 words: a month free and your name on the wall';
+export const VIEWS = 999;
+
+export const PRICE = `$${PRICING.price}`;
+
+export function launch() {
+  if (!LAUNCH || new Date().toISOString().slice(0, 10) > LAUNCH.ends) return null;
+  const until = new Date(`${LAUNCH.ends}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+  return { price: `$${LAUNCH.price}`, until, line: `$${LAUNCH.price} launch price until ${until}, then ${PRICE}` };
+}
+
+export function trial() {
+  const sale = launch();
+  return sale ? `free for 7 days. ${sale.line}` : `free for 7 days, then ${PRICE} once`;
+}
 
 export const PLANS = [
   {
-    id: 'monthly',
+    id: 'once',
     name: 'abble',
-    blurb: 'Everything it does, one plan.',
-    price: PRICE,
-    per: 'a month, for everyone. cancel anytime.',
+    blurb: 'Everything it does. Pay once, keep it.',
     points: [
       '7 days free, no card',
-      '60 hours of dictation a month, in every app',
+      'Dictation in every app, on your Mac',
       'Unlimited meeting recordings, no bot in the call',
-      'Fast cloud speech, works offline too',
       'Claude Code in the notch',
+      'Works offline, every 1.x update included',
     ],
-    join: true,
   },
   {
     id: 'post',
-    name: 'or post about it',
-    blurb: '3 months free, once your post on X reaches 299 views.',
+    name: 'or get your money back',
+    blurb: `Post about abble on X. Reach ${VIEWS} views and we refund you in full.`,
     deal: true,
     points: [
-      'post about abble on X with the link',
-      'at 299 views, paste the link into abble',
-      'we check it and add the 3 months, usually within a day',
-      'keep it up for the 3 months, once per person',
+      'buy abble, then post about it on X with the link',
+      `at ${VIEWS} views, paste the link in abble`,
+      'we check it by hand and refund you in full, usually within a day',
+      'the post stays up, once per person',
     ],
   },
 ];

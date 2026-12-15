@@ -7,7 +7,7 @@ import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'abble for Teams: Talk to Claude Code, Record Calls With No Bot',
-  description: `Give your team abble: hold fn to talk to Claude Code, answer its questions from the notch, and record calls with no bot. Call transcripts stay on each Mac. abble is ${PRICE} a person a month. Book a call to set up your team.`,
+  description: `Give your team abble: hold fn to talk to Claude Code, answer its questions from the notch, and record calls with no bot. Calls stay on each Mac. abble is ${PRICE} a person, once. Book a call to set up your team.`,
   path: '/teams',
 });
 
@@ -16,11 +16,11 @@ const CALL = `mailto:${SITE.email}?subject=${encodeURIComponent('Book a call: ab
 const WHY = [
   ['fn', 'everyone talks to their agents', 'hold fn to prompt Claude Code by voice. its questions, permission requests and plans drop from the notch in Terminal, Cursor and VS Code, so nobody leaves an agent waiting.'],
   ['2×', 'calls with no bot', 'press fn twice to record a call from the mac itself. nobody in the call sees a bot, and the transcript is ready to hand to Claude.'],
-  ['mac', 'calls stay on the laptop', 'meetings are recorded and transcribed on each mac with apple’s speech engine. dictation goes to abble’s cloud, which doesn’t keep the audio, and works offline too.'],
+  ['mac', 'calls stay on the laptop', 'meetings are recorded and transcribed on each mac, and never leave it. dictation runs on the mac too, so it works offline.'],
 ];
 
 const START = [
-  ['1', 'book a call', 'tell us how many people and which agents they use. we’ll work out seats and billing with you.'],
+  ['1', 'book a call', 'tell us how many people and which agents they use. we’ll work out how your team buys it.'],
   ['2', 'download abble', 'everyone downloads it and signs in with google. it’s free for 7 days.'],
   ['3', 'install and talk', `abble needs ${SITE.requirements.replace('Apple silicon', 'apple silicon')}. it settles into the notch in a minute.`],
 ];
@@ -28,7 +28,7 @@ const START = [
 const FAQS = [
   {
     q: 'Does any audio leave the Mac?',
-    a: "Dictation audio does: it goes to abble's cloud to be turned into text, and abble doesn't keep it. Offline, dictation runs on the Mac with Apple's speech engine. Meeting audio and transcripts never leave the Mac.",
+    a: "No. Dictation runs on the Mac with an on-device speech model, and Apple's speech engine as a backup. Meeting audio and transcripts never leave the Mac either. abble's server keeps each person's account, devices and purchase, never text or audio.",
   },
   {
     q: 'Does a bot join our calls?',
@@ -40,7 +40,7 @@ const FAQS = [
   },
   {
     q: 'Is there a team plan?',
-    a: `No separate plan. Each person gets abble for ${PRICE} a month. Book a call or email ${SITE.email}, and we'll set up your seats and billing with you.`,
+    a: `No separate plan. Each person gets their own abble for ${PRICE}, once. Book a call or email ${SITE.email}, and we'll work out how your team buys it.`,
   },
 ];
 
@@ -56,7 +56,7 @@ export default function Teams() {
             <a className="gbtn" href={CALL}>book a call</a>
             <Link className="gbtn white" href="/pricing">see pricing</Link>
           </div>
-          <p className="note">abble is {PRICE} a person a month. free for 7 days.</p>
+          <p className="note">abble is {PRICE} a person, once. free for 7 days.</p>
         </div>
       </section>
 

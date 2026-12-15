@@ -5,7 +5,7 @@ description: "Assistive technology for dyslexia, from dictation to text to speec
 keyword: "assistive technology for dyslexia"
 cluster: "work"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "What assistive technology helps with dyslexia?"
     a: "The common tools are dictation (speech to text), text to speech, spell checking and word prediction, and reading views that change fonts, spacing and colours. The British Dyslexia Association's workplace guidance lists speech to text software, screen reading software, mind mapping software and spell checkers among typical adjustments."
@@ -79,7 +79,7 @@ That costs nothing and needs no new app. If one step doesn't suit you, swap it: 
 
 ## Where abble fits
 
-abble is the Mac app we make. Hold fn anywhere, talk, let go, and the text lands in whatever app you're using. It turns your speech into text in abble's cloud and falls back to Apple's speech engine on your Mac when you're offline, so it still works with no connection. It's Mac only, for macOS 26 or later on Apple silicon. It costs $2.99 a month after 7 free days with no card needed, and you can cancel anytime.
+abble is the Mac app we make. Hold fn anywhere, talk, let go, and the text lands in whatever app you're using. It turns your speech into text on your Mac, with Apple's speech engine as a backup, so it works with no connection and the audio never leaves your Mac. It's Mac only, for macOS 26 or later on Apple silicon. It costs $9 once after 7 free days with no card needed, and there's no subscription.
 
 Of the four kinds of tools above, it only does dictation. It doesn't read text aloud, and it doesn't tidy your wording for you yet; that's planned. If Apple's own Dictation already works for you, you may not need it. If you'd like to try it, you can [download it](/download) and use it free for 7 days. For other options, our roundups of [the best dictation software](/blog/best-dictation-software) and [voice to text apps for Mac, iPhone and Windows](/blog/voice-to-text-app) cover free and paid picks.
 

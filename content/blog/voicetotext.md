@@ -5,7 +5,7 @@ description: "The best voice to text apps for Mac, iPhone, Windows and Android, 
 keyword: "voice to text app"
 cluster: "apps"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "What is the best free voice to text app?"
     a: "The one that came with your device. Dictation on a Mac, iPhone or iPad, voice typing on Windows (press the Windows key and H) and Gboard voice typing on Android are all free. On a Mac, the free plans from Superwhisper and Spokenly add unlimited dictation with speech models that run on your computer."
@@ -33,7 +33,7 @@ We read each vendor's pricing page, help centre and docs on 11 December 2026 and
 | Windows voice typing | Windows 10 and 11 | Free | No |
 | Windows voice access | Windows 11 (22H2 or later) | Free | Yes, after a download |
 | Gboard voice typing | Android | Free | Not stated by Google |
-| abble (ours) | Mac, macOS 26 on Apple silicon | $2.99 a month | Yes, with Apple's speech engine |
+| abble (ours) | Mac, macOS 26 on Apple silicon | [$9 once](/pricing) | Yes, on the Mac |
 | Superwhisper | Mac, Windows, iPhone, Android | Free; Pro $8.49 a month, $84.99 a year or $249.99 once | Yes, with local models |
 | Wispr Flow | Mac, Windows, iPhone, Android | Free with a weekly limit; Pro $15 a month, or $12 a month yearly | No |
 | VoiceInk | Mac, plus a separate iPhone and iPad app | $25 to $159 once, for the Mac | Yes, with local models |
@@ -42,11 +42,11 @@ We read each vendor's pricing page, help centre and docs on 11 December 2026 and
 
 ## On a Mac
 
-abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is pasted into whatever app you're in: Slack, Gmail, Notion, a code editor. It turns your speech into text in abble's cloud and falls back to Apple's speech engine on the Mac when you're offline, so it still works with no connection. It takes your own words and text replacements, and keeps your dictation history local.
+abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is pasted into whatever app you're in: Slack, Gmail, Notion, a code editor. It turns your speech into text on the Mac, with Apple's speech engine as a backup, so it works with no connection and the audio never leaves your Mac. It takes your own words and text replacements, and keeps your dictation history local.
 
 It also does two things most dictation apps don't. Press fn twice and it records a meeting from the Mac's audio, with no bot joining the call and the transcript kept on your Mac. And Claude Code's questions, permission requests and plans drop from the notch as cards you answer with a click or by holding fn and speaking. Risky commands still need a click.
 
-It costs $2.99 a month, with 60 hours of dictation a month, unlimited meeting recordings and Claude Code in the notch included. There's no free plan, but if you post about abble on X, in a public post that mentions abble, you get 3 months free, once per person. It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. You can [download abble](/download) now and use it free for 7 days, no card needed.
+It costs $9 once, with no subscription, and unlimited meeting recordings and Claude Code in the notch are included. There's no free plan, but after you buy it, you can get [your money back](/post) for a public post about abble on X that reaches 999 views, once per person. It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. You can [download abble](/download) now and use it free for 7 days, no card needed.
 
 If you dictate only now and then, Apple Dictation is already on your Mac. Turn it on under Keyboard in System Settings, then press the Microphone key or your shortcut. Apple listed 48 languages and regions with dictation on the device in macOS 27. It stops after 30 seconds of silence and listens for one language at a time. Our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) has every step.
 

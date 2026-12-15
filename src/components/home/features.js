@@ -5,10 +5,10 @@ import Typing from '@/components/home/typing';
 const SAID = 'look at the failing login test and make it retry before it gives up';
 const SIZES = '(max-width: 734px) 92vw, 460px';
 
-function Screen({ wall = '50% 100%', children }) {
+function Screen({ at = '50% 100%', children }) {
   return (
     <div className="fr-screen" aria-hidden="true">
-      <Image src="/sky/screen.webp" alt="" fill unoptimized className="fr-wall" style={{ objectPosition: wall }} />
+      <Image src="/sky/screen.webp" alt="" fill unoptimized className="fr-backdrop" style={{ objectPosition: at }} />
       {children}
     </div>
   );
@@ -38,7 +38,7 @@ const ROWS = [
     title: <>press <kbd>fn</kbd> twice<br />to record a meeting.</>,
     say: <p className="fr-rec"><i />recording · 34:12</p>,
     screen: (
-      <Screen wall="0% 100%">
+      <Screen at="0% 100%">
         <Cut src="/panels/call.png" w={1240} h={726} x={161} y={14} cw={918} ch={609} r={68} width="70%" sizes={SIZES} alt="" />
       </Screen>
     ),
@@ -53,7 +53,7 @@ const ROWS = [
       </>
     ),
     screen: (
-      <Screen wall="100% 100%">
+      <Screen at="100% 100%">
         <Cut src="/panels/allow.png" w={1240} h={608} x={161} y={14} cw={918} ch={491} r={68} width="74%" sizes={SIZES} alt="" />
       </Screen>
     ),

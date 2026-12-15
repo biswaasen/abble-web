@@ -5,13 +5,13 @@ description: "abble vs Wispr Flow, written by abble: both type what you say into
 keyword: "wispr flow alternative"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 rival: "Wispr Flow"
 faqs:
   - q: "Is there a Wispr Flow alternative that works offline?"
-    a: "Yes. abble falls back to Apple's speech engine on the Mac when you're offline, so dictation works with no connection. Wispr Flow's own help centre says transcription needs an internet connection."
+    a: "Yes. abble turns your speech into text on the Mac, so dictation works with no connection, and your audio never leaves the Mac. Wispr Flow's own help centre says transcription needs an internet connection."
   - q: "Is abble cheaper than Wispr Flow?"
-    a: "Yes, against Pro. abble costs $2.99 a month, or $35.88 a year, after 7 free days. Wispr Flow Pro is $15 a month, or $12 a month billed yearly, on its pricing page as of 11 December 2026. Wispr also has a free plan, and abble doesn't."
+    a: "Yes, against Pro. abble costs $9 once, with no subscription, after 7 free days. Wispr Flow Pro is $15 a month, or $12 a month billed yearly, on its pricing page as of 11 December 2026. Wispr also has a free plan, and abble doesn't."
   - q: "Does abble work on Windows, iPhone or Android?"
     a: "No. abble is a Mac app and needs macOS 26 on Apple silicon. Wispr Flow runs on Mac, Windows, iPhone and Android, so it's the better choice if you dictate on several devices."
   - q: "Does abble remove filler words like Wispr Flow does?"
@@ -20,7 +20,7 @@ faqs:
 
 Say you like the idea behind Wispr Flow. You hold a key, talk, and the text appears wherever your cursor is. Then you see the $15 a month price, or you try it on a train with no signal and nothing happens, because Wispr's help centre says transcription needs an internet connection.
 
-If that's you, abble is the closest Wispr Flow alternative on a Mac. Wispr Flow Pro costs $15 a month, or $12 a month billed yearly. **abble is $2.99 a month**, and falls back to Apple's speech engine on your Mac when you're offline, so it works with no connection. Wispr Flow is ahead on AI editing, languages and devices.
+If that's you, abble is the closest Wispr Flow alternative on a Mac. Wispr Flow Pro costs $15 a month, or $12 a month billed yearly. **abble is $9, once**, and turns your speech into text on your Mac, so it works with no connection. Wispr Flow is ahead on AI editing, languages and devices.
 
 We make abble, and we wrote this page, so read it as a rival's view. If you're weighing more than two apps, our [guide to the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives) covers the rest. Every Wispr Flow fact below comes from Wispr's own site, read on 11 December 2026, and links back to it.
 
@@ -28,11 +28,11 @@ We make abble, and we wrote this page, so read it as a rival's view. If you're w
 
 | | abble | Wispr Flow |
 | --- | --- | --- |
-| Price | [$2.99 a month](/pricing) | Free, or Pro at $15 a month ($12 a month billed yearly) |
-| Free plan | None, 7 free days, or 3 months free for a post on X | A weekly word allowance (the number isn't published) and Notetaker with a weekly meeting limit |
+| Price | [$9 once](/pricing) | Free, or Pro at $15 a month ($12 a month billed yearly) |
+| Free plan | None; 7 free days, and your money back for a post on X that reaches 999 views | A weekly word allowance (the number isn't published) and Notetaker with a weekly meeting limit |
 | How you dictate | Hold fn, talk, let go | Hold Fn, talk, let go (the Mac default), or Fn and Space to go hands free |
-| Where speech becomes text | In abble's cloud, with Whisper run by Groq, or on your Mac with Apple's engine when offline | In Wispr's cloud |
-| Works offline | Yes, with Apple's engine | No, transcription needs a connection |
+| Where speech becomes text | On your Mac, with an on-device speech model and Apple's engine as a backup | In Wispr's cloud |
+| Works offline | Yes | No, transcription needs a connection |
 | Removes ums and spoken corrections | Planned | Yes |
 | Languages | One at a time | More than 100 |
 | Meetings | Records your mic and the Mac's audio, no bot, transcript made on the Mac | Notetaker records on your device, no bot, with summaries |
@@ -50,9 +50,9 @@ Both let you teach them names and jargon. Wispr calls it a dictionary, and abble
 
 Wispr Flow lists four plans on its [pricing page](https://wisprflow.ai/pricing): Free, Pro at $15 a month ($144 a year), Growth for teams at $23 to $33 a seat, and Enterprise at a custom price. Students get 50% off Pro.
 
-abble has one plan: $2.99 a month, with 60 hours of dictation a month, unlimited meeting recordings and Claude Code in the notch. There's no free plan and no yearly plan, only 7 free days with no card needed, and you can cancel anytime. If you post about abble on X, in a public post that mentions abble, you get 3 months free, once per person.
+abble costs $9, once. It's a one-time purchase with no subscription, and it's yours to keep, with every 1.x update, unlimited meeting recordings and Claude Code in the notch. There's no free plan, only 7 free days with no card needed. If you post about abble on X after you buy it, in a public post that mentions abble, and the post reaches 999 views, we [refund you in full](/post), once per person.
 
-A worked example makes the gap concrete. Say you dictate every working day and pay Wispr yearly. That's $144 a year for Wispr Flow Pro, so after three years you've spent $432. Over the same three years, abble costs $107.64, or $98.67 with the 3 free months for a post on X. A student paying half price for Wispr Pro still pays about twice what abble costs. Our [Wispr Flow pricing breakdown](/blog/wispr-flow-pricing) covers every Wispr plan, its free limit and its India price.
+A worked example makes the gap concrete. Say you dictate every working day and pay Wispr yearly. That's $144 a year for Wispr Flow Pro, so after three years you've spent $432. abble costs $9 once, however long you use it. A student paying half price for Wispr Pro still pays $72 a year, eight times what abble costs in total. Our [Wispr Flow pricing breakdown](/blog/wispr-flow-pricing) covers every Wispr plan, its free limit and its India price.
 
 ## Offline use and privacy
 
@@ -60,7 +60,7 @@ This is the biggest technical difference. Wispr's help centre says transcription
 
 Wispr does give you privacy controls. It lists SOC 2 Type II and ISO 27001 certification, and you can opt out of model training. Its [guide to data sharing](https://docs.wisprflow.ai/articles/3842996553-privacy-mode-private-cloud-sync) says the Improve the model for everyone switch is on by default on desktop, and that turning it off doesn't stop cloud processing. Growth and Enterprise plans keep model improvement off.
 
-abble's dictation goes to the cloud too, where Whisper large-v3-turbo, run by Groq, turns it into text, and abble doesn't keep the audio. Only your own vocabulary list and learned words go with it, never text from your screen. The difference is offline: abble falls back to SpeechAnalyzer, Apple's speech engine built into macOS 26, on the Mac, so dictation still works on a plane or on bad hotel Wi-Fi.
+abble does it the other way round. Your dictation is turned into text on your Mac by an on-device speech model, with SpeechAnalyzer, Apple's speech engine built into macOS 26, as a backup. The audio and the text never leave the Mac, so dictation works the same on a plane or on bad hotel Wi-Fi. abble's server keeps your account, your devices and your purchase, never your text or audio.
 
 ## Where Wispr Flow is better
 
@@ -72,7 +72,7 @@ For meetings, Wispr's [Notetaker](https://wisprflow.ai/notetaker) gives you summ
 
 ## Where abble is better
 
-Price comes first: abble is $35.88 a year, while Wispr Flow Pro is $144 a year billed yearly. It also works offline, since it falls back to Apple's speech engine on your Mac when there's no connection.
+Price comes first: abble is $9 once, while Wispr Flow Pro is $144 a year billed yearly. It also works offline, since your speech is turned into text on your Mac, and your audio never leaves it.
 
 It lives in the notch. Live level bars show while you talk, Esc cancels, and your recent dictations sit in the notch to copy or paste again.
 

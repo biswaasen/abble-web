@@ -5,7 +5,7 @@ description: "Voice coding in 2027: Talon's spoken commands compared with talkin
 keyword: "voice coding"
 cluster: "agents"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "What is voice coding?"
     a: "Voice coding is writing software by speaking instead of typing. With a command tool like Talon you speak letters, symbols and editing commands. With an AI coding agent such as Claude Code, Codex or Cursor, you describe the change in plain sentences and the agent writes the code."
@@ -77,9 +77,9 @@ That's the part abble handles. Claude Code's questions, permission requests and 
 
 It works through Claude Code's hooks, in Terminal or in Cursor's or VS Code's terminal, and doesn't read or answer Codex, Cursor's own agent or other agents today.
 
-For everything else, abble is dictation. Hold fn, talk and let go, and the text lands in Terminal, the Codex composer, Cursor's chat, a code comment or a commit message. It turns your speech into text in abble's cloud, with Whisper large-v3-turbo run by Groq, and falls back to Apple's speech engine on the Mac when you're offline. You can add your own names and text replacements for code terms. Only your word list and learned words go with the audio, never text from your screen.
+For everything else, abble is dictation. Hold fn, talk and let go, and the text lands in Terminal, the Codex composer, Cursor's chat, a code comment or a commit message. It turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so it works offline. You can add your own names and text replacements for code terms. The audio, your word list and text from your screen never leave the Mac.
 
-It isn't hands free, and it's Mac only, on macOS 26 or later with Apple silicon. It costs $2.99 a month after 7 free days, with the notch cards and 60 hours of dictation a month included.
+It isn't hands free, and it's Mac only, on macOS 26 or later with Apple silicon. It costs $9 once after 7 free days, with the notch cards included and no subscription.
 
 ## An example prompt
 

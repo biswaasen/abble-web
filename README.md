@@ -32,7 +32,7 @@ src/components     home, blog, layout and ui pieces
 src/lib            content loading, prices, SEO and site details
 ```
 
-The download link, the names on `/wall` and the words and numbers on `/post` come from the abble Worker; its address is in `src/lib/site.js`.
+The download link and the words and numbers on `/post` come from the abble Worker; its address is in `src/lib/site.js`. The price, the launch price and its end date live in `src/lib/pricing.js`; the launch line drops off by itself in the first build after the end date, or set `LAUNCH` to `null` to remove it.
 
 ## Writing a post
 

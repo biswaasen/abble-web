@@ -6,7 +6,7 @@ description: "Whisper dictation works on a Mac with the right setup, at about 2 
 keyword: "whisper dictation"
 cluster: "silent"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "Can you use dictation while whispering?"
     a: "Yes. With the best cloud recognizers, normal whispers transcribe at about 2 to 9% word error rate. The usual failure is a voice detector dropping the whisper as silence, so use an app that records everything while you hold a key."
@@ -68,7 +68,7 @@ These are the changes I'd make, starting with the one that matters most.
 
 Open models that run on your own machine lose far more to whispering than the best cloud services. Fine tuning fixes most of it: about 30 hours of paired whispered and normal speech took one Mandarin model from 18.93% to 4.53% character error rate. Until the models on your Mac are tuned like that, the best whisper accuracy usually comes from the cloud.
 
-abble sends dictation to its cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and falls back to Apple's speech engine on the Mac when you're offline. We haven't measured either on whispers yet. It's one of the open questions in our research.
+abble turns dictation into text on your Mac, with an on-device speech model and Apple's speech engine as a backup, so your audio never leaves the Mac. We haven't measured either on whispers yet. It's one of the open questions in our research.
 
 ## How private is a whisper?
 

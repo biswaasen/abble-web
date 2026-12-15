@@ -5,7 +5,7 @@ description: "How to set up Hindi voice typing on a Mac with Apple Dictation, wh
 keyword: "hindi voice typing"
 cluster: "india"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "Does Mac dictation support Hindi?"
     a: "Yes. Apple's macOS feature availability page lists Hindi (India) for Dictation. It isn't on Apple's list of languages processed on the Mac itself, so Hindi dictation is sent to Apple and needs an internet connection."
@@ -16,7 +16,7 @@ faqs:
   - q: "Is Hindi dictation on a Mac private?"
     a: "Apple says that unless your device shows dictation is processed on the device, what you say is sent to and processed by Apple. Its privacy page says your audio isn't stored unless you opt in to Improve Siri and Dictation, and requests are tied to a random identifier rather than your Apple Account."
   - q: "Does abble support Hindi?"
-    a: "Not in a way we can promise yet. We haven't confirmed Hindi in abble, and its offline fallback is Apple's speech engine, which doesn't list Hindi for dictation on the Mac itself. For Hindi today, use Apple Dictation or Google Docs voice typing."
+    a: "Not in a way we can promise yet. We haven't confirmed Hindi in abble. It turns speech into text on the Mac, and its backup, Apple's speech engine, doesn't list Hindi for dictation on the Mac itself. For Hindi today, use Apple Dictation or Google Docs voice typing."
 ---
 
 Say you're replying to a family group in Hindi from your Mac. Typing Devanagari on an English keyboard is slow, so you wonder if you could just say it instead.
@@ -66,9 +66,9 @@ The clearest Hindi mention is [Rambler](https://support.google.com/gboard/answer
 
 ## Where abble stands for Hindi
 
-abble is a Mac app we make. You hold fn, talk and let go, and the text goes into whatever app you're in. Your dictation goes to abble's cloud, where Whisper large-v3-turbo, run by Groq, turns it into text. When your Mac is offline, abble falls back to Apple's speech engine on the Mac.
+abble is a Mac app we make. You hold fn, talk and let go, and the text goes into whatever app you're in. abble turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so the audio never leaves your Mac.
 
-We haven't confirmed that Hindi works in abble, and the offline fallback uses Apple's engine, which doesn't list Hindi among the languages it processes on the Mac. So I won't promise it. If Hindi is the language you dictate in today, use Apple Dictation or Google Docs voice typing.
+We haven't confirmed that Hindi works in abble, and its backup, Apple's engine, doesn't list Hindi among the languages it processes on the Mac. So I won't promise it. If Hindi is the language you dictate in today, use Apple Dictation or Google Docs voice typing.
 
 If you're weighing Apple's free tool against an app more generally, we cover that in [Apple Dictation vs abble](/vs/apple-dictation).
 

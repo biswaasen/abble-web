@@ -5,7 +5,7 @@ description: "Talk to Claude Code with your voice on a Mac: its own /voice dicta
 keyword: "claude code voice"
 cluster: "agents"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "Does Claude Code have a voice mode?"
     a: "Yes. The Claude Code CLI has its own voice dictation: run /voice, then hold Space while you talk, or switch to tap mode with /voice tap. Your speech is transcribed into the prompt, and you can mix it with typing."
@@ -76,9 +76,9 @@ When Claude Code asks a question, wants permission or proposes a plan, a blue ca
 
 One rule we didn't bend: risky commands like `rm -rf` or `sudo` need a click. A word said across the room shouldn't be enough to delete a folder.
 
-abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. abble costs $2.99 a month after 7 free days, with the Claude Code cards, 60 hours of dictation a month and unlimited meeting recordings all included; see [pricing](/pricing).
+abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. abble costs $9 once after 7 free days, with the Claude Code cards, dictation and unlimited meeting recordings all included and no subscription; see [pricing](/pricing).
 
-Dictation goes to abble's cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and abble doesn't keep the audio. When you're offline, it runs on Apple's speech engine on the Mac. The Claude Code cards stay on the Mac.
+Dictation runs on the Mac, with an on-device speech model and Apple's speech engine as a backup, so the audio never leaves your Mac and it works offline. The Claude Code cards stay on the Mac too.
 
 ## An example, start to finish
 
@@ -91,10 +91,10 @@ You switch to your browser. In plan mode, a card shows Claude's plan, and you ho
 |  | Claude Code `/voice` | macOS Dictation | abble |
 |---|---|---|---|
 | Where it works | Claude Code CLI, VS Code extension | Any text field on the Mac | Any text field on the Mac |
-| Where audio goes | Anthropic's servers | On the Mac, many languages | abble's cloud, or the Mac when offline |
+| Where audio goes | Anthropic's servers | On the Mac, many languages | On the Mac |
 | Answers Claude's questions | No | No | Yes, from the notch |
 | Needs | A Claude.ai account | Nothing extra | macOS 26, Apple silicon |
-| Cost | Included, not counted against usage | Free | $2.99 a month |
+| Cost | Included, not counted against usage | Free | [$9 once](/pricing) |
 
 Only `/voice` runs on Linux and Windows, so start there if that's your system, or if you only want to speak prompts. If you want your speech to stay on your Mac, use macOS Dictation or an app that runs on the device. If you run long sessions and switch away while Claude works, the notch cards save you the trips back.
 

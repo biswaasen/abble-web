@@ -6,7 +6,7 @@ description: "Can you talk to AI agents on a Mac without being heard, using only
 keyword: "silent speech"
 cluster: "silent"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 featured: true
 faqs:
   - q: "Can you dictate silently on a Mac today?"
@@ -37,7 +37,7 @@ What surprised me was how whispers fail. They mostly aren't misheard. They vanis
 
 The same Whisper model, on a private server, scored 10.1% WER when its voice detector only trimmed the audio. It scored 51.4% when the detector discarded what it judged to be silence, and 80.7% behind a voice gate in the app.
 
-On a Mac, a whisper passes three gates tuned for voiced speech: the earbuds' firmware, macOS voice processing (Voice Isolation and automatic gain control), and the app's or vendor's detector for when you start and stop talking. Holding a key removes the last one. In abble you hold fn, so everything between press and release gets sent. I chose that for dictation, and it matters more for whispers.
+On a Mac, a whisper passes three gates tuned for voiced speech: the earbuds' firmware, macOS voice processing (Voice Isolation and automatic gain control), and the app's or vendor's detector for when you start and stop talking. Holding a key removes the last one. In abble you hold fn, so everything between press and release gets transcribed. I chose that for dictation, and it matters more for whispers.
 
 ## How quiet is private?
 

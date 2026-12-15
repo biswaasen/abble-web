@@ -5,7 +5,7 @@ description: "Most people speak English at about 150 to 215 words per minute. Wh
 keyword: "average words per minute speaking"
 cluster: "work"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "What is the average speaking rate in words per minute?"
     a: "In recorded English phone calls, people averaged 196 words per minute, counting every word over the length of the call (Yuan, Liberman and Cieri, 2006). A review of 77 studies put reading aloud at 183 words per minute (Brysbaert, 2019). Most everyday English speech in these studies falls between about 150 and 215."
@@ -96,7 +96,7 @@ If you're timing a talk, plan around the audiobook pace of 140 to 180 words per 
 
 If you write a lot, the speech and typing studies point the same way: you can say words several times faster than you can type them. On a Mac, Apple's own Dictation is free. Our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac) walks through it, and [the best dictation software](/blog/best-dictation-software) compares the apps.
 
-abble is the one we make. Hold fn, talk, and the words land in whatever app you're in, transcribed in abble's cloud, or on your Mac by Apple's speech engine when you're offline, so it still works with no connection. It's Mac only, for macOS 26 or later on Apple silicon. You can [download it](/download) and use it free for 7 days. For the full typing side of the comparison, read [average typing speed vs speaking speed](/blog/average-typing-speed).
+abble is the one we make. Hold fn, talk, and the words land in whatever app you're in, transcribed on your Mac by an on-device speech model, with Apple's speech engine as a backup, so it works with no connection. It's Mac only, for macOS 26 or later on Apple silicon. You can [download it](/download) and use it free for 7 days. For the full typing side of the comparison, read [average typing speed vs speaking speed](/blog/average-typing-speed).
 
 ## Sources
 

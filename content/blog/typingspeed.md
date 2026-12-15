@@ -5,7 +5,7 @@ description: "The average typing speed is about 52 words per minute on a keyboar
 keyword: "average typing speed"
 cluster: "work"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "What is the average typing speed?"
     a: "About 52 words per minute on a computer keyboard. A study of 168,960 volunteers by researchers at Aalto University and the University of Cambridge measured an average of 51.56 words per minute, with a standard deviation of 20.2, and a later study of 37,370 volunteers measured 36.2 on a phone."
@@ -94,9 +94,9 @@ Typing still wins for small edits, since one character is quicker with a key tha
 
 If you write a lot, I'd talk the long parts and keep the keyboard for edits. On a Mac, start free with Apple's Dictation, which works anywhere you can type; our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac) shows how. If you dictate every day, compare apps in [the best dictation software for Mac, Windows and phones](/blog/best-dictation-software). If you write code with AI agents, see [how to talk to Claude Code with your voice](/blog/claude-code-voice).
 
-abble, our Mac app, is built for this. Hold fn, talk and let go, and the text lands in any app. It turns speech into text in abble's cloud and falls back to Apple's speech engine on the Mac when you're offline, and you can add your own words and text replacements. It's Mac only, on macOS 26 or later with Apple silicon.
+abble, our Mac app, is built for this. Hold fn, talk and let go, and the text lands in any app. It turns speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so it works offline, and you can add your own words and text replacements. It's Mac only, on macOS 26 or later with Apple silicon.
 
-It costs $2.99 a month, with 60 hours of dictation a month, and you can cancel anytime. [Download it](/download) and use it free for 7 days, no card needed.
+It costs $9, once, with no subscription. [Download it](/download) and use it free for 7 days, no card needed.
 
 ## Sources
 

@@ -1,15 +1,17 @@
 import Link from 'next/link';
-import { PRICE, YEAR, RIVALS } from '@/lib/pricing';
+import { PRICE, RIVALS, launch } from '@/lib/pricing';
 
 export default function Rivals() {
+  const sale = launch();
   return (
     <div className="rivals">
       <div className="rival us">
         <p className="rival-name"><img src="/mascot96.png" alt="" width="24" height="24" />abble</p>
-        <p className="rival-price"><b>{PRICE}</b>a month</p>
+        <p className="rival-price"><b>{PRICE}</b>once</p>
         <ul>
-          <li>{YEAR} over a year</li>
-          <li>in the cloud, or on your Mac offline</li>
+          {sale && <li>{sale.price} until {sale.until}</li>}
+          <li>yours to keep, no subscription</li>
+          <li>on your Mac, offline too</li>
           <li>Claude Code and meeting notes included</li>
         </ul>
       </div>

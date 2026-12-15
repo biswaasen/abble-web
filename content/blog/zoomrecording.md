@@ -5,7 +5,7 @@ description: "How to record a Zoom meeting on a Mac: local and cloud recording, 
 keyword: "how to record zoom meeting on mac"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 faqs:
   - q: "Can you record a Zoom meeting on the free plan?"
     a: "Yes, to your computer. Zoom's free Basic plan includes local recording in the desktop app for Mac, Windows and Linux. Cloud recording needs a licensed user on a Pro, Business or Enterprise account, and Basic meetings are limited to 40 minutes."
@@ -66,9 +66,9 @@ Any app that records your screen or system audio needs permission first. You'll 
 
 ## Get a local transcript with abble
 
-abble is the Mac app we make. It's mainly for dictation, and it also records meetings. Press fn twice during a Zoom call and abble records it from your Mac, with no bot joining the meeting. It transcribes with Apple's speech engine on the Mac, so the transcript stays on your computer.
+abble is the Mac app we make. It's mainly for dictation, and it also records meetings. Press fn twice during a Zoom call and abble records it from your Mac, with no bot joining the meeting. It transcribes on the Mac, so the transcript stays on your computer.
 
-Because it records on your Mac rather than inside Zoom, it doesn't depend on the host's plan or recording settings, which also means asking everyone first is up to you. You get a transcript, not a video, and there are no AI summaries yet; those are planned. It costs $2.99 a month after 7 free days, with unlimited meeting recordings, and you can cancel anytime.
+Because it records on your Mac rather than inside Zoom, it doesn't depend on the host's plan or recording settings, which also means asking everyone first is up to you. You get a transcript, not a video, and there are no AI summaries yet; those are planned. It costs $9 once after 7 free days, with unlimited meeting recordings and no subscription.
 
 abble needs macOS 26 or later on Apple silicon. You can [download it](/download) and use it free for 7 days.
 

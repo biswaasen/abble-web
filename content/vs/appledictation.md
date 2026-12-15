@@ -5,15 +5,15 @@ description: "Apple Dictation vs abble, written by us: when the free tool built 
 keyword: "apple dictation"
 cluster: "mac"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2026-12-15"
 rival: "Apple Dictation"
 faqs:
   - q: "Is Apple Dictation good enough?"
     a: "For short messages, notes and replies, yes. It's free, works in any app, and in macOS 27 it runs on the Mac itself for 48 languages and regions. It gets in the way on long stretches, because it stops after 30 seconds of silence and Apple's guide doesn't describe a way to teach it your own words."
   - q: "Does abble use Apple's speech engine?"
-    a: "For meetings, and for dictation when your Mac is offline or abble's cloud is busy, which is why dictation still works offline. We don't claim it hears you better than Apple Dictation in that mode. Otherwise dictation goes to abble's cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and abble doesn't keep the audio."
+    a: "As a backup. abble turns your dictation into text on your Mac with an on-device speech model, and falls back to Apple's speech engine when it needs to, so dictation works offline either way. We don't claim it hears you better than Apple Dictation. The audio and text never leave the Mac."
   - q: "Is abble free like Apple Dictation?"
-    a: "No. Apple Dictation costs nothing and has no word limit, and abble has no free plan. abble is $2.99 a month after 7 free days, for 60 hours of dictation a month and unlimited meeting recordings, and a public post about abble on X gets you 3 months free."
+    a: "No. Apple Dictation costs nothing and has no word limit, and abble has no free plan. abble is $9 once after 7 free days, with unlimited meeting recordings, and if a public post about abble on X reaches 999 views after you buy it, we refund you in full."
   - q: "Does abble work on iPhone or older Macs?"
     a: "No. abble is Mac only and needs macOS 26 or later on Apple silicon. Apple Dictation also works on iPhone and iPad, and on older versions of macOS."
 ---
@@ -28,10 +28,10 @@ We make abble, so we wrote this page and it's our view. I checked every Apple fa
 
 | | Apple Dictation | abble |
 | --- | --- | --- |
-| Price | Free, no word limit | [$2.99 a month](/pricing) |
+| Price | Free, no word limit | [$9 once](/pricing) |
 | How you start | Microphone key, a shortcut or Edit > Start Dictation | Hold fn and talk |
 | When it stops | Esc or the shortcut again, or 30 seconds without speech | When you let go of fn |
-| Where speech becomes text | On the Mac for 48 languages and regions, on Apple's servers for others | In abble's cloud with Whisper, or on the Mac with Apple's engine when offline |
+| Where speech becomes text | On the Mac for 48 languages and regions, on Apple's servers for others | On the Mac, with an on-device speech model and Apple's engine as a backup |
 | Your own words | Not described in Apple's guide | Yes, plus text replacements and a history |
 | Tidying text | Better spelling, punctuation and capitals in macOS 27 (English, M3 or later, 12GB memory) | AI clean up of filler words is planned |
 | Meetings | Doesn't record meetings | Press fn twice; no bot, and the transcript stays on the Mac |
@@ -44,7 +44,7 @@ We make abble, so we wrote this page and it's our view. I checked every Apple fa
 
 Both type what you say into whatever text field you're in: a note, an email, a chat box, a terminal. Both work offline. For Apple Dictation that holds in the languages it processes on the Mac, and the text under Dictation in System Settings > Keyboard tells you if your dictation stays on the Mac.
 
-abble normally sends dictation to its cloud, but when you're offline it switches to Apple's own speech engine, which ships with macOS 26, so you can keep dictating. Where they differ is cost: Apple Dictation is free, and abble is $2.99 a month after 7 free days.
+abble always turns dictation into text on your Mac, with an on-device speech model and Apple's own speech engine, which ships with macOS 26, as a backup, so you can keep dictating with no connection. Where they differ is cost: Apple Dictation is free, and abble is $9 once after 7 free days.
 
 ## When Apple Dictation is enough
 
@@ -54,7 +54,7 @@ If that's you, our [Mac dictation guide](/blog/how-to-use-dictation-on-mac) show
 
 ## Where Apple Dictation is better
 
-Apple Dictation is free with no cap, while abble costs $2.99 a month and has no free plan, only 7 free days. You also have nothing to install, because it's already on your Mac.
+Apple Dictation is free with no cap, while abble costs $9 once and has no free plan, only 7 free days. You also have nothing to install, because it's already on your Mac.
 
 It reaches more devices. Apple Dictation works on iPhone and iPad, and Apple keeps Mac dictation guides for older versions of macOS, such as [Sequoia](https://support.apple.com/guide/mac-help/mh40584/15.0/mac/15.0). abble is Mac only and needs macOS 26 or later on Apple silicon.
 
@@ -72,23 +72,23 @@ You can teach abble names, product terms and jargon, and set up text replacement
 
 Meetings are the next difference. Press fn twice and abble records the Mac's audio. No bot joins the call, the transcript stays on your Mac, and recordings are unlimited. Always get everyone's consent before you record a call.
 
-If you use Claude Code, a card drops from the MacBook notch when it asks a question, wants permission or proposes a plan. You answer with a click, or hold fn and say it, and risky commands still need a click. It's included in the $2.99 a month, and our guide to [talking to Claude Code with your voice](/blog/claude-code-voice) shows how it works.
+If you use Claude Code, a card drops from the MacBook notch when it asks a question, wants permission or proposes a plan. You answer with a click, or hold fn and say it, and risky commands still need a click. It's included in the $9, and our guide to [talking to Claude Code with your voice](/blog/claude-code-voice) shows how it works.
 
-Last, abble doesn't rely on Apple's engine when you're online. Your dictation goes to abble's cloud, where Whisper large-v3-turbo, run by Groq, turns it into text, and your own word list goes with it.
+Last, abble doesn't rely on Apple's engine. Your dictation is turned into text on your Mac by an on-device speech model, with Apple's engine only as a backup, and your own word list is used there too.
 
 ## Privacy, side by side
 
 With Apple Dictation, read the text under Dictation in Keyboard settings to see if your dictation is processed on your Mac or sent to Siri servers. Apple notes that dictating into a search box is a different case. When you first turn Dictation on, Apple asks if you'll share audio recordings to help improve Siri and Dictation, and you can change that later in Privacy and Security > Analytics and Improvements.
 
-With abble, your dictation goes to abble's cloud to be turned into text, and abble doesn't keep the audio. Only your own vocabulary list and learned words go with it, never text from your screen. When you're offline, Apple's engine does the work on your Mac. Meetings are recorded and transcribed on the Mac, and the audio and transcript stay there.
+With abble, your dictation is turned into text on your Mac, and the audio and text never leave it. abble never reads text from your screen. Meetings are recorded and transcribed on the Mac, and the audio and transcript stay there. abble's server keeps your account, your devices and your purchase, never your text or audio.
 
 ## Price
 
-Apple Dictation is free on every Mac, iPhone and iPad. abble costs **$2.99 a month** after 7 free days with no card needed, and you can cancel anytime. That covers 60 hours of dictation a month, unlimited meeting recordings and Claude Code in the notch.
+Apple Dictation is free on every Mac, iPhone and iPad. abble costs **$9 once** after 7 free days with no card needed. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it covers dictation, unlimited meeting recordings and Claude Code in the notch.
 
-There's no yearly plan, and the details are on our [pricing page](/pricing). If you post about abble on X, in a public post that mentions abble, you get 3 months free, once per person.
+The details are on our [pricing page](/pricing). If you post about abble on X after you buy it, in a public post that mentions abble, and the post reaches 999 views, we [refund you in full](/post), once per person.
 
-An example: say you dictate a few short replies and one 400 word update every workday. That's around 2,500 words a week, and Apple Dictation handles it for nothing. abble would do the same job for $2.99 a month, or $35.88 a year, so it's only worth it if holding fn, your own words or meeting transcripts save you time.
+An example: say you dictate a few short replies and one 400 word update every workday. That's around 2,500 words a week, and Apple Dictation handles it for nothing. abble would do the same job for $9 once, so it's only worth it if holding fn, your own words or meeting transcripts save you time.
 
 ## Which one should you pick?
 

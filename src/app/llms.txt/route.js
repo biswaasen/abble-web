@@ -25,7 +25,7 @@ Key facts:
 - Press fn twice to record a meeting. No bot joins the call, and the recording and transcript never leave the Mac.
 - Claude Code's questions, permission requests and plans drop from the notch as cards. Answer with a click or by holding fn and speaking; risky commands still need a click.
 - Price: ${PRICE}, once. A one-time purchase, yours to keep, with every 1.x update. No subscription. One price in US dollars for everyone. Free for 7 days first, no card.
-${sale ? `- ${sale.line}.\n` : ''}- $0 for a post: post about abble on X in your own words with the link. When the post reaches ${VIEWS} views, paste the link in abble, in Settings. abble checks it by hand, usually within a day. If you haven't bought abble, it's yours for life; if you have, you get 100% back, any time. The post must be public, mention abble and stay up. One per person and per X account.
+${sale ? `- ${sale.line}.\n` : ''}- $0 for a post: post about abble on X in your own words with the link. When the post reaches ${VIEWS} views, email the link to ${SITE.email} from the email you sign in to abble with. It's checked by hand, usually within a day. If you haven't bought abble, it's yours for life; if you have, you get 100% back, any time. The post must be public, mention abble and stay up. One per person and per X account.
 - abble's server keeps your account, devices and purchase, never your text or audio.
 - Available now: download, sign in with Google, free for 7 days.
 - Planned, not built yet: AI clean-up of dictation, AI meeting summaries, email in the notch.

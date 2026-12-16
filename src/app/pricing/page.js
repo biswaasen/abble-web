@@ -20,7 +20,7 @@ const FAQS = [
   },
   {
     q: 'How do I get abble for $0?',
-    a: `Post about abble on X with the link, in your own words. When the post reaches ${VIEWS} views, paste its link in abble, in Settings. We check it by hand, usually within a day. If you haven't bought abble, it's yours for life. If you have, you get 100% back, any time. The post needs to be public, mention abble and stay up. One per person and per X account.`,
+    a: `Post about abble on X with the link, in your own words. When the post reaches ${VIEWS} views, email its link to ${SITE.email} from the email you sign in to abble with. We check it by hand, usually within a day. If you haven't bought abble, it's yours for life. If you have, you get 100% back, any time. The post needs to be public, mention abble and stay up. One per person and per X account.`,
     link: ['/post', 'how to post'],
   },
   {

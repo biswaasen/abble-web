@@ -77,7 +77,7 @@ export default async function Post() {
           </div>
 
           <p className="note">
-            at {count} views, paste the link in abble, in settings. we check it by hand, usually within a day. {rules.map(calm).join(' ')} questions? <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+            at {count} views, email the link to your post to <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('My abble post')}`}>{SITE.email}</a> from the email you sign in to abble with. we check it by hand, usually within a day. {rules.map(calm).join(' ')}
           </p>
         </div>
       </section>

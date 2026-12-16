@@ -34,7 +34,7 @@ export const PAY = [
 export const POST = [
   'everything in abble, for life',
   'post on X, in your own words',
-  `at ${VIEWS} views, paste the link in abble`,
+  `at ${VIEWS} views, email us the link`,
   'bought already? you get 100% back',
 ];
 

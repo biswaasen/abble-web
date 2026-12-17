@@ -4,7 +4,7 @@ import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'Terms of Service',
-  description: 'The terms for using abble and buying it: the free trial, the one-time price, the $9 bet and what we each promise. In plain words.',
+  description: 'The terms for using abble and buying it: the free trial, the one-time price, the refund on X and what we each promise. In plain words.',
   path: '/terms',
 });
 
@@ -45,11 +45,10 @@ export default function Terms() {
                 <strong>Refunds.</strong> See the <Link href="/refund">refund policy</Link>.
               </li>
             </ul>
-            <h2>The $9 bet</h2>
+            <h2>The refund on X</h2>
             <p>
-              Pay $9 for abble and post about it on X. When the post reaches the number of views shown on the <Link href="/post">offer
-              page</Link>, we refund all $9 and abble stays yours. We check each post by hand and can turn down posts that break the rules on
-              that page. One per person and per X account.
+              Buy abble and post about it on X. When the post reaches the number of views shown on the{' '}
+              <Link href="/post">post page</Link>, we refund what you paid and abble stays yours. We check each post by hand and can turn down posts that break the rules on that page. One per person.
             </p>
             <h2>Using abble</h2>
             <ul>

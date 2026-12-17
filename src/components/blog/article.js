@@ -5,7 +5,7 @@ import Banner from '@/components/blog/banner';
 import PostCard from '@/components/blog/postcard';
 import { CLUSTERS, getAll, niceDate, pathOf } from '@/lib/content';
 import { JsonLd, breadcrumbJsonLd } from '@/lib/seo';
-import { trial } from '@/lib/pricing';
+import { PRICE } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 
 export default function Article({ post }) {
@@ -76,10 +76,10 @@ export default function Article({ post }) {
             <img src="/mascot.png" alt="" width="64" height="64" />
             <div>
               <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
-              <p>abble pings you in the notch when claude code needs you. answer with a click, or hold fn and talk. {trial()}.</p>
+              <p>abble pings you in the notch when claude code needs you. answer with a click, or hold fn and talk. free for 7 days, then {PRICE} once.</p>
               <div className="callout-go">
                 <Link href="/download" className="gbtn sm"><AppleMark size={15} />download</Link>
-                <Link href="/post" className="callout-free">or bet $9 on yourself ›</Link>
+                <Link href="/post" className="callout-free">post on x, get your {PRICE} back ›</Link>
               </div>
             </div>
           </aside>

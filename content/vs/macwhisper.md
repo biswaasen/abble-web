@@ -1,7 +1,7 @@
 ---
 slug: macwhisper
 title: "abble vs MacWhisper"
-description: "abble vs MacWhisper: a file transcription app paid once, against live dictation and Claude Code for $9, also paid once. Where each one wins."
+description: "abble vs MacWhisper: a file transcription app paid once, against live dictation and Claude Code for $14.99, also paid once. Where each one wins."
 keyword: "macwhisper"
 cluster: "rivals"
 date: "2026-12-11"
@@ -22,7 +22,7 @@ faqs:
 
 Say you have a 90 minute interview recording on your desktop and a Slack reply you've been putting off. Both jobs turn speech into text, but they're different jobs, and they're the clearest way to tell MacWhisper and abble apart.
 
-MacWhisper is the better app for the recording. Drop in the file and you get a transcript, subtitles or a Word document, made on your Mac, from an app you pay for once. abble is built for the reply: hold fn, talk, and the words land in whatever app you're in. It also puts Claude Code's questions in the notch, and it's paid once too, at $9. If you're weighing more than these two, our guide to [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives) puts both next to the rest.
+MacWhisper is the better app for the recording. Drop in the file and you get a transcript, subtitles or a Word document, made on your Mac, from an app you pay for once. abble is built for the reply: hold fn, talk, and the words land in whatever app you're in. It also puts Claude Code's questions in the notch, and it's paid once too, at $14.99. If you're weighing more than these two, our guide to [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives) puts both next to the rest.
 
 ## How I looked at it
 
@@ -48,8 +48,8 @@ I kept it to one key and no models to pick on purpose: the fewer choices before 
 
 | | abble | MacWhisper |
 | --- | --- | --- |
-| Price | [$9 once](/pricing) | Free, or Pro at €64 paid once |
-| Free version | None; 7 free days, then a $9 bet you win back at 1k views on X | No time limit, fewer models and features |
+| Price | [$14.99 once](/pricing) | Free, or Pro at €64 paid once |
+| Free version | None; 7 free days, then $14.99, which you get back if your post on X hits 1k views | No time limit, fewer models and features |
 | Built around | Live dictation with fn | Transcribing audio and video files |
 | Live dictation | Hold fn in any app | A shortcut you set, in the website version |
 | Meetings | No | Zoom, Teams, Slack and more, no bot, in beta |
@@ -77,13 +77,13 @@ abble doesn't record meetings. If you use MacWhisper's recorder, get everyone's 
 
 Say you're a developer who runs one user interview a week on Zoom and spends the rest of the day in Slack and Claude Code.
 
-With abble, you hold fn to answer Slack. When Claude Code wants to run your test suite, a card drops from the notch and you say yes. Both are covered by the one-time $9, but abble won't record the interviews.
+With abble, you hold fn to answer Slack. When Claude Code wants to run your test suite, a card drops from the notch and you say yes. Both are covered by the one-time $14.99, but abble won't record the interviews.
 
 With MacWhisper Pro, you'd record the interviews with its meeting recorder, dictate into Slack with your shortcut, and type or dictate your answers into Claude Code's terminal yourself. Then your manager sends a folder of last year's interviews, and MacWhisper transcribes the lot in one batch. abble can't open a file at all.
 
 ## Where MacWhisper is better
 
-You can start for nothing. MacWhisper's free version has no time limit, while abble has no free plan, only 7 free days, and then costs $9 once. If you need more, Pro is **€64 on [MacWhisper's website](https://www.macwhisper.com/)** with lifetime updates, and a personal licence has a [soft limit of three devices](https://docs.macwhisper.com/article/39-licensing). Students, journalists and nonprofits can also ask MacWhisper for 25% off.
+You can start for nothing. MacWhisper's free version has no time limit, while abble has no free plan, only 7 free days, and then costs $14.99 once. If you need more, Pro is **€64 on [MacWhisper's website](https://www.macwhisper.com/)** with lifetime updates, and a personal licence has a [soft limit of three devices](https://docs.macwhisper.com/article/39-licensing). Students, journalists and nonprofits can also ask MacWhisper for 25% off.
 
 Files are the big one. Batch jobs, subtitles, YouTube links, watched folders, an editor with audio synced to the text, and exports from subtitles to Word. abble has none of this.
 
@@ -97,7 +97,7 @@ abble wins when you speak live and often. Holding fn in any app is the whole int
 
 It also answers Claude Code from the notch. MacWhisper's command line tool lets an agent call MacWhisper, which is the other direction. abble brings the agent's questions to you while you're doing something else.
 
-You also set up less: one key, no model to choose, and it works offline. And it costs less: $9 once against €64 once for MacWhisper Pro. [abble's pricing page](/pricing) has the details.
+You also set up less: one key, no model to choose, and it works offline. And it costs less: $14.99 once against €64 once for MacWhisper Pro. [abble's pricing page](/pricing) has the details.
 
 ## What I'd do
 

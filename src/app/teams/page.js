@@ -16,7 +16,7 @@ const CALL = `mailto:${SITE.email}?subject=${encodeURIComponent('Book a call: ab
 const WHY = [
   ['fn', 'everyone talks to their agents', 'hold fn to prompt Claude Code by voice. its questions, permission requests and plans drop from the notch in Terminal, Cursor and VS Code, so nobody leaves an agent waiting.'],
   ['mac', 'audio stays on the laptop', 'dictation runs on each mac with an on-device model, so it works offline and no audio leaves it.'],
-  ['1×', 'pay once, per person', `${PRICE} once each. no seats, no subscription.`],
+  ['1×', 'one copy each', `${PRICE} once a person. no seats, no subscription.`],
 ];
 
 const START = [

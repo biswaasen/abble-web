@@ -32,7 +32,7 @@ export default function Privacy() {
               </li>
               <li>
                 <strong>Your account.</strong> You sign in with Google. abble&rsquo;s server keeps your email, your devices and your purchase, to
-                run your trial and your copy of abble. It never receives your text or audio. If you post about abble on X for the $9 bet,
+                run your trial and your copy of abble. It never receives your text or audio. If you post about abble on X for the refund,
                 we keep the link to your post so we can check it.
               </li>
               <li>

@@ -1,26 +1,27 @@
 import Faq from '@/components/ui/faq';
 import Plans from '@/components/ui/plans';
 import Rivals from '@/components/ui/rivals';
-import { BET, REWARD, RIVALS, launch, now, reach } from '@/lib/pricing';
+import { PRICE, RIVALS, india, reach } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
-const sale = launch();
+const deal = india();
 
 export const metadata = pageMeta({
-  title: `Pricing: Free for 7 Days, Then ${now()} Once or Bet ${BET} on Yourself`,
-  description: `abble is free for 7 days. Then pay ${now()} once, or bet ${BET} on yourself: post about abble on X, and at ${reach()} views we refund all ${BET}. No subscription.`,
+  title: `Pricing: Free for 7 Days, Then ${PRICE} Once`,
+  description: `abble is free for 7 days, then ${PRICE} once and yours forever, with all 1.x updates. Post about abble on X, hit ${reach()} views, and get your ${PRICE} back. No subscription.`,
   path: '/pricing',
 });
 
 const FAQS = [
   {
     q: 'How much does abble cost?',
-    a: `Free for 7 days with no card. Then pick one: ${now()} once to keep abble, with every 1.x update, or ${BET} as a bet on yourself: post about abble on X, and at ${reach()} views we refund all ${BET}. No subscription either way.${sale ? ` ${sale.price} is the launch price, until ${sale.until}.` : ''} One price in US dollars for everyone; checkout may show it in your currency.`,
+    a: `Free for 7 days with no card. Then ${PRICE} once, and abble is yours forever, with all 1.x updates. No subscription. Post about abble on X, hit ${reach()} views, and you get your ${PRICE} back. Prices are in US dollars; checkout may show yours in your currency.`,
+    ...(deal && { india: `Free for 7 days with no card. Then ${deal.price} once, the India launch price until ${deal.short}, and abble is yours forever, with all 1.x updates. No subscription. Post about abble on X, hit ${reach()} views, and you get your ${deal.price} back.` }),
   },
   {
-    q: 'How does the bet work?',
-    a: `Pay ${BET} for abble, then post about it on X with the link, in your own words. When the post reaches ${reach()} views, email its link to ${SITE.email} from the email you sign in to abble with. We check it by hand, usually within a day, and refund all ${BET}. Miss it and you still keep abble, plus ${REWARD}. The post needs to be public, mention abble and stay up. One per person and per X account.`,
+    q: 'How do I get my money back on X?',
+    a: `Buy abble, then post about it on X with a short screen recording of the notch. When the post hits ${reach()} views, paste its link on the post page or email it to ${SITE.email} from the email you sign in to abble with. We check it by hand, usually within a day, and refund what you paid. The post needs to be public, mention abble and stay up. One per person.`,
     link: ['/post', 'how to post'],
   },
   {
@@ -35,7 +36,11 @@ export default function Pricing() {
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Pricing', path: '/pricing' }])} />
       <section className="page-hero">
         <div className="wrap">
-          <h1 className="sh">free for 7 days. then <em>pick one</em>.</h1>
+          <h1 className="sh">free for 7 days. then <em>yours forever</em>.</h1>
+          <p className="ss">
+            {deal && <span className="india">{deal.price} once, launch price till {deal.short}.</span>}
+            <span className={deal ? 'world' : undefined}>{PRICE} once, less than one month of wispr flow.</span>
+          </p>
         </div>
       </section>
 

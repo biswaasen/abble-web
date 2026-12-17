@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { BET, reach } from '@/lib/pricing';
+import { reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -35,10 +35,10 @@ export default function Refund() {
               </li>
               <li>Once a purchase is refunded, it&rsquo;s removed from your account.</li>
             </ul>
-            <h2>The {BET} bet</h2>
+            <h2>The refund on X</h2>
             <p>
-              Took the {BET} bet? Post about abble on X, and when the post reaches {reach()} views we refund all {BET}, at any time, and abble
-              stays yours. The rules are on the <Link href="/post">offer page</Link>.
+              Bought abble? Post about abble on X, and when the post reaches {reach()} views we refund what you paid, and abble stays yours.
+              The rules are on the <Link href="/post">post page</Link>.
             </p>
             <h2>Cancelling</h2>
             <p>

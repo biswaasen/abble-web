@@ -1,5 +1,6 @@
 const nextConfig = {
   poweredByHeader: false,
+  devIndicators: false,
   async redirects() {
     return [{ source: '/waitlist', destination: '/download', permanent: true }];
   },

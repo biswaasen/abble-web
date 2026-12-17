@@ -1,8 +1,9 @@
 import Link from 'next/link';
 import Copy from '@/components/ui/copy';
+import Cost from '@/components/ui/cost';
 import Paste from '@/components/ui/paste';
 import XMark from '@/components/ui/xmark';
-import { BET, REWARD, reach } from '@/lib/pricing';
+import { PRICE, reach } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -10,8 +11,8 @@ const INTENT = 'https://x.com/intent/post?url=https%3A%2F%2Fabble.si&via=ogbiswa
 const EXAMPLE = 'my mac notch now pings me when claude code needs me. abble.si by @ogbiswa';
 
 export const metadata = pageMeta({
-  title: 'Bet $9 on Yourself: Post About abble on X',
-  description: 'Pay $9 for abble and post about it on X. At 1k views, we refund all $9. Miss it and you still keep abble.',
+  title: `Post About abble on X, Get Your ${PRICE} Back`,
+  description: `Buy abble for ${PRICE}, post about it on X with a short screen recording, and when the post hits ${reach()} views, get your ${PRICE} back.`,
   path: '/post',
 });
 
@@ -19,11 +20,10 @@ export default function Post() {
   const count = reach();
   return (
     <div className="page">
-      <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Bet on yourself', path: '/post' }])} />
+      <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Refund on X', path: '/post' }])} />
       <section className="page-hero">
         <div className="wrap">
-          <h1 className="sh">bet <em>{BET}</em> on yourself.</h1>
-          <p className="ss">post about abble on x. hit {count} views and we refund all {BET}.</p>
+          <h1 className="sh">post about abble. get your <em><Cost /></em> back.</h1>
         </div>
       </section>
 
@@ -32,18 +32,18 @@ export default function Post() {
           <ol className="bet-steps">
             <li>
               <span>1</span>
-              <b>take the bet, {BET}</b>
-              <Link href="/download" className="gbtn sm">take the bet, {BET}</Link>
+              <b>buy abble for <Cost /></b>
+              <Link href="/download" className="gbtn sm">buy abble</Link>
             </li>
             <li>
               <span>2</span>
               <b>post on x</b>
-              <p>in your own words, with a short screen recording.</p>
+              <p>with a short screen recording of the notch.</p>
             </li>
             <li>
               <span>3</span>
-              <b>paste your post link</b>
-              <p>at {count} views. <a href="#paste">paste it below</a>.</p>
+              <b>hit {count} views</b>
+              <p><a href="#paste">paste your link below</a>.</p>
             </li>
           </ol>
 
@@ -57,7 +57,7 @@ export default function Post() {
             <div className="tweet-foot">
               <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M10 20V5M15 20V9M20 20V14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
               <b>{count}</b> views
-              <span className="tweet-goal">= {BET} back</span>
+              <span className="tweet-goal">= <Cost /> back</span>
             </div>
           </figure>
           <div className="claim-go">
@@ -66,26 +66,15 @@ export default function Post() {
             </a>
             <Copy text={EXAMPLE} />
           </div>
-          <p className="note">attach a short screen recording of the notch pinging you. posts with a video get far more views.</p>
-
-          <div className="ends2">
-            <div>
-              <b>{BET}</b>
-              <p>hit {count} views and we refund all of it.</p>
-            </div>
-            <div>
-              <b>yours</b>
-              <p>miss it and you still keep abble, plus {REWARD}.</p>
-            </div>
-          </div>
 
           <div className="paste-box" id="paste">
             <h2>paste your post link</h2>
             <p>at {count} views. send it from the email you sign in to abble with. we check it by hand, usually within a day.</p>
             <Paste email={SITE.email} />
           </div>
+          <p className="note">public post, mentions abble, stays up. one per person.</p>
           <p className="note">
-            or email the link to <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('my abble post')}`}>{SITE.email}</a>. the post is public, mentions abble and stays up. one per person and per x account.
+            or email <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('my abble post')}`}>{SITE.email}</a>
           </p>
         </div>
       </section>

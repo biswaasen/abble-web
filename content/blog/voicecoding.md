@@ -79,7 +79,7 @@ It works through Claude Code's hooks, in Terminal or in Cursor's or VS Code's te
 
 For everything else, abble is dictation. Hold fn, talk and let go, and the text lands in Terminal, the Codex composer, Cursor's chat, a code comment or a commit message. It turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so it works offline. You can add your own names and text replacements for code terms. The audio, your word list and text from your screen never leave the Mac.
 
-It isn't hands free, and it's Mac only, on macOS 26 or later with Apple silicon. It costs $9 once after 7 free days, with the notch cards included and no subscription.
+It isn't hands free, and it's Mac only, on macOS 26 or later with Apple silicon. It costs $14.99 once after 7 free days, with the notch cards included and no subscription.
 
 ## An example prompt
 

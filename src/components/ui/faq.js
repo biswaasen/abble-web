@@ -8,7 +8,8 @@ export default function Faq({ items }) {
       {items.map((f) => (
         <details key={f.q}>
           <summary>{f.q}</summary>
-          <p>{f.a}{f.link && <> <Link href={f.link[0]}>{f.link[1]} ›</Link></>}</p>
+          <p className={f.india ? 'world' : undefined}>{f.a}{f.link && <> <Link href={f.link[0]}>{f.link[1]} ›</Link></>}</p>
+          {f.india && <p className="india">{f.india}</p>}
         </details>
       ))}
     </div>

@@ -47,7 +47,7 @@ Dragon Anywhere Mobile runs on iOS and Android, in the US and Canada only, and n
 | VoiceInk | $25 to $159, paid once | Yes, with local models |
 | MacWhisper | Free, or Pro for €64 once | Yes |
 | Wispr Flow | Free with a weekly limit, or Pro from $12 a month | No |
-| abble | [$9 once](/pricing) | Yes, on the Mac |
+| abble | [$14.99 once](/pricing) | Yes, on the Mac |
 
 ## Start with what Apple gives you
 
@@ -91,11 +91,11 @@ You hold fn and talk, and the text lands in whatever app you're in. Your speech 
 
 Claude Code's questions, permission requests and plans drop from the MacBook notch as cards you answer with a click or by voice; risky commands still need a click.
 
-It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. It costs $9 once after 7 free days. It's yours to keep, with no subscription.
+It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. It costs $14.99 once after 7 free days. It's yours to keep, with no subscription.
 
 ## What a year costs, as an example
 
-Say you dictate on one Mac and want more than the free tools. For a year, VoiceInk is $25 paid once, abble is $9 paid once, Superwhisper Pro is $84.99, and Wispr Flow Pro comes to $144 at $12 a month billed yearly.
+Say you dictate on one Mac and want more than the free tools. For a year, VoiceInk is $25 paid once, abble is $14.99 paid once, Superwhisper Pro is $84.99, and Wispr Flow Pro comes to $144 at $12 a month billed yearly.
 
 ## What I'd do
 

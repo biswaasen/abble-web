@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import AppleMark from '@/components/ui/applemark';
 import Cut from '@/components/ui/cut';
-import Hunt from '@/components/ui/hunt';
+import Flip from '@/components/home/flip';
 import Offer from '@/components/ui/offer';
 import { cue } from '@/lib/sounds';
 
@@ -57,26 +57,6 @@ function Words({ text, run, done }) {
 
 const Dots = () => <span className="dots"><i /><i /><i /></span>;
 
-const LINES = [
-  ['abble pings you when', 'your ', 'agent', ' needs you.'],
-  ['hold fn and talk,', 'abble ', 'types', ' for you.'],
-];
-
-function Lines() {
-  const [i, setI] = useState(0);
-  useEffect(() => {
-    const id = setInterval(() => setI((n) => (n + 1) % LINES.length), 3400);
-    return () => clearInterval(id);
-  }, []);
-  const last = (i + LINES.length - 1) % LINES.length;
-  return (
-    <span className="lines" aria-hidden="true">
-      {LINES.map(([a, b, c, d], k) => (
-        <span key={c} className={k === i ? 'on' : k === last ? 'off' : ''}>{a}<br />{b}<em>{c}</em>{d}</span>
-      ))}
-    </span>
-  );
-}
 const Svg = ({ d, size = 18, fill = false }) => (
   <svg viewBox="0 0 24 24" width={size} height={size} aria-hidden="true">
     <path d={d} fill={fill ? 'currentColor' : 'none'} stroke={fill ? 'none' : 'currentColor'} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
@@ -166,7 +146,7 @@ function Claude({ has, is }) {
   );
 }
 
-export default function Hero({ note }) {
+export default function Hero() {
   const [p, setP] = useState(0);
   const [sound, setSound] = useState(false);
   const wrap = useRef(null);
@@ -233,18 +213,15 @@ export default function Hero({ note }) {
   return (
     <section className="hero2">
       <div className="hero2-text">
-        <Offer />
-        <h1>
-          <span className="sr">abble pings you when your agent needs you, and types for you when you hold fn and talk.</span>
-          <Lines />
-        </h1>
+        <Offer local={false} />
+        <h1>abble pings you when <br />your <em>agent</em> <Flip /> needs you.</h1>
+        <p className="lede">answer with your voice or a click. hold fn to type anywhere too.</p>
         <div className="cta2">
           <a className="gbtn" href="/download"><AppleMark size={20} />download</a>
           <a className="gbtn white" href="#how">see how it works</a>
         </div>
         <a className="handoff" href={HANDOFF}>on your phone? email abble to your Mac</a>
-        <p className="note">{note}. macOS 26 or later.</p>
-        <Hunt />
+        <p className="note">free for 7 days. macOS 26 or later.</p>
       </div>
 
       <div className="stage-wrap" ref={wrap}>

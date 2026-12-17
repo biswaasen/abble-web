@@ -2,10 +2,9 @@ import Link from 'next/link';
 import Hero from '@/components/home/hero';
 import Features from '@/components/home/features';
 import Love from '@/components/home/love';
-import Works from '@/components/home/works';
 import Faq from '@/components/ui/faq';
 import Plans from '@/components/ui/plans';
-import { BET, PRICE, launch, now, reach } from '@/lib/pricing';
+import { PRICE, india, reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -16,7 +15,7 @@ export const metadata = pageMeta({
   path: '/',
 });
 
-const sale = launch();
+const deal = india();
 
 const FAQS = [
   {
@@ -29,7 +28,8 @@ const FAQS = [
   },
   {
     q: 'How much does abble cost?',
-    a: `Free for 7 days with no card. Then pick one: ${now()} once to keep abble, with every 1.x update, or ${BET} as a bet on yourself: post about abble on X, and at ${reach()} views we refund all ${BET}. No subscription either way.${sale ? ` ${sale.price} is the launch price, until ${sale.until}.` : ''}`,
+    a: `Free for 7 days with no card. Then ${PRICE} once, and abble is yours forever, with all 1.x updates. No subscription. Post about abble on X, hit ${reach()} views, and you get your ${PRICE} back.`,
+    ...(deal && { india: `Free for 7 days with no card. Then ${deal.price} once, the India launch price until ${deal.short}, and abble is yours forever, with all 1.x updates. No subscription. Post about abble on X, hit ${reach()} views, and you get your ${deal.price} back.` }),
   },
   {
     q: 'Does abble work offline?',
@@ -41,7 +41,7 @@ const FAQS = [
   },
   {
     q: 'How is abble different from Wispr Flow?',
-    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and it costs ${PRICE} once, with no subscription.`,
+    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and it's ${PRICE} once, with no subscription.`,
   },
   {
     q: 'When can I download abble?',
@@ -52,9 +52,7 @@ const FAQS = [
 export default function Home() {
   return (
     <div className="home">
-      <Hero note={sale ? `free for 7 days, then ${sale.price} once (launch price, ends ${sale.short})` : `free for 7 days, then ${PRICE} once`} />
-
-      <Works />
+      <Hero />
 
       <Features />
 
@@ -62,7 +60,7 @@ export default function Home() {
 
       <section className="pricing2" id="pricing">
         <div className="medium center">
-          <h2 className="sh">free for 7 days. then <em>pick one</em>.</h2>
+          <h2 className="sh">free for 7 days. then <em>yours forever</em>.</h2>
           <Plans />
           <p className="works2"><Link href="/pricing">see pricing ›</Link></p>
         </div>

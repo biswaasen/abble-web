@@ -4,7 +4,6 @@ import Nav from '@/components/layout/nav';
 import Footer from '@/components/layout/footer';
 import { SITE } from '@/lib/site';
 import { JsonLd, siteJsonLd } from '@/lib/seo';
-import { slots } from '@/lib/slots';
 import './globals.css';
 
 export const metadata = {
@@ -25,13 +24,17 @@ export const metadata = {
   },
 };
 
-export const viewport = { themeColor: '#ffffff' };
+export const viewport = { themeColor: '#fafafa' };
 
-export default async function RootLayout({ children }) {
-  const open = await slots();
+const REGION = "document.documentElement.dataset.region=/(^|; )region=in(;|$)/.test(document.cookie)?'in':'world'";
+
+export const revalidate = 600;
+
+export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: REGION }} />
         <link rel="preconnect" href="https://api.fontshare.com" crossOrigin="" />
         <link rel="preconnect" href="https://cdn.fontshare.com" crossOrigin="" />
         <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" />
@@ -41,8 +44,8 @@ export default async function RootLayout({ children }) {
       </head>
       <body>
         <JsonLd data={siteJsonLd()} />
-        <Banner slots={open} />
-        <Nav slots={open} />
+        <Banner />
+        <Nav />
         <main>{children}</main>
         <Footer />
         <Analytics />

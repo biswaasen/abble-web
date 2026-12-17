@@ -70,7 +70,7 @@ abble is the other route, and it's ours, so weigh this part with that in mind. Y
 
 It turns your speech into text on the Mac, with Apple's speech engine as a backup, so dictation works with no connection and the audio never leaves your Mac. You can add the library and project names you use and set text replacements for code terms, so the spoken phrase "use effect" could type `useEffect`.
 
-It's Mac only and needs macOS 26 or later on Apple silicon. abble costs $9 once after 7 free days, with no subscription.
+It's Mac only and needs macOS 26 or later on Apple silicon. abble costs $14.99 once after 7 free days, with no subscription.
 
 ## If you run Claude Code inside Cursor
 

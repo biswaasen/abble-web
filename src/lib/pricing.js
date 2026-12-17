@@ -1,42 +1,28 @@
 export const PRICING = {
   currency: 'USD',
-  price: 9,
+  price: 14.99,
 };
 
-const LAUNCH = { price: 2.99, ends: '2026-12-30T23:59:00+05:30', day: '2026-12-30' };
+const INDIA = { price: 4.99, ends: '2026-12-30T23:59:00+05:30', day: '2026-12-30' };
 
-export const VIEWS = 1000;
+const VIEWS = 1000;
 
 export const PRICE = `$${PRICING.price}`;
 
-export const BET = PRICE;
+export const reach = () => (VIEWS % 1000 === 0 ? `${VIEWS / 1000}k` : VIEWS.toLocaleString('en-US'));
 
-export const REWARD = 'a free copy for a friend';
-
-export const reach = (views = VIEWS) => (views >= 1000 && views % 1000 === 0 ? `${views / 1000}k` : views.toLocaleString('en-US'));
-
-export function launch() {
-  if (!LAUNCH || Date.now() >= Date.parse(LAUNCH.ends)) return null;
-  const day = new Date(`${LAUNCH.day}T12:00:00Z`);
-  const until = day.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+export function india() {
+  if (Date.now() >= Date.parse(INDIA.ends)) return null;
+  const day = new Date(`${INDIA.day}T12:00:00Z`);
   const short = day.toLocaleDateString('en-US', { day: 'numeric', month: 'short', timeZone: 'UTC' }).toLowerCase();
-  return { price: `$${LAUNCH.price}`, until, short, ends: LAUNCH.ends, line: `$${LAUNCH.price} launch price until ${until}, then ${PRICE}` };
+  return { price: `$${INDIA.price}`, short, ends: INDIA.ends };
 }
 
 export function left(ms) {
-  const m = Math.max(0, Math.floor(ms / 60000));
-  const [d, h] = [Math.floor(m / 1440), Math.floor((m % 1440) / 60)];
-  if (d > 0) return `${d}d ${h}h`;
-  return h > 0 ? `${h}h ${m % 60}m` : `${m % 60}m`;
-}
-
-export function now() {
-  return launch()?.price ?? PRICE;
-}
-
-export function trial() {
-  const sale = launch();
-  return sale ? `free for 7 days, then ${sale.price} once, down from ${PRICE} until ${sale.until}` : `free for 7 days, then ${PRICE} once`;
+  const hours = Math.max(1, Math.floor(ms / 3600000));
+  if (hours < 24) return `${hours} ${hours === 1 ? 'hour' : 'hours'}`;
+  const days = Math.floor(hours / 24);
+  return `${days} ${days === 1 ? 'day' : 'days'}`;
 }
 
 export const RIVALS = [

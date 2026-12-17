@@ -1,12 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import AppleMark from '@/components/ui/applemark';
 import Buy from '@/components/ui/buy';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { BUY } from '@/lib/buy';
-import { PRICE, launch } from '@/lib/pricing';
+import { PRICE, india } from '@/lib/pricing';
 
 const LINKS = [
   ['/#claude-code', 'agents'],
@@ -24,13 +23,12 @@ const seen = () => {
   }
 };
 
-export default function Nav({ slots }) {
+export default function Nav() {
   const path = usePathname();
   const top = useRef(null);
   const [open, setOpen] = useState(false);
-  const [lifted, setLifted] = useState(false);
   const [buy, setBuy] = useState(false);
-  const sale = launch();
+  const deal = india();
   const on = (href) => (path === href || path.startsWith(`${href}/`) ? 'page' : undefined);
   const close = () => setOpen(false);
   const show = () => {
@@ -39,18 +37,12 @@ export default function Nav({ slots }) {
   };
 
   useEffect(() => {
-    const check = () => setLifted(window.scrollY > 8);
-    check();
-    window.addEventListener('scroll', check, { passive: true });
     window.addEventListener(BUY, show);
-    return () => {
-      window.removeEventListener('scroll', check);
-      window.removeEventListener(BUY, show);
-    };
+    return () => window.removeEventListener(BUY, show);
   }, []);
 
   useEffect(() => {
-    if (!launch() || path === '/thanks' || seen()) return;
+    if (path === '/thanks' || seen()) return;
     const id = setTimeout(() => {
       if (seen()) return;
       try {
@@ -75,23 +67,23 @@ export default function Nav({ slots }) {
 
   return (
     <div className="top" ref={top}>
-      <nav className={`bar${lifted || open ? ' lifted' : ''}`} aria-label="Main">
+      <nav className="bar" aria-label="Main">
         <Link href="/" className="brand" onClick={close}>
-          <img src="/mascot96.png" alt="" width="30" height="30" />
+          <img src="/mascot96.png" alt="" width="32" height="32" />
           <span>abble</span>
         </Link>
         <div className="pill">
           <button type="button" className="pill-menu" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
             <span className="pill-icon" aria-hidden="true"><i /><i /></span>menu
           </button>
-          {sale ? (
-            <button type="button" className="pill-buy" onClick={show}>buy · {sale.price}</button>
-          ) : (
-            <Link href="/pricing" className="pill-buy" onClick={close}>buy · {PRICE}</Link>
-          )}
+          <button type="button" className="pill-buy" onClick={show}>
+            buy · {deal && <span className="india">{deal.price}</span>}<span className={deal ? 'world' : undefined}>{PRICE}</span>
+          </button>
         </div>
         <div className="bar-r">
-          <Link href="/download" className="gbtn sm" aria-label="download" onClick={close}><AppleMark size={15} /><span>download</span></Link>
+          <Link href="/#claude-code" onClick={close}>agents</Link>
+          <Link href="/pricing" aria-current={on('/pricing')} onClick={close}>pricing</Link>
+          <Link href="/download" aria-current={on('/download')} onClick={close}>log in</Link>
         </div>
       </nav>
       {open && (
@@ -99,7 +91,7 @@ export default function Nav({ slots }) {
           {LINKS.map(([href, label]) => <Link key={href} href={href} aria-current={on(href)} onClick={close}>{label}</Link>)}
         </div>
       )}
-      <Buy open={buy} onClose={() => setBuy(false)} slots={slots} />
+      <Buy open={buy} onClose={() => setBuy(false)} />
     </div>
   );
 }

@@ -44,9 +44,9 @@ We read each vendor's pricing page, help centre and docs on 11 December 2026 and
 
 abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is pasted into whatever app you're in: Slack, Gmail, Notion, a code editor. It turns your speech into text on the Mac, with Apple's speech engine as a backup, so it works with no connection and the audio never leaves your Mac. It takes your own words and text replacements, and keeps your dictation history local.
 
-It also does two things most dictation apps don't. Press fn twice and it records a meeting from the Mac's audio, with no bot joining the call and the transcript kept on your Mac. And Claude Code's questions, permission requests and plans drop from the notch as cards you answer with a click or by holding fn and speaking. Risky commands still need a click.
+It also does something most dictation apps don't. Claude Code's questions, permission requests and plans drop from the notch as cards you answer with a click or by holding fn and speaking. Risky commands still need a click.
 
-It costs $9 once, with no subscription, and unlimited meeting recordings and Claude Code in the notch are included. There's no free plan, but after you buy it, you can get [your money back](/post) for a public post about abble on X that reaches 999 views, once per person. It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. You can [download abble](/download) now and use it free for 7 days, no card needed.
+It costs $9 once, with no subscription, and Claude Code in the notch is included. There's no free plan, but if you take the $9 bet, you can [win your $9 back](/post) with a public post about abble on X that reaches 1k views. It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. You can [download abble](/download) now and use it free for 7 days, no card needed.
 
 If you dictate only now and then, Apple Dictation is already on your Mac. Turn it on under Keyboard in System Settings, then press the Microphone key or your shortcut. Apple listed 48 languages and regions with dictation on the device in macOS 27. It stops after 30 seconds of silence and listens for one language at a time. Our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) has every step.
 
@@ -86,7 +86,7 @@ Start with where your voice goes. Cloud apps send audio to a server, while local
 
 If you dictate now and then, use what each device came with, and on Windows turn on voice access if you need to work offline. For one app on your computer and phone, choose Superwhisper or Wispr Flow. On a Mac, if you hate subscriptions, VoiceInk is paid once.
 
-If you're on a recent Apple silicon Mac and want dictation, meetings and Claude Code in one app that works offline, that's what I'm building with abble. You can [download it](/download) now and use it free for 7 days. For Word's Dictate, Dragon and other desktop tools, read the full roundup of [the best dictation software](/blog/best-dictation-software).
+If you're on a recent Apple silicon Mac and want dictation and Claude Code in one app that works offline, that's what I'm building with abble. You can [download it](/download) now and use it free for 7 days. For Word's Dictate, Dragon and other desktop tools, read the full roundup of [the best dictation software](/blog/best-dictation-software).
 
 ## Sources
 

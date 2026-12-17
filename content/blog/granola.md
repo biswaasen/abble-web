@@ -48,7 +48,7 @@ Prices are per user per month.
 | Fathom | Yes; Mac beta has none | Fathom's cloud | Unlimited recordings, with AI summaries | Premium: $16 billed yearly, $20 monthly |
 | Otter | Yes; desktop app has none | Otter's cloud | 300 minutes a month, 30 per conversation | Pro: $8.33 billed yearly, $16.99 monthly |
 | MacWhisper | No (Pro only) | On your Mac, with local models | No meeting recording | Pro: €64, paid once |
-| abble | No | On your Mac | None; 7 free days, and your money back for a post on X that reaches 999 views | [$9 once](/pricing) |
+| abble | No | On your Mac | None; 7 free days, then a $9 bet you win back at 1k views on X | [$9 once](/pricing) |
 
 Everything here except MacWhisper and abble also runs on Windows and phones. abble needs macOS 26 on Apple silicon.
 

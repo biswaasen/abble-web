@@ -16,6 +16,21 @@ function Screen({ at = '50% 100%', children }) {
 
 const ROWS = [
   {
+    id: 'claude-code',
+    title: <>hold <kbd>fn</kbd><br />to answer your agents.</>,
+    say: (
+      <>
+        <p className="fr-them">Claude: install dependencies?</p>
+        <p className="fr-me">allow</p>
+      </>
+    ),
+    screen: (
+      <Screen at="100% 100%">
+        <Cut src="/panels/allow.png" w={1240} h={608} x={161} y={14} cw={918} ch={491} r={68} width="74%" sizes={SIZES} alt="" />
+      </Screen>
+    ),
+  },
+  {
     id: 'dictation',
     title: <>hold <kbd>fn</kbd><br />to dictate.</>,
     say: <p className="fr-me">make the login test retry</p>,
@@ -30,31 +45,6 @@ const ROWS = [
             <div className="fr-compose-row"><i className="fr-plus">+</i><i className="fr-send">↑</i></div>
           </div>
         </div>
-      </Screen>
-    ),
-  },
-  {
-    id: 'meetings',
-    title: <>press <kbd>fn</kbd> twice<br />to record a meeting.</>,
-    say: <p className="fr-rec"><i />recording · 34:12</p>,
-    screen: (
-      <Screen at="0% 100%">
-        <Cut src="/panels/call.png" w={1240} h={726} x={161} y={14} cw={918} ch={609} r={68} width="70%" sizes={SIZES} alt="" />
-      </Screen>
-    ),
-  },
-  {
-    id: 'claude-code',
-    title: <>hold <kbd>fn</kbd><br />to answer your agents.</>,
-    say: (
-      <>
-        <p className="fr-them">Claude: install dependencies?</p>
-        <p className="fr-me">allow</p>
-      </>
-    ),
-    screen: (
-      <Screen at="100% 100%">
-        <Cut src="/panels/allow.png" w={1240} h={608} x={161} y={14} cw={918} ch={491} r={68} width="74%" sizes={SIZES} alt="" />
       </Screen>
     ),
   },

@@ -57,9 +57,9 @@ It has limits. Dictation stops after 30 seconds of silence, listens for one lang
 
 You hold fn, talk and let go, and the text is pasted into whatever app you're in. abble turns your speech into text on the Mac with an on-device speech model, online or off, and Apple's speech engine is its backup. So dictation works with the Wi-Fi off, and the audio never leaves your Mac.
 
-Your vocabulary list and learned words stay on the Mac too. abble's server keeps your account, devices and purchase, never your text or audio. abble is $9 once, a one-time purchase with no subscription.
+Your vocabulary list, learned words and dictation history stay on the Mac too. abble's server keeps your account, devices and purchase, never your text or audio. abble is $9 once, a one-time purchase with no subscription.
 
-Meetings stay local. Press fn twice and abble records the Mac's audio, no bot joins the call, and the transcript stays on your Mac, along with your dictation history. abble needs macOS 26 or later on Apple silicon, and AI clean up of filler words is planned. You can [download abble](/download) now and use it free for 7 days.
+abble needs macOS 26 or later on Apple silicon, and AI clean up of filler words is planned. You can [download abble](/download) now and use it free for 7 days.
 
 ## Superwhisper and VoiceInk need a local model
 
@@ -100,7 +100,7 @@ An app can transcribe offline and still send something out, usually through text
 
 For short notes in a supported language, use Apple Dictation. For a free app with more control, use Superwhisper or Spokenly with a local model. To pay once, pick VoiceInk, which can also clean up text on the Mac with Refine. For recordings, use MacWhisper.
 
-If you want dictation that keeps working offline and meeting transcripts that stay on a recent Apple silicon Mac, for $9 once, that's why I built abble. You can [download it](/download) now and use it free for 7 days. For price, platforms and clean up across every major app, see [the best dictation software](/blog/best-dictation-software).
+If you want dictation that keeps working offline on a recent Apple silicon Mac, for $9 once, that's why I built abble. You can [download it](/download) now and use it free for 7 days. For price, platforms and clean up across every major app, see [the best dictation software](/blog/best-dictation-software).
 
 ## Sources
 

@@ -1,7 +1,7 @@
 ---
 slug: macwhisper
 title: "abble vs MacWhisper"
-description: "abble vs MacWhisper: a file transcription app paid once, against live dictation, meetings and Claude Code for $9, also paid once. Where each one wins."
+description: "abble vs MacWhisper: a file transcription app paid once, against live dictation and Claude Code for $9, also paid once. Where each one wins."
 keyword: "macwhisper"
 cluster: "rivals"
 date: "2026-12-11"
@@ -15,14 +15,14 @@ faqs:
   - q: "Does MacWhisper work offline?"
     a: "Yes. It transcribes with local models such as Whisper and Parakeet, and its store page says all transcription is done on your device. Pro can also use cloud transcription if you connect a service like OpenAI or Deepgram."
   - q: "Does MacWhisper record meetings?"
-    a: "Yes, in the version sold on its website. Its guide lists Zoom, Teams, Webex, Slack and browser calls, with no bot joining, and still calls the feature a beta. abble records a meeting when you press fn twice."
+    a: "Yes, in the version sold on its website. Its guide lists Zoom, Teams, Webex, Slack and browser calls, with no bot joining, and still calls the feature a beta. abble doesn't record meetings."
   - q: "Is abble a good MacWhisper alternative?"
-    a: "For live dictation, meetings and Claude Code, yes. For transcribing files you already have, no: abble can't open audio files, and MacWhisper is built for exactly that. abble also needs macOS 26 on Apple silicon."
+    a: "For live dictation and Claude Code, yes. For transcribing files you already have, no: abble can't open audio files, and MacWhisper is built for exactly that. abble also needs macOS 26 on Apple silicon."
 ---
 
 Say you have a 90 minute interview recording on your desktop and a Slack reply you've been putting off. Both jobs turn speech into text, but they're different jobs, and they're the clearest way to tell MacWhisper and abble apart.
 
-MacWhisper is the better app for the recording. Drop in the file and you get a transcript, subtitles or a Word document, made on your Mac, from an app you pay for once. abble is built for the reply: hold fn, talk, and the words land in whatever app you're in. It also records meetings with no bot in the call and puts Claude Code's questions in the notch, and it's paid once too, at $9. If you're weighing more than these two, our guide to [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives) puts both next to the rest.
+MacWhisper is the better app for the recording. Drop in the file and you get a transcript, subtitles or a Word document, made on your Mac, from an app you pay for once. abble is built for the reply: hold fn, talk, and the words land in whatever app you're in. It also puts Claude Code's questions in the notch, and it's paid once too, at $9. If you're weighing more than these two, our guide to [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives) puts both next to the rest.
 
 ## How I looked at it
 
@@ -40,7 +40,7 @@ MacWhisper has grown past files, though. Its [website](https://www.macwhisper.co
 
 abble starts from one key. Hold fn, talk, let go, and the text is pasted where your cursor is. An on-device speech model turns your speech into text on your Mac, with Apple's speech engine as a backup and no model to choose, so it works offline and your audio never leaves the Mac. Our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text) covers why working offline matters.
 
-Press fn twice and abble records a meeting, with no bot in the call, and the transcript stays on your Mac. When Claude Code asks a question, wants permission to run a command or proposes a plan, a card drops from the notch and you answer with a click or by voice. Risky commands still need a click. Claude Code is the only agent we support for now.
+When Claude Code asks a question, wants permission to run a command or proposes a plan, a card drops from the notch and you answer with a click or by voice. Risky commands still need a click. Claude Code is the only agent we support for now.
 
 I kept it to one key and no models to pick on purpose: the fewer choices before your first sentence, the more likely you are to talk instead of type. abble needs macOS 26 on Apple silicon.
 
@@ -49,10 +49,10 @@ I kept it to one key and no models to pick on purpose: the fewer choices before 
 | | abble | MacWhisper |
 | --- | --- | --- |
 | Price | [$9 once](/pricing) | Free, or Pro at €64 paid once |
-| Free version | None; 7 free days, and your money back for a post on X that reaches 999 views | No time limit, fewer models and features |
+| Free version | None; 7 free days, then a $9 bet you win back at 1k views on X | No time limit, fewer models and features |
 | Built around | Live dictation with fn | Transcribing audio and video files |
 | Live dictation | Hold fn in any app | A shortcut you set, in the website version |
-| Meetings | Press fn twice, no bot | Zoom, Teams, Slack and more, no bot, in beta |
+| Meetings | No | Zoom, Teams, Slack and more, no bot, in beta |
 | Files and subtitles | No | Yes, with batch jobs and YouTube links |
 | Works offline | Yes | Yes, with local models |
 | Claude Code | Questions and permission requests in the notch | A command line tool agents can call |
@@ -71,15 +71,15 @@ In abble, dictation is the app rather than one feature among many. abble doesn't
 
 MacWhisper's [meeting recording guide](https://docs.macwhisper.com/article/30-record-meetings) lists Zoom, Teams, Webex, Slack, Discord and calls in browsers such as Safari and Chrome. It can notice a meeting starting and offer a Record button, though FaceTime isn't supported. The store page puts system audio recording, the part that captures the other side of a call, under Pro, and the guide still calls the feature a beta, warning "there may be occasional issues or data loss".
 
-abble records when you press fn twice, from any call app, and keeps the transcript on your Mac. Recordings are unlimited, with nothing extra to pay. Whichever app you use, get everyone's consent before you record. Our guide to [AI note takers that don't join your call](/blog/ai-note-taker) compares more options.
+abble doesn't record meetings. If you use MacWhisper's recorder, get everyone's consent before you record.
 
 ## An example
 
 Say you're a developer who runs one user interview a week on Zoom and spends the rest of the day in Slack and Claude Code.
 
-With abble, you press fn twice when the call starts and find a transcript on your Mac when it ends. Between calls you hold fn to answer Slack. When Claude Code wants to run your test suite, a card drops from the notch and you say yes. All of it is covered by the one-time $9, however many interviews you run.
+With abble, you hold fn to answer Slack. When Claude Code wants to run your test suite, a card drops from the notch and you say yes. Both are covered by the one-time $9, but abble won't record the interviews.
 
-With MacWhisper Pro, you'd record the same calls with its meeting recorder, dictate into Slack with your shortcut, and type or dictate your answers into Claude Code's terminal yourself. Then your manager sends a folder of last year's interviews, and MacWhisper transcribes the lot in one batch. abble can't open a file at all.
+With MacWhisper Pro, you'd record the interviews with its meeting recorder, dictate into Slack with your shortcut, and type or dictate your answers into Claude Code's terminal yourself. Then your manager sends a folder of last year's interviews, and MacWhisper transcribes the lot in one batch. abble can't open a file at all.
 
 ## Where MacWhisper is better
 
@@ -93,7 +93,7 @@ And it reaches further. MacWhisper runs on macOS 14 or later, Intel Macs include
 
 ## Where abble is better
 
-abble wins when you speak live and often. Holding fn in any app is the whole interface, with dictation that stays on your Mac and unlimited meeting recordings.
+abble wins when you speak live and often. Holding fn in any app is the whole interface, with dictation that stays on your Mac.
 
 It also answers Claude Code from the notch. MacWhisper's command line tool lets an agent call MacWhisper, which is the other direction. abble brings the agent's questions to you while you're doing something else.
 

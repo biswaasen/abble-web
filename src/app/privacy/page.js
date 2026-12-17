@@ -31,16 +31,12 @@ export default function Privacy() {
                 text from your screen.
               </li>
               <li>
-                <strong>Meetings stay on your Mac.</strong> Meeting recordings and transcripts are made on your Mac. They are not sent to us or
-                anyone else.
-              </li>
-              <li>
                 <strong>Your account.</strong> You sign in with Google. abble&rsquo;s server keeps your email, your devices and your purchase, to
-                run your trial and your copy of abble. It never receives your text or audio. If you post about abble on X to get it free or
-                your money back, we keep the link to your post so we can check it.
+                run your trial and your copy of abble. It never receives your text or audio. If you post about abble on X for the $9 bet,
+                we keep the link to your post so we can check it.
               </li>
               <li>
-                <strong>Your history stays on your Mac.</strong> Recent dictations and meeting transcripts are saved in files on your Mac so you
+                <strong>Your history stays on your Mac.</strong> Recent dictations are saved in files on your Mac so you
                 can paste or open them again. You can delete them at any time.
               </li>
               <li>

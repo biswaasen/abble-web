@@ -76,7 +76,7 @@ When Claude Code asks a question, wants permission or proposes a plan, a blue ca
 
 One rule we didn't bend: risky commands like `rm -rf` or `sudo` need a click. A word said across the room shouldn't be enough to delete a folder.
 
-abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. abble costs $9 once after 7 free days, with the Claude Code cards, dictation and unlimited meeting recordings all included and no subscription; see [pricing](/pricing).
+abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. abble costs $9 once after 7 free days, with the Claude Code cards and dictation both included and no subscription; see [pricing](/pricing).
 
 Dictation runs on the Mac, with an on-device speech model and Apple's speech engine as a backup, so the audio never leaves your Mac and it works offline. The Claude Code cards stay on the Mac too.
 

@@ -90,7 +90,7 @@ So I'd choose Superwhisper if privacy, offline use or price matters most, or you
 
 abble is a dictation app for the Mac that lives in the MacBook's notch: hold fn, talk, let go. It costs $9 once, with no subscription, which is less than either Pro plan and less than Superwhisper's lifetime licence (see [abble's pricing](/pricing)). It turns your dictation into text on the Mac with an on-device speech model, with Apple's speech engine as a backup, so you have no model to choose, it works offline, and your audio never leaves the Mac.
 
-Two more things set it apart. Claude Code's questions and permission prompts drop from the notch, and you answer with a click or your voice. And meeting recordings are unlimited, with no bot, transcribed on the Mac. Always get everyone's consent before you record.
+One more thing sets it apart. Claude Code's questions and permission prompts drop from the notch, and you answer with a click or your voice.
 
 Where it falls short: it has no free plan, it needs macOS 26 on Apple silicon, its AI editing is still planned, and it works in one language at a time. You can [download it](/download) and try it free for 7 days. Compare it in detail in [abble vs Superwhisper](/vs/superwhisper) and [abble vs Wispr Flow](/vs/wispr-flow), or see the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 

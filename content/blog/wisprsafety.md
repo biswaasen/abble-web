@@ -81,7 +81,7 @@ And don't report a dictation that contains anything private.
 
 ## How abble handles your voice
 
-abble is the Mac dictation app we make. You hold fn and talk, and the text lands in any app. abble turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so dictation works offline and the audio never leaves your Mac. Meetings you record with a double press of fn are recorded and transcribed on the Mac, the audio and transcripts stay there, and no bot joins the call.
+abble is the Mac dictation app we make. You hold fn and talk, and the text lands in any app. abble turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so dictation works offline and the audio never leaves your Mac.
 
 Your vocabulary list and learned words stay on your Mac too. abble's server keeps your account, devices and purchase, never your text or audio.
 

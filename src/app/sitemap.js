@@ -13,6 +13,8 @@ export default function sitemap() {
     { path: '/blog', priority: 0.8, changeFrequency: 'weekly', lastModified: latest },
     { path: '/vs', priority: 0.7, changeFrequency: 'weekly', lastModified: latest },
     { path: '/privacy', priority: 0.3, changeFrequency: 'yearly', lastModified: '2026-12-15' },
+    { path: '/terms', priority: 0.3, changeFrequency: 'yearly', lastModified: '2026-12-17' },
+    { path: '/refund', priority: 0.3, changeFrequency: 'yearly', lastModified: '2026-12-17' },
   ];
   return [
     ...pages.map((p) => ({ url: `${SITE.url}${p.path === '/' ? '' : p.path}`, lastModified: p.lastModified, changeFrequency: p.changeFrequency, priority: p.priority })),

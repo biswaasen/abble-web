@@ -12,7 +12,7 @@ export default function Rivals() {
           {sale && <li>launch price until {sale.until}</li>}
           <li>yours to keep, no subscription</li>
           <li>on your Mac, offline too</li>
-          <li>Claude Code and meeting notes included</li>
+          <li>pings you when Claude Code needs you</li>
         </ul>
       </div>
       {RIVALS.map((r) => (

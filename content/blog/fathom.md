@@ -43,7 +43,7 @@ Prices are the cheapest paid plan for one person, per user per month, from each 
 | Read | Yes; desktop app without one | 5 transcripts a month, up to an hour each | $15 billed yearly, $19.75 monthly | Mac, Windows, iPhone, Android |
 | Granola | No | 30 days of meeting history | $14, billed monthly | Mac, Windows, iPhone, Android |
 | Jamie | No | 10 AI notes a month, up to 30 minutes each | €21 billed yearly, €25 monthly | Mac, Windows, iPhone, web |
-| abble | No | None; 7 free days, and your money back for a post on X that reaches 999 views | [$9 once](/pricing) | Mac only |
+| abble | No | None; 7 free days, then a $9 bet you win back at 1k views on X | [$9 once](/pricing) | Mac only |
 
 ## Alternatives that bring a bot
 

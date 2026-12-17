@@ -1,13 +1,13 @@
 import Copy from '@/components/ui/copy';
 import XMark from '@/components/ui/xmark';
-import { now } from '@/lib/pricing';
+import { BET, REWARD, reach } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 const STANDARD = {
   url: 'https://x.com/intent/post?url=https%3A%2F%2Fabble.si&via=ogbiswa',
-  views: 999,
-  example: "I've been using abble by @ogbiswa on my Mac: hold fn, talk, and it types anywhere. abble.si",
+  views: 1000,
+  example: 'my mac notch now pings me when claude code needs me. abble.si by @ogbiswa',
   rules: ['The post is public, mentions abble and stays up.', 'One per person and per X account.'],
 };
 
@@ -25,21 +25,21 @@ async function offer() {
 }
 
 export const metadata = pageMeta({
-  title: 'Get abble for $0: Post About It on X',
-  description: 'Post about abble on X. At 999 views, abble is yours for life. Bought it already? You get 100% back.',
+  title: 'Bet $9 on Yourself: Post About abble on X',
+  description: 'Pay $9 for abble and post about it on X. At 1k views, we refund all $9. Miss it and you still keep abble.',
   path: '/post',
 });
 
 export default async function Post() {
   const { url, views, example, rules } = await offer();
-  const count = views.toLocaleString('en-US');
+  const count = reach(views);
   return (
     <div className="page">
-      <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Get abble for $0', path: '/post' }])} />
+      <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Bet on yourself', path: '/post' }])} />
       <section className="page-hero">
         <div className="wrap">
-          <h1 className="sh">abble for <s><span className="sr">was </span>{now()}</s> <em>$0</em>.</h1>
-          <p className="ss">post about abble on X. at {count} views, it’s yours for life.</p>
+          <h1 className="sh">bet <em>{BET}</em> on yourself.</h1>
+          <p className="ss">post about abble on x. hit {count} views and we refund all {BET}.</p>
         </div>
       </section>
 
@@ -55,7 +55,7 @@ export default async function Post() {
             <div className="tweet-foot">
               <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M10 20V5M15 20V9M20 20V14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
               <b>{count}</b> views
-              <span className="tweet-goal">= $0</span>
+              <span className="tweet-goal">= {BET} back</span>
             </div>
           </figure>
           <div className="claim-go">
@@ -64,15 +64,16 @@ export default async function Post() {
             </a>
             <Copy text={example} />
           </div>
+          <p className="note">attach a short screen recording of the notch pinging you. posts with a video get far more views.</p>
 
           <div className="ends2">
             <div>
-              <b>$0</b>
-              <p>not bought yet? abble is yours for life.</p>
+              <b>{BET}</b>
+              <p>hit {count} views and we refund all of it.</p>
             </div>
             <div>
-              <b>100%</b>
-              <p>bought already? you get it all back.</p>
+              <b>yours</b>
+              <p>miss it and you still keep abble, plus {REWARD}</p>
             </div>
           </div>
 

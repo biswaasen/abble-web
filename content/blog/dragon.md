@@ -89,9 +89,9 @@ Wispr Flow says it removes filler words, adds punctuation and formats your writi
 
 You hold fn and talk, and the text lands in whatever app you're in. Your speech is turned into text on the Mac, with Apple's speech engine as a backup, so it works offline and the audio never leaves your Mac. It keeps your own words, text replacements and a history of what you dictated.
 
-Press fn twice and it records the Mac's audio in a meeting, with no bot in the call and the transcript kept on your Mac. Always get everyone's consent first. Claude Code's questions, permission requests and plans drop from the MacBook notch as cards you answer with a click or by voice; risky commands still need a click.
+Claude Code's questions, permission requests and plans drop from the MacBook notch as cards you answer with a click or by voice; risky commands still need a click.
 
-It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. It costs $9 once after 7 free days, with unlimited meeting recordings. It's yours to keep, with no subscription.
+It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. It costs $9 once after 7 free days. It's yours to keep, with no subscription.
 
 ## What a year costs, as an example
 

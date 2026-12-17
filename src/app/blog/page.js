@@ -7,7 +7,7 @@ import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 export const metadata = pageMeta({
   title: 'The abble Blog: Dictation, Speech to Text and Voice on Mac',
   description:
-    'Guides to dictation and speech to text on a Mac, fair comparisons of Wispr Flow, Superwhisper and other apps, meeting notes without bots, and our silent speech research.',
+    'Guides to dictation and speech to text on a Mac, fair comparisons of Wispr Flow, Superwhisper and other apps, talking to your AI agents, and our silent speech research.',
   path: '/blog',
 });
 

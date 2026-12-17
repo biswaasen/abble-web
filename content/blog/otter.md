@@ -46,7 +46,7 @@ Prices are per user per month.
 | Granola | No | A transcription provider; audio isn't saved | Basic, with 30 days of history | Business: $14, billed monthly |
 | Jamie | No | Jamie says data stays in the EU | 10 AI notes a month, meetings up to 30 minutes | Plus: €21 billed yearly, €25 monthly |
 | MacWhisper | No (Pro only) | On your Mac, with local models | App without meeting recording | Pro: €64, paid once |
-| abble | No | On your Mac | None; 7 free days, and your money back for a post on X that reaches 999 views | [$9 once](/pricing) |
+| abble | No | On your Mac | None; 7 free days, then a $9 bet you win back at 1k views on X | [$9 once](/pricing) |
 
 Fathom covers Mac, Windows and iPhone, MacWhisper only the Mac, and abble a Mac with macOS 26 and Apple silicon. The others run on Mac, Windows, iPhone and Android.
 

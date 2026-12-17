@@ -1,35 +1,20 @@
 import Link from 'next/link';
-import AppleMark from '@/components/ui/applemark';
-import Left from '@/components/ui/left';
-import Price from '@/components/ui/price';
 import XMark from '@/components/ui/xmark';
-import { PAY, POST, PRICE, VIEWS, launch } from '@/lib/pricing';
+import { BET, REWARD, now, reach } from '@/lib/pricing';
 
 export default function Plans() {
-  const sale = launch();
   return (
     <div className="plans">
       <div className="plan">
-        <p className="plan-name">pay once</p>
-        <Price was={sale && PRICE} now={sale ? sale.price : PRICE} />
-        <p className="per">{sale ? <>launch price <Left ends={sale.ends} until={sale.until} /></> : 'once. no subscription.'}</p>
-        <Link href="/download" className="gbtn">
-          <AppleMark size={20} />download, 7 days free
-        </Link>
-        <ul>
-          {PAY.map((p) => <li key={p}>{p}</li>)}
-        </ul>
+        <p className="price"><b>{now()}</b><span>once</span></p>
+        <p className="per">keep abble. all 1.x updates. nothing else needed.</p>
+        <Link href="/download" className="gbtn">buy {now()}</Link>
       </div>
-      <div className="plan plan-free">
-        <p className="plan-name">post once</p>
-        <Price was={sale ? sale.price : PRICE} now="$0" />
-        <p className="per">post on X, reach {VIEWS} views</p>
-        <Link href="/post" className="gbtn">
-          <XMark size={16} />post on X
-        </Link>
-        <ul>
-          {POST.map((p) => <li key={p}>{p}</li>)}
-        </ul>
+      <div className="plan plan-free" id="bet">
+        <p className="price"><b>{BET}</b><span>bet on yourself</span></p>
+        <p className="per">post about abble on x. hit {reach()} views and we refund all {BET}.</p>
+        <Link href="/post" className="gbtn"><XMark size={16} />take the bet</Link>
+        <p className="miss">miss it and you still keep abble, plus {REWARD}</p>
       </div>
     </div>
   );

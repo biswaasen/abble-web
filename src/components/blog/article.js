@@ -76,10 +76,10 @@ export default function Article({ post }) {
             <img src="/mascot.png" alt="" width="64" height="64" />
             <div>
               <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
-              <p>hold fn to dictate into any app, press it twice to record a meeting with no bot, and answer claude code from the notch. {trial()}.</p>
+              <p>abble pings you in the notch when claude code needs you. answer with a click, or hold fn and talk. {trial()}.</p>
               <div className="callout-go">
                 <Link href="/download" className="gbtn sm"><AppleMark size={15} />download</Link>
-                <Link href="/post" className="callout-free">or $0 for a post on X ›</Link>
+                <Link href="/post" className="callout-free">or bet $9 on yourself ›</Link>
               </div>
             </div>
           </aside>

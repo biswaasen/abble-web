@@ -2,17 +2,18 @@ import Link from 'next/link';
 import Hero from '@/components/home/hero';
 import Features from '@/components/home/features';
 import Love from '@/components/home/love';
+import Works from '@/components/home/works';
 import Faq from '@/components/ui/faq';
 import Left from '@/components/ui/left';
 import Plans from '@/components/ui/plans';
-import { PRICE, VIEWS, launch } from '@/lib/pricing';
+import { BET, PRICE, launch, now, reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
-  title: "abble pings you when your agents need an answer, and you're watching YouTube",
+  title: "abble pings you when your AI agent needs you",
   description:
-    `abble drops Claude Code's questions from your Mac's notch, so you can step away until your agent needs you. Hold fn to dictate in any app, press it twice to record a meeting with no bot. Free for 7 days, then ${PRICE} once.`,
+    `abble drops Claude Code's questions from your Mac's notch, so you can step away until your agent needs you. Answer with a click, or hold fn and talk. Free for 7 days, then ${PRICE} once.`,
   path: '/',
 });
 
@@ -21,7 +22,7 @@ const sale = launch();
 const FAQS = [
   {
     q: 'What is abble?',
-    a: "abble lets you talk to Claude Code and type less everywhere else, all from the fn key. Hold fn to dictate into any app. Press it twice to record a meeting with no bot in the call; the transcript stays on your Mac, ready to hand to an agent. And when Claude Code asks a question, wants to run a command or has a plan ready, a card drops from your Mac's notch: click the answer, or hold fn and say it.",
+    a: "abble pings you when your AI agent needs you. When Claude Code asks a question, wants to run a command or has a plan ready, a card drops from your Mac's notch: click the answer, or hold fn and say it. Hold fn in any other app to dictate, so you talk back instead of typing.",
   },
   {
     q: 'Which agents does abble work with?',
@@ -29,11 +30,11 @@ const FAQS = [
   },
   {
     q: 'How much does abble cost?',
-    a: `Free for 7 days, then ${PRICE} once, the same for everyone. No subscription: it's yours to keep, with every 1.x update.${sale ? ` Until ${sale.until}, the launch price is ${sale.price}.` : ''} Or post about abble on X instead: when the post reaches ${VIEWS} views, abble is yours for life. Bought it already? You get 100% back.`,
+    a: `Free for 7 days with no card. Then pick one: ${now()} once to keep abble, with every 1.x update, or ${BET} as a bet on yourself: post about abble on X, and at ${reach()} views we refund all ${BET}. No subscription either way.${sale ? ` ${sale.price} is the launch price, until ${sale.until}.` : ''}`,
   },
   {
     q: 'Does abble work offline?',
-    a: "Yes. Dictation runs on your Mac with an on-device speech model, and Apple's speech engine as a backup, so it works with no connection. Meetings are recorded and transcribed on your Mac too, and never leave it.",
+    a: "Yes. Dictation runs on your Mac with an on-device speech model, and Apple's speech engine as a backup, so it works with no connection.",
   },
   {
     q: 'Which Macs does abble work on?',
@@ -41,7 +42,7 @@ const FAQS = [
   },
   {
     q: 'How is abble different from Wispr Flow?',
-    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, meetings stay on your Mac, and it costs ${PRICE} once, with no subscription.`,
+    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and it costs ${PRICE} once, with no subscription.`,
   },
   {
     q: 'When can I download abble?',
@@ -54,15 +55,17 @@ export default function Home() {
     <div className="home">
       <Hero note={sale ? <>free for 7 days, then <s>{PRICE}</s> {sale.price} once, <Left ends={sale.ends} until={sale.until} /></> : `free for 7 days, then ${PRICE} once`} />
 
+      <Works />
+
       <Features />
 
       <Love />
 
       <section className="pricing2" id="pricing">
         <div className="medium center">
-          <h2 className="sh">pay once. or <em>post once</em>.</h2>
+          <h2 className="sh">free for 7 days. then <em>pick one</em>.</h2>
           <Plans />
-          <p className="works2">free for 7 days. <Link href="/pricing">see pricing ›</Link> <Link href="/teams">abble for teams ›</Link></p>
+          <p className="works2"><Link href="/pricing">see pricing ›</Link></p>
         </div>
       </section>
 

@@ -8,20 +8,20 @@ date: "2026-12-11"
 updated: "2026-12-15"
 faqs:
   - q: "Is there an AI note taker that doesn't join the call?"
-    a: "Yes. Granola and abble record the audio on your own computer, so no bot appears in the call. Otter, Fireflies, Read and Fathom (in a beta for the Mac) also offer desktop recording without their bot, as of 11 December 2026."
+    a: "Yes. Granola records the audio on your own computer, so no bot appears in the call. Otter, Fireflies, Read and Fathom (in a beta for the Mac) also offer desktop recording without their bot, as of 11 December 2026."
   - q: "Is there a free AI note taker?"
-    a: "Several have free plans. Fathom's includes unlimited recordings and AI summaries, Otter's gives 300 transcription minutes a month, Read's covers 5 meetings a month, and Granola's Basic plan keeps 30 days of notes. abble has no free plan; it costs $9 once after 7 free days, for unlimited meeting recordings, with transcripts but no AI summaries yet."
+    a: "Several have free plans. Fathom's includes unlimited recordings and AI summaries, Otter's gives 300 transcription minutes a month, Read's covers 5 meetings a month, and Granola's Basic plan keeps 30 days of notes."
   - q: "Where does an AI note taker send my audio?"
-    a: "Most send it to the cloud. Otter, Fireflies, Fathom and Read process meetings on their own cloud services, and Granola streams audio to a transcription provider that doesn't keep it. abble transcribes on your Mac, so the audio stays there."
+    a: "Most send it to the cloud. Otter, Fireflies, Fathom and Read process meetings on their own cloud services, and Granola streams audio to a transcription provider that doesn't keep it."
   - q: "Do I need permission to use an AI note taker?"
     a: "Recording laws vary by country and by US state, and some places require everyone on the call to agree. Whatever the law, tell people you're recording at the start and stop if anyone objects. This isn't legal advice."
 ---
 
 Say you join a client call and the participant list has one name too many: a note taker bot that somebody's calendar sent in. The first minute goes on working out whose it is.
 
-An AI note taker records a meeting, turns the speech into a transcript and usually writes a summary. They come in two kinds. Otter, Fireflies, Fathom and Read send a bot into Zoom, Google Meet or Teams as an extra participant. Granola and abble record the audio on your own computer, so nothing joins the call.
+An AI note taker records a meeting, turns the speech into a transcript and usually writes a summary. They come in two kinds. Otter, Fireflies, Fathom and Read send a bot into Zoom, Google Meet or Teams as an extra participant. Granola records the audio on your own computer, so nothing joins the call.
 
-I'm building abble, which is the second kind, so keep that in mind. We checked every price and feature below on each vendor's own pages on 11 December 2026, and the line between the two kinds is thinner than it looks.
+I'm building abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings, so it isn't on this list. We checked every price and feature below on each vendor's own pages on 11 December 2026, and the line between the two kinds is thinner than it looks.
 
 ## How the bots work
 
@@ -43,7 +43,7 @@ No bot doesn't mean local, either. [Granola's docs](https://docs.granola.ai/help
 
 [Otter's desktop app](https://otter.ai/integrations/desktop) records with no bot in the meeting, on macOS 13 or later and Windows 10 or later. [Fireflies' desktop app](https://guide.fireflies.ai/articles/6666374717-how-to-record-meetings-without-a-bot-on-the-fireflies-desktop-app) captures system audio on Mac and Windows, and its Chrome extension records Google Meet without the bot. [Fathom](https://www.fathom.ai/features/bot-free-capture) offers it on every plan, including Free, but only as a beta on the Mac (macOS 14.2 or later), with Teams listed as coming soon.
 
-Read's desktop app has a Record button that captures audio with no bot, though Read says those reports don't yet include video, coaching or its deeper metrics. Zoom's My Notes can transcribe calls on other platforms from your computer's audio, as our guide on [how to transcribe a Zoom meeting on a Mac](/blog/zoom-transcription) explains. And [Wispr Flow](https://wisprflow.ai/notetaker), best known for dictation, sells a Notetaker that skips the bot on Mac, Windows and iPhone; we compare it with abble in [abble vs Wispr Flow](/vs/wispr-flow).
+Read's desktop app has a Record button that captures audio with no bot, though Read says those reports don't yet include video, coaching or its deeper metrics. Zoom's My Notes can transcribe calls on other platforms from your computer's audio, as our guide on [how to transcribe a Zoom meeting on a Mac](/blog/zoom-transcription) explains. And [Wispr Flow](https://wisprflow.ai/notetaker), best known for dictation, sells a Notetaker that skips the bot on Mac, Windows and iPhone; we compare Wispr Flow with abble in [abble vs Wispr Flow](/vs/wispr-flow).
 
 So the better question now is where your audio goes, and what it costs.
 
@@ -58,25 +58,14 @@ Prices are for the cheapest paid plan, per user per month.
 | Fathom | Bot, or Mac app in beta | Fathom's cloud, on Google Cloud | Unlimited recordings, with AI summaries | Premium: $16 billed yearly, $20 monthly |
 | Read | Bot or desktop app | Read's cloud | 5 meeting transcripts a month | Pro: $15 billed yearly |
 | Granola | Desktop app only | A transcription provider; audio isn't saved | Basic, with 30 days of history | Business: $14 |
-| abble | Mac app only | On your Mac | None; 7 free days, then a $9 bet you win back at 1k views on X | [$9 once](/pricing) |
 
-Every tool here writes AI summaries except abble, where they're planned. [Fireflies' free plan](https://fireflies.ai/pricing) has unlimited transcription for bot meetings, the Chrome extension and the mobile app, but caps storage and summaries. Granola's Business plan is billed monthly; its [pricing page](https://www.granola.ai/pricing) shows no yearly price. abble has no subscription at all: it's $9 once; see [abble pricing](/pricing).
+Every tool here writes AI summaries. [Fireflies' free plan](https://fireflies.ai/pricing) has unlimited transcription for bot meetings, the Chrome extension and the mobile app, but caps storage and summaries. Granola's Business plan is billed monthly; its [pricing page](https://www.granola.ai/pricing) shows no yearly price.
 
-Every tool but abble runs on Mac and Windows and has a phone app, though Fathom's and Granola's are for meetings in person. abble runs only on a Mac with macOS 26 and Apple silicon.
+Every tool here runs on Mac and Windows and has a phone app, though Fathom's and Granola's are for meetings in person.
 
 Take an example. Say you have a weekly client call that runs 45 minutes, and you don't want to pay. [Otter's free plan](https://otter.ai/pricing) would cut each call off at 30 minutes. [Read's](https://www.read.ai/plans-pricing) 5 transcripts a month cover the weekly call and not much else.
 
-[Fathom's free plan](https://www.fathom.ai/pricing) has no listed cap, if you're fine with a bot or a Mac beta. Granola's Basic plan keeps 30 days of history, which suits this week's call better than last quarter's. abble has no free plan. It costs $9 once after 7 free days, and records every call. If you take the $9 bet and your post about abble on X reaches 1k views, we refund all $9 ([how it works](/post)).
-
-## Where abble fits
-
-abble is a Mac dictation app first: hold fn, talk, and the text lands in whatever app you're using. Meetings are its second job.
-
-Press fn twice, or use the menu, and abble records your microphone, labelled "You", and the Mac's audio, labelled "Others". That covers Zoom, Meet, Teams or any other call app, with no bot. It transcribes both sides on the Mac with timestamps, so the audio doesn't leave your computer. If you dictate into another app during the call, that dictation stays out of the transcript.
-
-I wanted no tile in the call and no server in the middle, which is why it works this way. It also does less today: AI summaries are planned, not built. For now you drag the meeting out of the notch into ChatGPT or Claude as a Markdown file and ask for a summary, the action items or an email to send afterwards.
-
-The transcript separates you from everyone else, not each person, and you get no video. If you want summaries emailed to your team automatically, video or Windows today, pick another tool.
+[Fathom's free plan](https://www.fathom.ai/pricing) has no listed cap, if you're fine with a bot or a Mac beta. Granola's Basic plan keeps 30 days of history, which suits this week's call better than last quarter's.
 
 ## Get everyone's consent first
 
@@ -90,9 +79,9 @@ The law varies. Some countries and US states require everyone on a call to agree
 
 ## What I'd pick
 
-If you want it all automatic and don't mind a bot, I'd start with Fathom, Otter, Fireflies or Read, and compare their free plans first. If you want AI notes today without a bot, Granola is built for that. If your team is on Windows or phones, any of the others covers more platforms than abble.
+If you want it all automatic and don't mind a bot, I'd start with Fathom, Otter, Fireflies or Read, and compare their free plans first. If you want AI notes today without a bot, Granola is built for that.
 
-If you already pay for Zoom, check what your plan includes first with our [Zoom transcription guide](/blog/zoom-transcription). And if you want meeting audio to stay on your Mac, that's what we're building abble for. You get a private transcript and, for now, do the summary step yourself. If that sounds right, [download abble](/download) and try it free for 7 days.
+If you already pay for Zoom, check what your plan includes first with our [Zoom transcription guide](/blog/zoom-transcription).
 
 ## Sources
 

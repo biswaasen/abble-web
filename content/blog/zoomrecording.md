@@ -1,7 +1,7 @@
 ---
 slug: how-to-record-zoom-meeting-on-mac
 title: "How to record a Zoom meeting on a Mac"
-description: "How to record a Zoom meeting on a Mac: local and cloud recording, who can record, where files go, the Mac's screen recorder, and a transcript on your Mac."
+description: "How to record a Zoom meeting on a Mac: local and cloud recording, who can record, where files go, and the Mac's screen recorder."
 keyword: "how to record zoom meeting on mac"
 cluster: "meetings"
 date: "2026-12-11"
@@ -23,7 +23,7 @@ The call starts in two minutes, someone has asked you to record it, and the Reco
 
 So how do you record a Zoom meeting on a Mac? In the Zoom desktop app, **click Record in the meeting controls and choose Record on this Computer**. That works on the free Basic plan, and the files land in a Zoom folder inside Documents once the meeting ends. Recording to the cloud needs a paid plan, and if you're not the host, you need the host's permission. If what you need is the words rather than the video, a transcript may serve you better, and our guide to [AI note takers that don't join your call](/blog/ai-note-taker) covers that.
 
-I checked everything below on Zoom's own support and pricing pages and in Apple's Mac guide on 11 December 2026. I'm building abble, which records meetings on a Mac without a bot, so it comes up near the end. It's ours.
+I checked everything below on Zoom's own support and pricing pages and in Apple's Mac guide on 11 December 2026. I'm building abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings.
 
 ## Record to your Mac
 
@@ -64,19 +64,11 @@ Under Options you can pick a microphone, set a timer and choose where the file g
 
 Any app that records your screen or system audio needs permission first. You'll find the list in System Settings, under Privacy and Security, then Screen and System Audio Recording, where each app can be allowed to record screen and audio, or audio only ([Apple](https://support.apple.com/guide/mac-help/control-access-screen-system-audio-recording-mchld6aa7d23/mac)).
 
-## Get a local transcript with abble
-
-abble is the Mac app we make. It's mainly for dictation, and it also records meetings. Press fn twice during a Zoom call and abble records it from your Mac, with no bot joining the meeting. It transcribes on the Mac, so the transcript stays on your computer.
-
-Because it records on your Mac rather than inside Zoom, it doesn't depend on the host's plan or recording settings, which also means asking everyone first is up to you. You get a transcript, not a video, and there are no AI summaries yet; those are planned. It costs $9 once after 7 free days, with unlimited meeting recordings and no subscription.
-
-abble needs macOS 26 or later on Apple silicon. You can [download it](/download) and use it free for 7 days.
-
 ## Ask before you record
 
 When Zoom records, people see it. On Basic, Pro and Business accounts with fewer than 100 licences, Zoom's recording consent disclaimer is on by default and can't be turned off, so people in the Zoom app see a notice when recording starts ([Zoom](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0068228)).
 
-The Mac's screen recorder and apps like abble don't trigger that notice, because Zoom doesn't know they're running. So get everyone's consent before you record: say it at the start, and stop if anyone objects. Recording laws differ between countries and US states, and some require everyone's agreement. This isn't legal advice.
+The Mac's screen recorder and other apps that record on your Mac don't trigger that notice, because Zoom doesn't know they're running. So get everyone's consent before you record: say it at the start, and stop if anyone objects. Recording laws differ between countries and US states, and some require everyone's agreement. This isn't legal advice.
 
 ## What I'd do
 

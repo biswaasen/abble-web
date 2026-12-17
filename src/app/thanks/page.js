@@ -1,3 +1,4 @@
+import Bought from '@/components/ui/bought';
 import { pageMeta } from '@/lib/seo';
 
 export const metadata = pageMeta({
@@ -10,6 +11,7 @@ export const metadata = pageMeta({
 export default function Thanks() {
   return (
     <div className="page">
+      <Bought />
       <section className="page-hero">
         <div className="wrap">
           <img className="app-icon" src="/mascot.png" alt="abble’s app icon" width="96" height="96" />

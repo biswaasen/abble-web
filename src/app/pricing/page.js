@@ -47,7 +47,7 @@ export default function Pricing() {
 
       <section className="block">
         <div className="medium">
-          <h2 className="sh sh-s">the Wispr Flow Apple <em>never made</em>.</h2>
+          <h2 className="sh sh-s">wispr types for you. abble also <em>tells you</em> when claude needs you.</h2>
           <p className="ss rivals-ss">dictation that lives in your notch, and keeps working offline.</p>
           <Rivals />
           <p className="note">

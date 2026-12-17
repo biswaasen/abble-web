@@ -1,8 +1,10 @@
 import { Analytics } from '@vercel/analytics/next';
+import Banner from '@/components/layout/banner';
 import Nav from '@/components/layout/nav';
 import Footer from '@/components/layout/footer';
 import { SITE } from '@/lib/site';
 import { JsonLd, siteJsonLd } from '@/lib/seo';
+import { slots } from '@/lib/slots';
 import './globals.css';
 
 export const metadata = {
@@ -25,7 +27,8 @@ export const metadata = {
 
 export const viewport = { themeColor: '#ffffff' };
 
-export default function RootLayout({ children }) {
+export default async function RootLayout({ children }) {
+  const open = await slots();
   return (
     <html lang="en">
       <head>
@@ -38,7 +41,8 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <JsonLd data={siteJsonLd()} />
-        <Nav />
+        <Banner slots={open} />
+        <Nav slots={open} />
         <main>{children}</main>
         <Footer />
         <Analytics />

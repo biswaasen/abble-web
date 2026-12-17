@@ -1,7 +1,7 @@
 ---
 slug: fathom-alternatives
 title: "The best Fathom alternatives"
-description: "The best Fathom alternatives, with or without a bot in your call: Otter, Fireflies, Read, Granola, Jamie and abble, compared on price, free plans and apps."
+description: "The best Fathom alternatives, with or without a bot in your call: Otter, Fireflies, Read, Granola and Jamie, compared on price, free plans and apps."
 keyword: "fathom alternatives"
 cluster: "meetings"
 date: "2026-12-11"
@@ -10,7 +10,7 @@ faqs:
   - q: "What is the best free alternative to Fathom?"
     a: "Fathom's own free plan is hard to beat, with unlimited recordings and transcripts. Of the alternatives, Fireflies' free plan lists unlimited transcription with limited AI summaries, Otter's gives 300 minutes a month, and Granola's keeps 30 days of meeting history. All checked on 11 December 2026."
   - q: "Is there a Fathom alternative without a bot?"
-    a: "Yes. Granola, Jamie and abble record from your own computer, so nothing joins the call. Otter, Fireflies and Read also have desktop apps that record without their bot. Fathom itself can record without a bot from its Mac app, in beta, with Zoom, Google Meet and Slack huddles."
+    a: "Yes. Granola and Jamie record from your own computer, so nothing joins the call. Otter, Fireflies and Read also have desktop apps that record without their bot. Fathom itself can record without a bot from its Mac app, in beta, with Zoom, Google Meet and Slack huddles."
   - q: "How much does Fathom cost?"
     a: "Fathom's Free plan costs nothing. Premium is $20 a month, or $16 a month on annual billing. Team plans start at $19 a user a month, or $15 on annual billing, with at least two users. Prices are from Fathom's pricing page, checked 11 December 2026."
   - q: "Does Fathom work on Windows without a bot?"
@@ -19,9 +19,9 @@ faqs:
 
 Fathom's free plan is generous: unlimited recordings and transcripts, with AI summaries. So if you're looking for a Fathom alternative, the reason is probably something else. Maybe you don't want a bot in the call, you're on Windows or Teams, or you'd like the transcript to stay on your own computer.
 
-The best Fathom alternatives are Otter, Fireflies and Read if a bot joining the call is fine, and Granola, Jamie and abble if you'd rather nothing joins. For how bot and botless note takers differ in general, start with our guide to [AI note takers that don't join your call](/blog/ai-note-taker).
+The best Fathom alternatives are Otter, Fireflies and Read if a bot joining the call is fine, and Granola and Jamie if you'd rather nothing joins. For how bot and botless note takers differ in general, start with our guide to [AI note takers that don't join your call](/blog/ai-note-taker).
 
-We checked every price and feature below on each vendor's own pages on 11 December 2026. We make abble, so weigh that section with that in mind.
+We checked every price and feature below on each vendor's own pages on 11 December 2026. We make abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings, so it isn't on this list.
 
 ## What Fathom gives you, and why people switch
 
@@ -43,7 +43,6 @@ Prices are the cheapest paid plan for one person, per user per month, from each 
 | Read | Yes; desktop app without one | 5 transcripts a month, up to an hour each | $15 billed yearly, $19.75 monthly | Mac, Windows, iPhone, Android |
 | Granola | No | 30 days of meeting history | $14, billed monthly | Mac, Windows, iPhone, Android |
 | Jamie | No | 10 AI notes a month, up to 30 minutes each | €21 billed yearly, €25 monthly | Mac, Windows, iPhone, web |
-| abble | No | None; 7 free days, then a $9 bet you win back at 1k views on X | [$9 once](/pricing) | Mac only |
 
 ## Alternatives that bring a bot
 
@@ -79,19 +78,11 @@ Jamie's [home page](https://www.meetjamie.ai/) says it runs on your device and n
 
 The free plan gives you 10 AI notes a month for meetings up to 30 minutes. Plus is €25 a month, or €21 a month billed yearly ([Jamie pricing](https://www.meetjamie.ai/pricing)). Every plan lists a consent email.
 
-### abble
-
-abble is the Mac app we make. It's a dictation app first: hold fn, talk, and the words land in whatever app you're using. Press fn twice and it records the call from your Mac, with any call app, and no bot joins.
-
-It transcribes on the Mac, so the transcript stays on your computer. It costs $9 once after 7 free days, with unlimited meeting recordings and dictation, and no subscription. There's no free plan.
-
-What it doesn't do yet: there are no AI summaries (they're planned), no video, and no Windows or phone app. It needs macOS 26 or later on Apple silicon. You can [download it](/download) and use it free for 7 days.
-
 ## Where Fathom is still better
 
 Fathom's free plan lists unlimited recordings, and its help centre lists unlimited storage on both individual plans. Summaries come free too, with fewer templates after your fifth call of the month. Fireflies also lists unlimited free transcription, but limits summaries and keeps only 400 minutes of storage for the whole team.
 
-Take an example. Say you hold five customer calls a week on Google Meet, each about 45 minutes, so about 20 a month. On Fathom's free plan, all 20 get recorded, transcribed and summarised. Read's free plan would cover 5 of them. Otter's 300 free minutes would stop each call at 30 minutes and run out after 10. Jamie's free plan allows 10 notes of up to 30 minutes. abble has no free plan, but for $9 once it records and transcribes all 20, and every call after, without summaries. Fireflies would transcribe them, but 900 minutes of meetings is more than its 400 minutes of free storage.
+Take an example. Say you hold five customer calls a week on Google Meet, each about 45 minutes, so about 20 a month. On Fathom's free plan, all 20 get recorded, transcribed and summarised. Read's free plan would cover 5 of them. Otter's 300 free minutes would stop each call at 30 minutes and run out after 10. Jamie's free plan allows 10 notes of up to 30 minutes. Fireflies would transcribe them, but 900 minutes of meetings is more than its 400 minutes of free storage.
 
 So if the bot doesn't bother you, or you're on a Mac and fine with a beta, staying on Fathom's free plan may be the right call. The alternatives earn their place when the bot, Windows, Teams or your data matter more than the free allowance.
 
@@ -103,7 +94,7 @@ Say it at the start, and stop if anyone objects. Some tools help: Fathom can pos
 
 ## What I'd do
 
-If you like Fathom but need Windows or Teams without a bot today, try the desktop apps from Otter, Fireflies or Read. If you'd rather no bot was ever part of it, look at Granola, or Jamie if your data needs to stay in Europe. If you want transcripts that stay on your Mac and you also dictate a lot, that's what we're building abble for.
+If you like Fathom but need Windows or Teams without a bot today, try the desktop apps from Otter, Fireflies or Read. If you'd rather no bot was ever part of it, look at Granola, or Jamie if your data needs to stay in Europe. If you want transcripts that stay on your Mac, MacWhisper Pro records meetings locally, and our Otter.ai list below covers it.
 
 For more options, see our lists of [the best Otter.ai alternatives](/blog/otter-ai-alternatives) and [the best Granola alternatives](/blog/granola-alternatives). And for the full picture on how note takers handle your audio, read our main guide to [botless AI note takers](/blog/ai-note-taker).
 

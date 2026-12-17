@@ -1,7 +1,7 @@
 ---
 slug: zoom-transcription
 title: "How to transcribe a Zoom meeting on a Mac"
-description: "How to get a Zoom transcription on a Mac: which plans save a transcript, how to turn it on, and how to keep a private transcript with no bot in the call."
+description: "How to get a Zoom transcription on a Mac: which plans save a transcript, how to turn it on, and how to get one with no bot in the call."
 keyword: "zoom transcription"
 cluster: "meetings"
 date: "2026-12-11"
@@ -19,9 +19,9 @@ faqs:
 
 Say you finish a Zoom call with a client and want to check exactly what they said about the deadline. If the meeting was on the free plan, or you weren't the host, chances are no transcript exists to go back to.
 
-You can transcribe a Zoom meeting on a Mac with Zoom's own tools or with a separate app. Zoom transcription you can keep needs a paid plan (Pro is $14.16 a user a month billed yearly), and the host has to turn it on. The free Basic plan only has live captions, which you can no longer save. If you're on Basic, aren't the host, or want the transcript to stay on your Mac, use an [AI note taker](/blog/ai-note-taker) instead.
+You can transcribe a Zoom meeting on a Mac with Zoom's own tools or with a separate app. Zoom transcription you can keep needs a paid plan (Pro is $14.16 a user a month billed yearly), and the host has to turn it on. The free Basic plan only has live captions, which you can no longer save. If you're on Basic or aren't the host, use an [AI note taker](/blog/ai-note-taker) instead.
 
-I'm building abble, a Mac app that also records meetings, so it comes up near the end. Everything about Zoom here is from its own support and pricing pages, which we checked on 11 December 2026.
+I'm building abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings. Everything about Zoom here is from its own support and pricing pages, which we checked on 11 December 2026.
 
 ## What Zoom gives you on each plan
 
@@ -79,16 +79,6 @@ Otherwise, bring your own note taker. Otter, Fireflies, Fathom and Read can send
 
 The other route is an app that records on your Mac, capturing your microphone and the call's audio with no bot. [Granola](https://docs.granola.ai/help-center/taking-notes/transcription) works this way, and [Otter](https://otter.ai/integrations/desktop), [Fireflies](https://guide.fireflies.ai/articles/6666374717-how-to-record-meetings-without-a-bot-on-the-fireflies-desktop-app), Read and [Fathom](https://www.fathom.ai/features/bot-free-capture) (in beta) all have desktop modes too. Our guide to [AI note takers that don't join your call](/blog/ai-note-taker) compares their prices and where each one sends your audio.
 
-### An example with abble
-
-Say you're a guest on a client's Zoom call, and the client is on Basic. With abble, you join the call as usual and press fn twice, or start a recording from the menu. abble records your microphone as "You" and the Mac's audio as "Others". You don't change any Zoom settings, and nobody sees a bot.
-
-When the call ends, stop the recording. abble transcribes both sides on your Mac, with timestamps. You can drag the meeting out of the notch into any app as a Markdown file, and for a summary, drop it into ChatGPT or Claude and ask. abble's own AI summaries are planned.
-
-The same steps work for Meet, Teams or any other call app. abble costs $9 once after 7 free days, with unlimited meetings ([abble pricing](/pricing)). abble needs macOS 26 on Apple silicon.
-
-Compared with Zoom's cloud recording you get no video, and compared with a bot you don't get an automatic summary yet. What you do get is a transcript that never leaves your Mac, whatever plan the host is on.
-
 ## Get everyone's consent first
 
 When Zoom records or transcribes, the host turns it on inside Zoom. A local recorder is different: Zoom doesn't know it's running, so nobody in the call sees a notice, and telling people is your job.
@@ -99,7 +89,7 @@ Say it at the start, and stop if anyone objects. Rules on recording calls differ
 
 If you host on Pro or higher, turn on Meeting transcript before your next call and decide who can save it. You get every word in a file you keep. For a recording to share as well, add the cloud audio transcript, if the meeting is in English.
 
-If you're on Basic or a guest, ask the host first. If that isn't possible, or you'd rather the transcript stayed on your Mac, that's the gap we're building abble for, and you can [download it](/download) and use it free for 7 days.
+If you're on Basic or a guest, ask the host first. If that isn't possible, use one of the note takers above.
 
 ## Sources
 

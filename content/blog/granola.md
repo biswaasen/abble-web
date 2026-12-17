@@ -1,7 +1,7 @@
 ---
 slug: granola-alternatives
 title: "The best Granola alternatives"
-description: "The best Granola AI alternatives: Notion, Jamie, Wispr Flow, Fathom, Otter, MacWhisper and abble, compared on bots, price and where your audio goes."
+description: "The best Granola AI alternatives: Notion, Jamie, Wispr Flow, Fathom, Otter and MacWhisper, compared on bots, price and where your audio goes."
 keyword: "granola ai alternatives"
 cluster: "meetings"
 date: "2026-12-11"
@@ -10,24 +10,24 @@ faqs:
   - q: "Does Granola use a bot?"
     a: "No. Granola's docs say the desktop app captures audio directly from your device, so no bot joins your call. The audio goes to Granola's transcription provider in real time and isn't saved afterwards."
   - q: "Is there a free alternative to Granola?"
-    a: "Fathom's free plan lists unlimited recordings and AI summaries, with a bot or, in a beta on the Mac, without one. Otter's free plan gives 300 minutes a month and its desktop app records without a bot, and Jamie's free plan covers 10 AI notes a month. abble has no free plan; it costs $9 once after 7 free days, for unlimited meeting recordings, with transcripts but no AI summaries."
+    a: "Fathom's free plan lists unlimited recordings and AI summaries, with a bot or, in a beta on the Mac, without one. Otter's free plan gives 300 minutes a month and its desktop app records without a bot, and Jamie's free plan covers 10 AI notes a month."
   - q: "Is there a Granola alternative that keeps audio on my Mac?"
-    a: "Yes. MacWhisper says it can process everything locally, and meeting recording is part of its €64 Pro licence. abble transcribes meetings on the Mac, so the audio and transcript stay there, while Granola, Notion, Wispr Flow, Fathom and Otter transcribe in the cloud."
+    a: "Yes. MacWhisper says it can process everything locally, and meeting recording is part of its €64 Pro licence. Granola, Notion, Wispr Flow, Fathom and Otter transcribe in the cloud."
   - q: "Does Granola have dictation?"
     a: "Yes. Granola's voice typing lets you hold fn on a Mac and dictate into any app, free for all Granola users with unlimited words, and it's in beta on Mac, Windows, iPhone and Android. Your audio goes to Granola's transcription and AI providers."
 ---
 
 Granola got the hard part right. You jot rough lines during a call, and later it turns them into proper notes from the transcript, with no bot in the room. So people looking for Granola alternatives usually want to fix one thing: the free plan's 30 days of history, the cloud, or where notes end up.
 
-The best Granola AI alternatives are Notion, Jamie and Wispr Flow's Notetaker if you want AI notes with no bot, Fathom and Otter if you'd like a bot for some calls and none for others, and MacWhisper or abble if you want the audio to stay on your Mac.
+The best Granola AI alternatives are Notion, Jamie and Wispr Flow's Notetaker if you want AI notes with no bot, Fathom and Otter if you'd like a bot for some calls and none for others, and MacWhisper if you want the audio to stay on your Mac.
 
-I'm building abble, so weigh that part accordingly. We checked every fact below on each vendor's own pages on 11 December 2026, and our guide to [AI note takers that don't join your call](/blog/ai-note-taker) has the wider picture.
+I'm building abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings, so it isn't on this list. We checked every fact below on each vendor's own pages on 11 December 2026, and our guide to [AI note takers that don't join your call](/blog/ai-note-taker) has the wider picture.
 
 ## What Granola does well, and where it falls short
 
 Granola's [transcription docs](https://docs.granola.ai/help-center/taking-notes/transcription) say the desktop app captures audio directly from your device, so no bot joins and it works with Zoom, Google Meet, Teams and other call apps. It picks up speaker names from those apps on Mac and Windows. And it runs on Mac, Windows, iPhone, Android and Apple Watch, with free mobile apps.
 
-It also has free voice typing, in [beta](https://docs.granola.ai/help-center/voice-typing/intro): hold fn on a Mac and Granola types into any app, with [unlimited words on every plan](https://www.granola.ai/voice-typing). So dictation is no longer a reason to leave, and if you switch and still want both, look at Wispr Flow, MacWhisper or abble.
+It also has free voice typing, in [beta](https://docs.granola.ai/help-center/voice-typing/intro): hold fn on a Mac and Granola types into any app, with [unlimited words on every plan](https://www.granola.ai/voice-typing). So dictation is no longer a reason to leave, and if you switch and still want both, look at Wispr Flow or MacWhisper.
 
 The reasons people leave are narrower. Basic keeps 30 days of meeting history, and Business is $14 a user a month, billed monthly; yearly billing is only for Enterprise, from $35, on Granola's [pricing page](https://www.granola.ai/pricing).
 
@@ -48,9 +48,8 @@ Prices are per user per month.
 | Fathom | Yes; Mac beta has none | Fathom's cloud | Unlimited recordings, with AI summaries | Premium: $16 billed yearly, $20 monthly |
 | Otter | Yes; desktop app has none | Otter's cloud | 300 minutes a month, 30 per conversation | Pro: $8.33 billed yearly, $16.99 monthly |
 | MacWhisper | No (Pro only) | On your Mac, with local models | No meeting recording | Pro: €64, paid once |
-| abble | No | On your Mac | None; 7 free days, then a $9 bet you win back at 1k views on X | [$9 once](/pricing) |
 
-Everything here except MacWhisper and abble also runs on Windows and phones. abble needs macOS 26 on Apple silicon.
+Everything here except MacWhisper also runs on Windows and phones.
 
 ## AI notes with no bot
 
@@ -96,16 +95,6 @@ MacWhisper is best known for transcribing audio files, and its [Pro licence](htt
 
 MacWhisper says it can process everything locally, without data leaving your Mac. It also does dictation in any app, and its AI features need your own API keys or local models.
 
-### abble
-
-Hold fn and abble types your words into any app. Press fn twice and it records a meeting from the Mac's audio, with any call app and no bot. It transcribes meetings on the Mac, so the audio and transcript stay there, and dictation works offline.
-
-It costs $9 once after 7 free days, with dictation and unlimited meetings, and no subscription. abble also shows Claude Code's questions and permission requests as cards in the notch.
-
-Granola is better in clear ways. It writes AI notes, while abble makes a transcript. It has shared folders, speaker names and integrations for teams, and it runs on far more devices.
-
-Its voice typing is free with no word limit, while abble costs $9 once.
-
 ## Get consent before you record
 
 Granola's advice fits every tool here: "We recommend always asking for permission before transcribing others." With no bot, the meeting app shows nobody a notice, so say it at the start and stop if anyone objects.
@@ -116,9 +105,7 @@ Granola can send an automated chat message, and Notion can play a consent messag
 
 If your team lives in Notion, use its Notetaker. If your data must stay in the EU, use Jamie. For dictation and meeting notes in one subscription, Wispr Flow. For a strong free plan with a bot some of the time, Fathom or Otter.
 
-To keep meeting audio on your Mac, pick MacWhisper at €64 paid once, or abble at $9 once with dictation built in. And if you like Granola's AI notes, stay. None of the local options write them for you.
-
-If abble fits, check [abble's pricing](/pricing) or [download it](/download) and use it free for 7 days.
+To keep meeting audio on your Mac, pick MacWhisper at €64 paid once. And if you like Granola's AI notes, stay. MacWhisper doesn't write them for you.
 
 ## Sources
 

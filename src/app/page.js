@@ -4,7 +4,6 @@ import Features from '@/components/home/features';
 import Love from '@/components/home/love';
 import Works from '@/components/home/works';
 import Faq from '@/components/ui/faq';
-import Left from '@/components/ui/left';
 import Plans from '@/components/ui/plans';
 import { BET, PRICE, launch, now, reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
@@ -53,7 +52,7 @@ const FAQS = [
 export default function Home() {
   return (
     <div className="home">
-      <Hero note={sale ? <>free for 7 days, then <s>{PRICE}</s> {sale.price} once, <Left ends={sale.ends} until={sale.until} /></> : `free for 7 days, then ${PRICE} once`} />
+      <Hero note={sale ? `free for 7 days, then ${sale.price} once (launch price, ends ${sale.short})` : `free for 7 days, then ${PRICE} once`} />
 
       <Works />
 

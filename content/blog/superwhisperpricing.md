@@ -50,9 +50,9 @@ The plans page pitches monthly at $8.49 for trying Pro features. Yearly is $84.9
 | Superwhisper Pro, monthly | $8.49 a month | $101.88 | $305.64 | $509.40 |
 | Superwhisper Pro, yearly | $84.99 a year | $84.99 | $254.97 | $424.95 |
 | Superwhisper Pro, lifetime | $249.99 once | $249.99 | $249.99 | $249.99 |
-| abble | $14.99 once | $14.99 | $14.99 | $14.99 |
+| abble | {price} once | {price} | {price} | {price} |
 
-The totals assume today's prices hold, and leave out abble's 7 free days and the $14.99 you can get back with a post on X. abble's $14.99 covers every 1.x update.
+The totals assume today's prices hold, and leave out abble's 7 free days and the {price} you can get back with a post on X. abble's {price} covers every 1.x update.
 
 Lifetime costs a little less than three yearly payments, and about the same as 30 monthly ones. So I'd read the table this way: if you're unsure you'll still use it in two years, pay yearly. If you're sure you will in three, lifetime is the cheaper path, and it keeps paying off after that.
 
@@ -74,7 +74,7 @@ At list price, three years of yearly Pro is $254.97 and lifetime is $249.99, clo
 
 ## How it compares with abble
 
-abble is $14.99, once, after 7 free days with no card needed. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code in the notch. Both are one-time prices, then: $14.99 for abble against $249.99 for Superwhisper's lifetime licence, or $84.99 a year for its yearly plan. If your post about abble on X, in your own words with the link, hits 1k views, you [get your $14.99 back](/post).
+abble is {price}, once, after 7 free days with no card needed. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code in the notch. Both are one-time prices, then: {price} for abble against $249.99 for Superwhisper's lifetime licence, or $84.99 a year for its yearly plan. If your post about abble on X, in your own words with the link, hits 1k views, you [get your {price} back](/post).
 
 Free is where Superwhisper wins. Its free plan gives you unlimited dictation on local models, and abble has no free plan at all.
 
@@ -84,7 +84,7 @@ The price gap buys real things. Superwhisper runs on Mac, Windows, iPhone, Andro
 
 Start on Superwhisper's free plan if you use one Apple silicon Mac and mostly dictate. If you need Pro and you're sure you'll keep it three years or more, buy lifetime; otherwise pay yearly. Skip monthly unless you're testing one Pro feature for a few weeks, and if you're a student, email for the 40% first.
 
-If you're on a Mac and also want Claude Code in the notch for $14.99, once, see [abble's pricing](/pricing), or [download it](/download) and use it free for 7 days. To see how another rival prices the same job, read [Wispr Flow pricing](/blog/wispr-flow-pricing), and for every other option, our [list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+If you're on a Mac and also want Claude Code in the notch for {price}, once, see [abble's pricing](/pricing), or [download it](/download) and use it free for 7 days. To see how another rival prices the same job, read [Wispr Flow pricing](/blog/wispr-flow-pricing), and for every other option, our [list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

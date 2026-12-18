@@ -1,18 +1,21 @@
+'use client';
+
 import Link from 'next/link';
 import AppleMark from '@/components/ui/applemark';
 import Clock from '@/components/ui/clock';
 import Cost from '@/components/ui/cost';
-import { PRICE, india, reach } from '@/lib/pricing';
+import { usePrices } from '@/components/ui/prices';
+import { reach } from '@/lib/pricing';
 
 export default function Plans({ clock = false, onPick }) {
-  const deal = india();
+  const { price, deal } = usePrices();
   return (
     <>
       <div className="plan">
         {deal && <p className="plan-tag india">launch price, {clock ? <Clock /> : `ends ${deal.short}`}</p>}
         <p className="price">
-          {deal && <span className="india"><b>{deal.price}</b><s><span className="sr">regular </span>{PRICE}</s></span>}
-          <b className={deal ? 'world' : undefined}>{PRICE}</b>
+          {deal && <span className="india"><b>{deal.price}</b><s><span className="sr">regular </span>{price}</s></span>}
+          <b className={deal ? 'world' : undefined}>{price}</b>
           <span>once</span>
         </p>
         <ul className="plan-list">

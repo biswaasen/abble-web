@@ -1,9 +1,11 @@
+'use client';
+
 import Link from 'next/link';
 import XMark from '@/components/ui/xmark';
-import { india } from '@/lib/pricing';
+import { usePrices } from '@/components/ui/prices';
 
 export default function Offer({ local = true }) {
-  const deal = india();
+  const { deal } = usePrices();
   return (
     <>
       {local && deal && <Link className="offer india" href="/pricing">india launch price, {deal.price} till {deal.short} ›</Link>}

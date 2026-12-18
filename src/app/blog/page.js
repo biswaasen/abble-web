@@ -11,8 +11,8 @@ export const metadata = pageMeta({
   path: '/blog',
 });
 
-export default function Blog() {
-  const posts = [...getAll('blog'), ...getAll('vs')];
+export default async function Blog() {
+  const posts = [...(await getAll('blog')), ...(await getAll('vs'))];
   const featured = posts.find((p) => p.featured) || posts[0];
   const groups = Object.entries(CLUSTERS)
     .map(([key, name]) => ({ key, name, posts: posts.filter((p) => p.cluster === key && p !== featured) }))

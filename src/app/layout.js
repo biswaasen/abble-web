@@ -2,6 +2,8 @@ import { Analytics } from '@vercel/analytics/next';
 import Banner from '@/components/layout/banner';
 import Nav from '@/components/layout/nav';
 import Footer from '@/components/layout/footer';
+import Prices from '@/components/ui/prices';
+import { pricing } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 import { JsonLd, siteJsonLd } from '@/lib/seo';
 import './globals.css';
@@ -30,7 +32,8 @@ const REGION = "document.documentElement.dataset.region=/(^|; )region=in(;|$)/.t
 
 export const revalidate = 600;
 
-export default function RootLayout({ children }) {
+export default async function RootLayout({ children }) {
+  const prices = await pricing();
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
@@ -43,11 +46,13 @@ export default function RootLayout({ children }) {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" />
       </head>
       <body>
-        <JsonLd data={siteJsonLd()} />
-        <Banner />
-        <Nav />
-        <main>{children}</main>
-        <Footer />
+        <JsonLd data={siteJsonLd(prices.price)} />
+        <Prices value={prices}>
+          <Banner />
+          <Nav />
+          <main>{children}</main>
+          <Footer />
+        </Prices>
         <Analytics />
       </body>
     </html>

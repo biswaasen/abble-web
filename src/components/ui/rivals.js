@@ -1,17 +1,17 @@
 import Link from 'next/link';
-import { PRICE, RIVALS, india } from '@/lib/pricing';
+import { RIVALS, pricing } from '@/lib/pricing';
 
 const PING = 'pings you when your agent needs you';
 
-export default function Rivals() {
-  const deal = india();
+export default async function Rivals() {
+  const { price, deal } = await pricing();
   return (
     <div className="rivals">
       <div className="rival us">
         <p className="rival-name"><img src="/mascot96.png" alt="" width="24" height="24" />abble</p>
         <p className="rival-price">
-          {deal && <span className="india"><s><span className="sr">regular </span>{PRICE}</s><b>{deal.price}</b></span>}
-          <b className={deal ? 'world' : undefined}>{PRICE}</b>once
+          {deal && <span className="india"><s><span className="sr">regular </span>{price}</s><b>{deal.price}</b></span>}
+          <b className={deal ? 'world' : undefined}>{price}</b>once
         </p>
         <ul>
           <li className="yes">{PING}<span className="sr">: yes</span></li>

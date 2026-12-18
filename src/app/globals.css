@@ -384,15 +384,11 @@ html[data-region='in'] .world, html:not([data-region='in']) .india { display: no
 .bet-steps p { margin-top: 6px; font-size: 15px; line-height: 1.4; color: #424245; }
 .bet-steps p a { color: var(--blue); }
 .bet-steps .gbtn { margin-top: 14px; }
-.paste-box { margin-top: 56px; padding: 28px; border-radius: 22px; background: #fff; box-shadow: var(--soft); text-align: center; }
-.paste-box h2 { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
-.paste-box > p { margin-top: 8px; font-size: 15px; line-height: 1.45; color: #424245; text-wrap: balance; }
-.paste { display: flex; gap: 10px; margin-top: 20px; }
-.paste input { flex: 1; min-width: 0; padding: 0 16px; border: 0; border-radius: 14px; background: var(--alt); box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); font: inherit; font-size: 16px; }
-.paste input:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
-.paste .gbtn { font-size: 17px; }
-.paste .gbtn:disabled { opacity: 0.35; cursor: default; }
-.paste-box + .note { margin-top: 18px; }
+.mail-box { margin-top: 56px; padding: 28px; border-radius: 22px; background: #fff; box-shadow: var(--soft); text-align: center; }
+.mail-box h2 { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+.mail-box > p { margin-top: 8px; font-size: 15px; line-height: 1.45; color: #424245; text-wrap: balance; }
+.mail-box .gbtn { margin-top: 20px; }
+.mail-box + .note { margin-top: 18px; }
 
 .topics { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 32px; }
 .topics a { padding: 9px 15px; border-radius: 12px; background: #fff; box-shadow: var(--soft); font-size: 15px; font-weight: 500; text-transform: lowercase; transition: box-shadow 0.3s var(--ease), transform 0.3s var(--ease); }
@@ -647,7 +643,5 @@ body:has(.home) .foot { background: #fafafa; }
   .hero2 h1 { font-size: min(40px, 8.4vw); }
   .handoff { display: inline-block; }
   .bet-steps { grid-template-columns: 1fr; }
-  .paste { flex-direction: column; }
-  .paste input { height: 52px; }
   .tweet-text { font-size: 17.5px; }
 }

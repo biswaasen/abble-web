@@ -7,7 +7,7 @@ export const SITE = {
   founder: 'Biswa',
   requirements: 'macOS 26 or later on a Mac with Apple silicon',
   download: 'https://abble.abbleapp.workers.dev/abble.dmg',
-  api: 'https://abble.abbleapp.workers.dev',
+  api: (process.env.ABBLE_API || 'https://abble.abbleapp.workers.dev').replace(/\/$/, ''),
   hunt: 'https://www.producthunt.com/posts/abble',
   unblock: 'xattr -cr /Applications/abble.app && open -a abble',
 };

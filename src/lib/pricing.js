@@ -1,22 +1,20 @@
-export const PRICING = {
-  currency: 'USD',
-  price: 14.99,
-};
-
-const INDIA = { price: 4.99, ends: '2026-12-30T23:59:00+05:30', day: '2026-12-30' };
+import { SITE } from '@/lib/site';
 
 const VIEWS = 1000;
 
-export const PRICE = `$${PRICING.price}`;
+const money = (value) => typeof value === 'string' && value.length <= 12 && /^\D{0,4}\d[\d.,]*$/.test(value);
+
+const day = (ends) => new Date(ends).toLocaleDateString('en-US', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' }).toLowerCase();
+
+export async function pricing() {
+  const response = await fetch(`${SITE.api}/price`, { next: { revalidate: 300 } });
+  const { price, deal } = response.ok ? await response.json() : {};
+  if (!money(price)) throw new Error('pricing');
+  const live = deal?.country === 'IN' && money(deal.price) && Date.parse(deal.ends) > Date.now();
+  return { price, deal: live ? { price: deal.price, ends: deal.ends, short: day(deal.ends) } : null };
+}
 
 export const reach = () => (VIEWS % 1000 === 0 ? `${VIEWS / 1000}k` : VIEWS.toLocaleString('en-US'));
-
-export function india() {
-  if (Date.now() >= Date.parse(INDIA.ends)) return null;
-  const day = new Date(`${INDIA.day}T12:00:00Z`);
-  const short = day.toLocaleDateString('en-US', { day: 'numeric', month: 'short', timeZone: 'UTC' }).toLowerCase();
-  return { price: `$${INDIA.price}`, short, ends: INDIA.ends };
-}
 
 export function left(ms) {
   const hours = Math.max(1, Math.floor(ms / 3600000));

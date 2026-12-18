@@ -1,20 +1,23 @@
 import Link from 'next/link';
 import Copy from '@/components/ui/copy';
 import Cost from '@/components/ui/cost';
-import Paste from '@/components/ui/paste';
 import XMark from '@/components/ui/xmark';
-import { PRICE, reach } from '@/lib/pricing';
+import { pricing, reach } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 const INTENT = 'https://x.com/intent/post?url=https%3A%2F%2Fabble.si&via=ogbiswa';
 const EXAMPLE = 'my mac notch now pings me when claude code needs me. abble.si by @ogbiswa';
+const MAIL = `mailto:${SITE.email}?subject=${encodeURIComponent('my abble post')}&body=${encodeURIComponent('my post on x: ')}`;
 
-export const metadata = pageMeta({
-  title: `Post About abble on X, Get Your ${PRICE} Back`,
-  description: `Buy abble for ${PRICE}, post about it on X with a short screen recording, and when the post hits ${reach()} views, get your ${PRICE} back.`,
-  path: '/post',
-});
+export async function generateMetadata() {
+  const { price } = await pricing();
+  return pageMeta({
+    title: `Post About abble on X, Get Your ${price} Back`,
+    description: `Buy abble for ${price}, post about it on X with a short screen recording, and when the post hits ${reach()} views, get your ${price} back.`,
+    path: '/post',
+  });
+}
 
 export default function Post() {
   const count = reach();
@@ -43,7 +46,7 @@ export default function Post() {
             <li>
               <span>3</span>
               <b>hit {count} views</b>
-              <p><a href="#paste">paste your link below</a>.</p>
+              <p><a href={MAIL}>then email us the link</a>.</p>
             </li>
           </ol>
 
@@ -67,15 +70,12 @@ export default function Post() {
             <Copy text={EXAMPLE} />
           </div>
 
-          <div className="paste-box" id="paste">
-            <h2>paste your post link</h2>
-            <p>at {count} views. send it from the email you sign in to abble with. we check it by hand, usually within a day.</p>
-            <Paste email={SITE.email} />
+          <div className="mail-box" id="email">
+            <h2>email us your post link</h2>
+            <p>at {count} views, send it to {SITE.email} from the email you sign in to abble with. we check it by hand, usually within a day.</p>
+            <a className="gbtn" href={MAIL}>email {SITE.email}</a>
           </div>
           <p className="note">public post, mentions abble, stays up. one per person.</p>
-          <p className="note">
-            or email <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('my abble post')}`}>{SITE.email}</a>
-          </p>
         </div>
       </section>
     </div>

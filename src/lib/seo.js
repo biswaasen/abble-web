@@ -1,5 +1,4 @@
 import { SITE } from '@/lib/site';
-import { PRICING } from '@/lib/pricing';
 
 export function pageMeta({ title, description, path, type = 'website', noindex = false }) {
   const withBrand = `${title} | ${SITE.name}`.length <= 60;
@@ -13,7 +12,7 @@ export function pageMeta({ title, description, path, type = 'website', noindex =
   };
 }
 
-export function siteJsonLd() {
+export function siteJsonLd(price) {
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -46,7 +45,7 @@ export function siteJsonLd() {
         url: SITE.url,
         image: `${SITE.url}/icon512.png`,
         publisher: { '@id': `${SITE.url}/#organization` },
-        offers: { '@type': 'Offer', name: 'abble, one-time purchase', price: String(PRICING.price), priceCurrency: PRICING.currency },
+        offers: { '@type': 'Offer', name: 'abble, one-time purchase', price: price.replace(/[^\d.]/g, ''), priceCurrency: 'USD' },
       },
     ],
   };

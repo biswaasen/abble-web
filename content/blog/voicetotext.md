@@ -33,7 +33,7 @@ We read each vendor's pricing page, help centre and docs on 11 December 2026 and
 | Windows voice typing | Windows 10 and 11 | Free | No |
 | Windows voice access | Windows 11 (22H2 or later) | Free | Yes, after a download |
 | Gboard voice typing | Android | Free | Not stated by Google |
-| abble (ours) | Mac, macOS 26 on Apple silicon | [$14.99 once](/pricing) | Yes, on the Mac |
+| abble (ours) | Mac, macOS 26 on Apple silicon | [{price} once](/pricing) | Yes, on the Mac |
 | Superwhisper | Mac, Windows, iPhone, Android | Free; Pro $8.49 a month, $84.99 a year or $249.99 once | Yes, with local models |
 | Wispr Flow | Mac, Windows, iPhone, Android | Free with a weekly limit; Pro $15 a month, or $12 a month yearly | No |
 | VoiceInk | Mac, plus a separate iPhone and iPad app | $25 to $159 once, for the Mac | Yes, with local models |
@@ -46,7 +46,7 @@ abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is paste
 
 It also does something most dictation apps don't. Claude Code's questions, permission requests and plans drop from the notch as cards you answer with a click or by holding fn and speaking. Risky commands still need a click.
 
-It costs $14.99 once, with no subscription, and Claude Code in the notch is included. There's no free plan, but if your public post about abble on X hits 1k views, you [get your $14.99 back](/post). It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. You can [download abble](/download) now and use it free for 7 days, no card needed.
+It costs {price} once, with no subscription, and Claude Code in the notch is included. There's no free plan, but if your public post about abble on X hits 1k views, you [get your {price} back](/post). It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. You can [download abble](/download) now and use it free for 7 days, no card needed.
 
 If you dictate only now and then, Apple Dictation is already on your Mac. Turn it on under Keyboard in System Settings, then press the Microphone key or your shortcut. Apple listed 48 languages and regions with dictation on the device in macOS 27. It stops after 30 seconds of silence and listens for one language at a time. Our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) has every step.
 

@@ -5,7 +5,7 @@ import Buy from '@/components/ui/buy';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { BUY } from '@/lib/buy';
-import { PRICE, india } from '@/lib/pricing';
+import { usePrices } from '@/components/ui/prices';
 
 const LINKS = [
   ['/#claude-code', 'agents'],
@@ -28,7 +28,7 @@ export default function Nav() {
   const top = useRef(null);
   const [open, setOpen] = useState(false);
   const [buy, setBuy] = useState(false);
-  const deal = india();
+  const { price, deal } = usePrices();
   const on = (href) => (path === href || path.startsWith(`${href}/`) ? 'page' : undefined);
   const close = () => setOpen(false);
   const show = () => {
@@ -77,7 +77,7 @@ export default function Nav() {
             <span className="pill-icon" aria-hidden="true"><i /><i /></span>menu
           </button>
           <button type="button" className="pill-buy" onClick={show}>
-            buy · {deal && <span className="india">{deal.price}</span>}<span className={deal ? 'world' : undefined}>{PRICE}</span>
+            buy · {deal && <span className="india">{deal.price}</span>}<span className={deal ? 'world' : undefined}>{price}</span>
           </button>
         </div>
         <div className="bar-r">

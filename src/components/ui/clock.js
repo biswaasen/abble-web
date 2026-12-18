@@ -1,11 +1,12 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { india, left } from '@/lib/pricing';
+import { usePrices } from '@/components/ui/prices';
+import { left } from '@/lib/pricing';
 
 export default function Clock() {
   const [now, setNow] = useState(null);
-  const deal = india();
+  const { deal } = usePrices();
   useEffect(() => {
     const tick = () => setNow(Date.now());
     tick();

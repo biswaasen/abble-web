@@ -1,8 +1,8 @@
 import { getAll, pathOf } from '@/lib/content';
 import { SITE } from '@/lib/site';
 
-export default function sitemap() {
-  const posts = [...getAll('vs'), ...getAll('blog')];
+export default async function sitemap() {
+  const posts = [...(await getAll('vs')), ...(await getAll('blog'))];
   const latest = posts.reduce((d, p) => ((p.updated || p.date) > d ? p.updated || p.date : d), '2026-12-11');
   const pages = [
     { path: '/', priority: 1, changeFrequency: 'weekly', lastModified: latest },

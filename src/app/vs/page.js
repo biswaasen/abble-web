@@ -9,8 +9,8 @@ export const metadata = pageMeta({
   path: '/vs',
 });
 
-export default function Compare() {
-  const posts = getAll('vs');
+export default async function Compare() {
+  const posts = await getAll('vs');
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Compare', path: '/vs' }])} />

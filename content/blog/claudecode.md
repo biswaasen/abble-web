@@ -76,7 +76,7 @@ When Claude Code asks a question, wants permission or proposes a plan, a blue ca
 
 One rule we didn't bend: risky commands like `rm -rf` or `sudo` need a click. A word said across the room shouldn't be enough to delete a folder.
 
-abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. abble costs $14.99 once after 7 free days, with the Claude Code cards and dictation both included and no subscription; see [pricing](/pricing).
+abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. abble costs {price} once after 7 free days, with the Claude Code cards and dictation both included and no subscription; see [pricing](/pricing).
 
 Dictation runs on the Mac, with an on-device speech model and Apple's speech engine as a backup, so the audio never leaves your Mac and it works offline. The Claude Code cards stay on the Mac too.
 
@@ -94,7 +94,7 @@ You switch to your browser. In plan mode, a card shows Claude's plan, and you ho
 | Where audio goes | Anthropic's servers | On the Mac, many languages | On the Mac |
 | Answers Claude's questions | No | No | Yes, from the notch |
 | Needs | A Claude.ai account | Nothing extra | macOS 26, Apple silicon |
-| Cost | Included, not counted against usage | Free | [$14.99 once](/pricing) |
+| Cost | Included, not counted against usage | Free | [{price} once](/pricing) |
 
 Only `/voice` runs on Linux and Windows, so start there if that's your system, or if you only want to speak prompts. If you want your speech to stay on your Mac, use macOS Dictation or an app that runs on the device. If you run long sessions and switch away while Claude works, the notch cards save you the trips back.
 

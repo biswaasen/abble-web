@@ -214,7 +214,7 @@ export default function Hero() {
     <section className="hero2">
       <div className="hero2-text">
         <Offer local={false} />
-        <h1>abble pings you when <br />your <em>agent</em> <Flip /> needs you.</h1>
+        <h1>abble pings you when <br />your <Flip /> <em>agent</em> needs you.</h1>
         <p className="lede">answer with your voice or a click. hold fn to type anywhere too.</p>
         <div className="cta2">
           <a className="gbtn" href="/download"><AppleMark size={20} />download</a>

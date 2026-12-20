@@ -324,10 +324,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .app-icon { width: 96px; height: 96px; margin: 0 auto 24px; }
 .page-hero .offer { margin-bottom: 22px; }
 .gbtn.get { margin: 40px 0 28px; }
-.cmd { display: flex; align-items: center; gap: 10px; max-width: 540px; margin: 12px auto 18px; padding: 6px 6px 6px 18px; border-radius: 14px; background: #111113; }
+.cmd { display: flex; align-items: center; gap: 10px; width: 100%; max-width: 540px; margin: 12px auto 18px; padding: 6px 6px 6px 18px; border: 0; border-radius: 14px; background: #111113; font: inherit; cursor: pointer; }
 .cmd code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; text-align: left; color: #f5f5f7; font: 14px/1.6 var(--mono); }
-.cmd button { flex: none; padding: 8px 14px; border: 0; border-radius: 10px; background: #2c2c30; color: #fff; font: inherit; font-size: 14px; cursor: pointer; }
-.cmd button:hover { background: #3a3a3f; }
+.cmd span { flex: none; padding: 8px 14px; border-radius: 10px; background: #2c2c30; color: #fff; font-size: 14px; }
+.cmd:hover span { background: #3a3a3f; }
+.page-hero .cmd { max-width: 600px; margin: 40px auto 28px; padding: 9px 9px 9px 24px; border-radius: 18px; }
+.page-hero .cmd code { font-size: 16px; }
+.page-hero .cmd span { min-width: 88px; padding: 12px 18px; background: #fff; color: #111113; font-size: 16px; font-weight: 500; }
+.page-hero .cmd:hover span { background: #ececef; }
+.page-hero .fineprint + .gbtn { margin-top: 26px; }
 
 .page { background: #fafafa; }
 .page-hero .sh { font-size: clamp(44px, 6vw, 80px); }
@@ -381,6 +386,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .steps b { display: inline-grid; place-items: center; min-width: 40px; height: 34px; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14), 0 3px 0 #c7c7cc; font-size: 15px; font-weight: 600; }
 .steps h3 { margin-top: 20px; font-size: 22px; line-height: 1.2; font-weight: 500; letter-spacing: -0.02em; }
 .steps p { margin-top: 8px; font-size: 16px; line-height: 1.5; color: var(--muted); text-wrap: pretty; }
+
+#open { scroll-margin-top: 60px; }
+.install { max-width: 720px; margin: 0 auto; padding: 0; list-style: none; border-radius: 24px; background: #fff; box-shadow: var(--card); }
+.install li { position: relative; padding: 30px 32px 30px 96px; }
+.install li + li { border-top: 1px solid rgba(0, 0, 0, 0.07); }
+.install b { position: absolute; left: 32px; top: 28px; display: grid; place-items: center; min-width: 40px; height: 34px; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14), 0 3px 0 #c7c7cc; font-size: 15px; font-weight: 600; }
+.install h3 { font-size: 22px; line-height: 1.3; font-weight: 500; letter-spacing: -0.02em; }
+.install p { margin-top: 6px; font-size: 16px; line-height: 1.5; color: var(--muted); text-wrap: pretty; }
+.install .cmd { max-width: none; margin: 16px 0 14px; }
+.install summary { font-size: 15px; color: var(--blue); cursor: pointer; list-style: none; }
+.install summary::-webkit-details-marker { display: none; }
 
 .sh s { margin-right: 0.08em; font-size: 0.42em; font-weight: 500; letter-spacing: -0.02em; color: var(--muted-2); text-decoration-thickness: 0.07em; vertical-align: 0.5em; }
 .claim { padding: 0 0 140px; }
@@ -573,6 +589,9 @@ body:has(.home) .foot { background: #fafafa; }
   .ic { display: none; }
   .wrap, .medium, .narrow { width: calc(100% - 32px); }
   .steps, .posts { grid-template-columns: 1fr; }
+  .install li { padding: 76px 22px 24px; }
+  .install b { left: 22px; top: 24px; }
+  .install .cmd code { font-size: 13px; }
   .plan { padding: 28px 24px; }
   .plan .price { font-size: 52px; gap: 10px; }
   .faq summary { padding: 20px 0; font-size: 17.5px; line-height: 23px; }

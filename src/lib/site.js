@@ -10,5 +10,6 @@ export const SITE = {
   download: 'https://abble.abbleapp.workers.dev/abble.dmg',
   api: (process.env.ABBLE_API || 'https://abble.abbleapp.workers.dev').replace(/\/$/, ''),
   hunt: 'https://www.producthunt.com/posts/abble',
+  install: 'curl -fsSL https://abble.si/install.sh | sh',
   unblock: 'xattr -cr /Applications/abble.app && open -a abble',
 };

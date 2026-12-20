@@ -2,9 +2,8 @@ import Copy from '@/components/ui/copy';
 
 export default function Command({ text }) {
   return (
-    <div className="cmd">
+    <Copy text={text}>
       <code>{text}</code>
-      <Copy text={text} />
-    </div>
+    </Copy>
   );
 }

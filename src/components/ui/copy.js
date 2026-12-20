@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-export default function Copy({ text }) {
+export default function Copy({ text, children }) {
   const [copied, setCopied] = useState(false);
 
   async function copy() {
@@ -11,5 +11,10 @@ export default function Copy({ text }) {
     setTimeout(() => setCopied(false), 1600);
   }
 
-  return <button type="button" onClick={copy}>{copied ? 'copied' : 'copy'}</button>;
+  return (
+    <button type="button" className="cmd" onClick={copy}>
+      {children}
+      <span aria-live="polite">{copied ? 'copied' : 'copy'}</span>
+    </button>
+  );
 }

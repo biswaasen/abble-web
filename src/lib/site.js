@@ -6,6 +6,7 @@ export const SITE = {
     "abble pings you in your Mac's notch when your AI agent needs you. Claude Code's questions, commands and plans drop from the notch: answer with a click, or hold fn and talk. Dictation runs on your Mac, so you can talk back in any app.",
   founder: 'Biswa',
   requirements: 'macOS 26 or later on a Mac with Apple silicon',
+  needs: 'macOS 26 or later, apple silicon',
   download: 'https://abble.abbleapp.workers.dev/abble.dmg',
   api: (process.env.ABBLE_API || 'https://abble.abbleapp.workers.dev').replace(/\/$/, ''),
   hunt: 'https://www.producthunt.com/posts/abble',

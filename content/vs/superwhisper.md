@@ -5,7 +5,7 @@ description: "abble vs Superwhisper for Mac dictation, compared on price, offlin
 keyword: "superwhisper"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2026-12-20"
 rival: "Superwhisper"
 faqs:
   - q: "How much does Superwhisper cost?"
@@ -13,7 +13,7 @@ faqs:
   - q: "Does Superwhisper work offline?"
     a: "Yes, with its local voice models. Superwhisper's docs say AI formatting only works offline with its local S1-mini model in Message or Mail mode, and other AI processing needs the internet."
   - q: "Is abble cheaper than Superwhisper?"
-    a: "After two months, yes. abble costs {price} once, with no subscription, after 7 free days. Superwhisper Pro is $8.49 a month, $84.99 a year or $249.99 once for a lifetime licence. Superwhisper also has a free plan and abble doesn't."
+    a: "After two months, yes. abble costs {price} once, with no subscription and a 7 day money back guarantee. Superwhisper Pro is $8.49 a month, $84.99 a year or $249.99 once for a lifetime licence. Superwhisper also has a free plan and abble doesn't."
   - q: "Does abble run on Windows or iPhone like Superwhisper?"
     a: "No. abble is a Mac app that needs macOS 26 on Apple silicon. Superwhisper runs on Mac, Windows, iPhone, Android and Linux."
 ---
@@ -29,8 +29,8 @@ We make abble, so this comparison is written by us, about a rival. I've tried to
 | | abble | Superwhisper |
 | --- | --- | --- |
 | Price | [{price} once](/pricing) | Free, or Pro at $8.49 a month, $84.99 a year or $249.99 once |
-| Free plan | None; 7 free days, then {price}, which you get back if your post on X hits 1k views | Unlimited dictation with local Whisper models, up to two modes without AI, and a Pro trial of 3,000 words |
-| How you dictate | Hold fn, talk, let go | Hold the right Command key by default, or press Option and Space to start and stop |
+| Free plan | None; {price} once, with a 7 day money back guarantee | Unlimited dictation with local Whisper models, up to two modes without AI, and a Pro trial of 3,000 words |
+| How you dictate | Hold fn, talk, let go, or double-press fn to start and stop | Hold the right Command key by default, or press Option and Space to start and stop |
 | Speech engine | An on-device speech model on the Mac, with Apple's engine as a backup | Local models (Whisper, plus Parakeet and Cohere Transcribe on Pro) or cloud models |
 | Works offline | Yes | Yes, with a local model |
 | AI formatting | Planned | AI modes on Pro |
@@ -38,7 +38,7 @@ We make abble, so this comparison is written by us, about a rival. I've tried to
 | Transcribing files | No | Yes, on Pro |
 | Claude Code | Questions and permission prompts drop from the notch as cards | Not described on the pages we read |
 | Platforms | macOS 26 on Apple silicon only | macOS 14 or later (Apple silicon or Intel), Windows, iPhone, Android, Linux |
-| Available today | Yes, free for 7 days | Yes |
+| Available today | Yes | Yes |
 
 ## What they have in common
 
@@ -48,7 +48,7 @@ Both work in any text field, from Slack and Gmail to Notion, Cursor and Terminal
 
 Superwhisper's [plans page](https://superwhisper.com/docs/billing/plans) lists Pro at $8.49 a month, $84.99 a year or $249.99 once. Every option has the same features, and only the billing differs. One licence covers all your devices, with no limit on Macs or Windows PCs. Students and nonprofits get 40% off if they ask before buying, and the [pricing page](https://superwhisper.com/pricing) offers a refund within 14 days.
 
-abble is {price} once, after 7 free days with no card needed. It's a one-time purchase with no subscription, yours to keep with every 1.x update. If your post about abble on X hits 1k views, you [get your {price} back](/post).
+abble is {price} once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update. Pay the full {price}, and if your post about abble on X hits 1k views, you [get it back](/post).
 
 Take an example. Say you dictate every day for three years. Superwhisper Pro billed yearly comes to $254.97, or $249.99 if you bought the lifetime licence on day one. abble comes to {price}, whether you use it for three years or ten. Both now let you pay once and be done, and abble's one payment is the smaller one. If you'd rather pay nothing at all, Superwhisper's free plan does that, as long as local models without AI modes are enough for you.
 
@@ -66,7 +66,7 @@ Superwhisper does more today, and in plenty of places it's ahead.
 
 The biggest is choice. You get local Whisper models on the free plan, Parakeet and Cohere Transcribe on Pro, cloud models, and your own API keys, where abble picks for you: its own on-device model, with Apple's engine as a backup. Superwhisper also has AI modes now, built in for messages, email and more, plus custom modes with your own instructions. abble's AI clean up is planned, not shipped.
 
-It has a free plan, with unlimited dictation on local models, while abble has none and costs {price} once after 7 free days. It runs on Windows, iPhone, Android and Linux, plus macOS 14 and Intel Macs, while abble needs macOS 26 on Apple silicon. It lists more than 100 languages, and abble works in one language at a time.
+It has a free plan, with unlimited dictation on local models, while abble has none and costs {price} once, with a 7 day money back guarantee. It runs on Windows, iPhone, Android and Linux, plus macOS 14 and Intel Macs, while abble needs macOS 26 on Apple silicon. It lists more than 100 languages, and abble works in one language at a time.
 
 It records meetings too, on Pro, labelling each speaker and writing a summary with decisions and action items. abble doesn't record meetings. Pro also transcribes audio and video files you already have, which abble doesn't. Add one licence for all your devices, and Superwhisper is a strong buy.
 
@@ -84,7 +84,7 @@ Pick Superwhisper if you want your own models, custom AI modes, file transcripti
 
 Pick abble if you're on a recent Apple silicon Mac, want a lower price than Superwhisper Pro, or use Claude Code.
 
-You can [download abble](/download) today and use it free for 7 days. If you're also looking at Wispr Flow, read our [Superwhisper vs Wispr Flow comparison](/vs/superwhisper-vs-wispr-flow), or go back to the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+You can [download abble](/download) today. It's {price} once, with a 7 day money back guarantee. If you're also looking at Wispr Flow, read our [Superwhisper vs Wispr Flow comparison](/vs/superwhisper-vs-wispr-flow), or go back to the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

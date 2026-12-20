@@ -91,7 +91,7 @@ You hold fn and talk, and the text lands in whatever app you're in. Your speech 
 
 Claude Code's questions, permission requests and plans drop from the MacBook notch as cards you answer with a click or by voice; risky commands still need a click.
 
-It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. It costs {price} once after 7 free days. It's yours to keep, with no subscription.
+It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. It costs {price} once, with a 7 day money back guarantee. It's yours to keep, with no subscription.
 
 ## What a year costs, as an example
 
@@ -103,7 +103,7 @@ If you need to run the Mac by voice, because typing hurts or for accessibility, 
 
 If you want Dragon itself, the closest you'll get on Apple hardware is Dragon Anywhere Mobile on an iPhone or iPad (US and Canada only). Otherwise it's Dragon Professional v16 on a Windows PC.
 
-If Apple's tool misbehaves, see our fixes for [Mac dictation that isn't working](/blog/mac-dictation-not-working). [Apple Dictation vs abble](/vs/apple-dictation) covers when the free tool is enough, and [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) is the full walkthrough. See [abble's pricing](/pricing), or [download abble](/download) and use it free for 7 days.
+If Apple's tool misbehaves, see our fixes for [Mac dictation that isn't working](/blog/mac-dictation-not-working). [Apple Dictation vs abble](/vs/apple-dictation) covers when the free tool is enough, and [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) is the full walkthrough. See [abble's pricing](/pricing), or [download abble](/download). It's {price} once, with a 7 day money back guarantee.
 
 ## Sources
 

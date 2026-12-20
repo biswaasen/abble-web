@@ -4,7 +4,7 @@ import Features from '@/components/home/features';
 import Love from '@/components/home/love';
 import Faq from '@/components/ui/faq';
 import Plans from '@/components/ui/plans';
-import { pricing, reach } from '@/lib/pricing';
+import { once, pricing } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -13,7 +13,7 @@ export async function generateMetadata() {
   return pageMeta({
     title: "abble pings you when your AI agent needs you",
     description:
-      `abble drops Claude Code's questions from your Mac's notch, so you can step away until your agent needs you. Answer with a click, or hold fn and talk. Free for 7 days, then ${price} once.`,
+      `abble drops Claude Code's questions from your Mac's notch, so you can step away until your agent needs you. Answer with a click, or hold fn and talk. ${price} once, yours forever.`,
     path: '/',
   });
 }
@@ -21,7 +21,7 @@ export async function generateMetadata() {
 const faqs = (price, deal) => [
   {
     q: 'What is abble?',
-    a: "abble pings you when your AI agent needs you. When Claude Code asks a question, wants to run a command or has a plan ready, a card drops from your Mac's notch: click the answer, or hold fn and say it. Hold fn in any other app to dictate, so you talk back instead of typing.",
+    a: "abble pings you when your AI agent needs you. When Claude Code asks a question, wants to run a command or has a plan ready, a card drops from your Mac's notch: click the answer, or hold fn and say it. Hold fn in any other app to dictate, or double-press it to go hands-free, so you talk back instead of typing.",
   },
   {
     q: 'Which agents does abble work with?',
@@ -29,12 +29,20 @@ const faqs = (price, deal) => [
   },
   {
     q: 'How much does abble cost?',
-    a: `Free for 7 days with no card. Then ${price} once, and abble is yours forever, with all 1.x updates. No subscription. Post about abble on X, hit ${reach()} views, and you get your ${price} back.`,
-    ...(deal && { india: `Free for 7 days with no card. Then ${deal.price} once, the India launch price until ${deal.short}, and abble is yours forever, with all 1.x updates. No subscription. Post about abble on X, hit ${reach()} views, and you get your ${deal.price} back.` }),
+    a: `${once(price, deal)}, and abble is yours forever, with all 1.x updates. It's not a subscription. There's a 7 day money back guarantee.`,
+  },
+  {
+    q: 'Can I get a refund?',
+    a: `Yes, within 7 days, no questions asked. Email ${SITE.email} or use the link in your receipt.`,
+    link: ['/refund', 'refund policy'],
   },
   {
     q: 'Does abble work offline?',
     a: "Yes. Dictation runs on your Mac with an on-device speech model, and Apple's speech engine as a backup, so it works with no connection.",
+  },
+  {
+    q: 'Can I dictate without holding fn?',
+    a: "Yes. Double-press fn to start and double-press it again to stop, for up to 4 hours. Under 10 minutes, the text is typed where your cursor is. Anything longer is copied and saved in the notch. It hears your Mac's microphone only, so on a call with headphones it won't pick up the other side.",
   },
   {
     q: 'Which Macs does abble work on?',
@@ -46,7 +54,7 @@ const faqs = (price, deal) => [
   },
   {
     q: 'When can I download abble?',
-    a: "Now. Download it, sign in with Google and hold fn to talk. abble is free for 7 days.",
+    a: 'Now. Download it, sign in with Google and pay once. Then hold fn to talk.',
   },
 ];
 
@@ -62,7 +70,7 @@ export default async function Home() {
 
       <section className="pricing2" id="pricing">
         <div className="medium center">
-          <h2 className="sh">free for 7 days. then <em>yours forever</em>.</h2>
+          <h2 className="sh">pay once. <em>yours forever</em>.</h2>
           <Plans />
           <p className="works2"><Link href="/pricing">see pricing ›</Link></p>
         </div>

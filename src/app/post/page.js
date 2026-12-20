@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import Copy from '@/components/ui/copy';
-import Cost from '@/components/ui/cost';
 import XMark from '@/components/ui/xmark';
 import { pricing, reach } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
@@ -14,19 +13,21 @@ export async function generateMetadata() {
   const { price } = await pricing();
   return pageMeta({
     title: `Post About abble on X, Get Your ${price} Back`,
-    description: `Buy abble for ${price}, post about it on X with a short screen recording, and when the post hits ${reach()} views, get your ${price} back.`,
+    description: `Buy abble at the ${price} price, post about it on X with a short screen recording, and when the post hits ${reach()} views, get your ${price} back.`,
     path: '/post',
   });
 }
 
-export default function Post() {
+export default async function Post() {
+  const { price, deal } = await pricing();
   const count = reach();
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Refund on X', path: '/post' }])} />
       <section className="page-hero">
         <div className="wrap">
-          <h1 className="sh">post about abble. get your <em><Cost /></em> back.</h1>
+          <h1 className="sh">post about abble. get your <em>{price}</em> back.</h1>
+          <p className="ss">for the {price} price{deal && `, once the launch price ends ${deal.short}`}.</p>
         </div>
       </section>
 
@@ -35,8 +36,9 @@ export default function Post() {
           <ol className="bet-steps">
             <li>
               <span>1</span>
-              <b>buy abble for <Cost /></b>
+              <b>buy abble for {price}</b>
               <Link href="/download" className="gbtn sm">buy abble</Link>
+              <p className="needs">{SITE.needs}</p>
             </li>
             <li>
               <span>2</span>
@@ -60,7 +62,7 @@ export default function Post() {
             <div className="tweet-foot">
               <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M10 20V5M15 20V9M20 20V14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
               <b>{count}</b> views
-              <span className="tweet-goal">= <Cost /> back</span>
+              <span className="tweet-goal">= {price} back</span>
             </div>
           </figure>
           <div className="claim-go">
@@ -75,7 +77,7 @@ export default function Post() {
             <p>at {count} views, send it to {SITE.email} from the email you sign in to abble with. we check it by hand, usually within a day.</p>
             <a className="gbtn" href={MAIL}>email {SITE.email}</a>
           </div>
-          <p className="note">public post, mentions abble, stays up. one per person.</p>
+          <p className="note">public post, mentions abble, stays up. one per person. for the {price} price only.</p>
         </div>
       </section>
     </div>

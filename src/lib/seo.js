@@ -12,7 +12,7 @@ export function pageMeta({ title, description, path, type = 'website', noindex =
   };
 }
 
-export function siteJsonLd(price) {
+export function siteJsonLd({ price, deal }) {
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -45,7 +45,13 @@ export function siteJsonLd(price) {
         url: SITE.url,
         image: `${SITE.url}/icon512.png`,
         publisher: { '@id': `${SITE.url}/#organization` },
-        offers: { '@type': 'Offer', name: 'abble, one-time purchase', price: price.replace(/[^\d.]/g, ''), priceCurrency: 'USD' },
+        offers: {
+          '@type': 'Offer',
+          name: 'abble, one-time purchase',
+          price: (deal?.price ?? price).replace(/[^\d.]/g, ''),
+          priceCurrency: 'USD',
+          ...(deal && { priceValidUntil: deal.ends }),
+        },
       },
     ],
   };

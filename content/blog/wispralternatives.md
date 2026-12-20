@@ -93,7 +93,7 @@ Your dictation is turned into text on your Mac, by an on-device speech model wit
 
 When Claude Code asks a question or needs permission, a card drops from the notch and you answer with a click or your voice.
 
-It costs **{price}, once** ([pricing](/pricing)), after 7 free days with no card needed. There's no subscription, it's yours to keep with every 1.x update, and it includes Claude Code in the notch. If your post about abble on X, in your own words with the link, hits 1k views, you [get your {price} back](/post).
+It costs **{price}, once** ([pricing](/pricing)), with a 7 day money back guarantee. There's no subscription, it's yours to keep with every 1.x update, and it includes Claude Code in the notch. Pay the full {price}, and if your post about abble on X, in your own words with the link, hits 1k views, you [get it back](/post).
 
 Wispr is ahead in a few places. It has a free plan, and abble doesn't. Its editing is built, and ours is only planned. It detects which of its 100 plus languages you're speaking, while abble uses one at a time, and it runs on Windows and phones. abble needs macOS 26 or later on Apple silicon. More in [abble vs Wispr Flow](/vs/wispr-flow).
 
@@ -105,7 +105,7 @@ Otherwise, I'd start with Apple Dictation, since it's free. If it keeps cutting 
 
 A worked example: say you dictate every day and keep one app for three years. Wispr Flow Pro billed yearly comes to $432, Superwhisper Lifetime is $249.99, abble is {price} once, and VoiceInk on one Mac is $25.
 
-If you want dictation and Claude Code in one Mac app that works offline, that's why we built abble, and you can [download it](/download) and use it free for 7 days. Not set on a Mac? Our roundup of [the best dictation software](/blog/best-dictation-software) covers Windows and phones too.
+If you want dictation and Claude Code in one Mac app that works offline, that's why we built abble, and you can [download it](/download). It's {price} once, with a 7 day money back guarantee. Not set on a Mac? Our roundup of [the best dictation software](/blog/best-dictation-software) covers Windows and phones too.
 
 ## Sources
 

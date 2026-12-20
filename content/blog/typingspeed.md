@@ -96,7 +96,7 @@ If you write a lot, I'd talk the long parts and keep the keyboard for edits. On 
 
 abble, our Mac app, is built for this. Hold fn, talk and let go, and the text lands in any app. It turns speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so it works offline, and you can add your own words and text replacements. It's Mac only, on macOS 26 or later with Apple silicon.
 
-It costs {price}, once, with no subscription. [Download it](/download) and use it free for 7 days, no card needed.
+It costs {price}, once, with no subscription and a 7 day money back guarantee. [Download it here](/download).
 
 ## Sources
 

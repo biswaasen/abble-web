@@ -13,7 +13,7 @@ export default function Privacy() {
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">your voice is <em>yours</em>.</h1>
-          <p className="ss">last updated 15 december 2026.</p>
+          <p className="ss">last updated 20 december 2026.</p>
         </div>
       </section>
       <section className="simple">
@@ -22,8 +22,9 @@ export default function Privacy() {
             <h2>The app</h2>
             <ul>
               <li>
-                <strong>Dictation stays on your Mac.</strong> When you hold fn, abble turns your voice into text on your Mac with an on-device
-                speech model, or with Apple&rsquo;s on-device speech engine as a backup. The audio and the text are not sent to us or anyone else,
+                <strong>Dictation stays on your Mac.</strong> When you dictate, abble turns your voice into text on your Mac with an on-device
+                speech model, or with Apple&rsquo;s on-device speech engine as a backup. It listens only while you hold fn, or between one
+                double-press of fn and the next. The sound is deleted once it&rsquo;s text. The audio and the text are not sent to us or anyone else,
                 so dictation works offline too.
               </li>
               <li>
@@ -32,7 +33,7 @@ export default function Privacy() {
               </li>
               <li>
                 <strong>Your account.</strong> You sign in with Google. abble&rsquo;s server keeps your email, your devices and your purchase, to
-                run your trial and your copy of abble. It never receives your text or audio. If you post about abble on X for the refund,
+                run your copy of abble. It never receives your text or audio. If you post about abble on X for the refund,
                 we keep the link to your post so we can check it.
               </li>
               <li>

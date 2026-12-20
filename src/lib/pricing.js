@@ -10,9 +10,11 @@ export async function pricing() {
   const response = await fetch(`${SITE.api}/price`, { next: { revalidate: 300 } });
   const { price, deal } = response.ok ? await response.json() : {};
   if (!money(price)) throw new Error('pricing');
-  const live = deal?.country === 'IN' && money(deal.price) && Date.parse(deal.ends) > Date.now();
+  const live = money(deal?.price) && Date.parse(deal.ends) > Date.now();
   return { price, deal: live ? { price: deal.price, ends: deal.ends, short: day(deal.ends) } : null };
 }
+
+export const once = (price, deal) => (deal ? `${deal.price} once until ${deal.short}, then ${price} once` : `${price} once`);
 
 export const reach = () => (VIEWS % 1000 === 0 ? `${VIEWS / 1000}k` : VIEWS.toLocaleString('en-US'));
 

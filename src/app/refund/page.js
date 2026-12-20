@@ -1,49 +1,49 @@
 import Link from 'next/link';
-import { reach } from '@/lib/pricing';
+import { pricing, reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'Refund and Cancellation Policy',
-  description: 'Try abble free for 7 days. Bought it and it isn’t for you? Get a full refund within 14 days. No subscription, so nothing to cancel.',
+  description: 'Bought abble and it isn’t for you? Get a full refund within 7 days, no questions asked. No subscription, so nothing to cancel.',
   path: '/refund',
 });
 
-export default function Refund() {
+export default async function Refund() {
+  const { price } = await pricing();
   return (
     <div className="page">
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">refunds, <em>simply</em>.</h1>
-          <p className="ss">last updated 17 december 2026.</p>
+          <p className="ss">last updated 19 december 2026.</p>
         </div>
       </section>
       <section className="simple">
         <div className="narrow">
           <div className="prose">
-            <h2>Try it before you pay</h2>
-            <p>abble is free for 7 days, so you can see if it works for you first. You aren&rsquo;t charged for the trial.</p>
-            <h2>14 days to change your mind</h2>
+            <h2>7 day money back guarantee</h2>
             <ul>
               <li>
                 If abble isn&rsquo;t right for you, email <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('Refund')}`}>{SITE.email}</a>{' '}
-                within 14 days of buying it, from the email you sign in to abble with. You get a full refund, no questions asked.
+                within 7 days of buying it, from the email you paid with, or use the link in your receipt. You get a full refund, no questions
+                asked. If the law where you live gives you longer, you get longer.
               </li>
               <li>
                 Refunds go back to the card or account you paid with, through Dodo Payments, our merchant of record. Your bank may take 5 to 10
                 business days to show it.
               </li>
-              <li>Once a purchase is refunded, it&rsquo;s removed from your account.</li>
+              <li>Once a purchase is refunded, abble locks the next time it opens.</li>
             </ul>
             <h2>The refund on X</h2>
             <p>
-              Bought abble? Post about abble on X, and when the post reaches {reach()} views we refund what you paid, and abble stays yours.
+              This one is for the {price} price, not the launch price. Post about abble on X, and when the post reaches {reach()} views we
+              refund your {price}, and abble stays yours.
               The rules are on the <Link href="/post">post page</Link>.
             </p>
             <h2>Cancelling</h2>
             <p>
-              abble is a one-time purchase, not a subscription, so there&rsquo;s nothing to cancel and you&rsquo;re never charged again. If
-              you don&rsquo;t want abble after the trial, just don&rsquo;t buy it.
+              abble is a one-time purchase, not a subscription, so there&rsquo;s nothing to cancel and you&rsquo;re never charged again.
             </p>
             <h2>Contact</h2>
             <p>

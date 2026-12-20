@@ -5,7 +5,7 @@ description: "Apple Dictation vs abble, written by us: when the free tool built 
 keyword: "apple dictation"
 cluster: "mac"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2026-12-20"
 rival: "Apple Dictation"
 faqs:
   - q: "Is Apple Dictation good enough?"
@@ -13,7 +13,7 @@ faqs:
   - q: "Does abble use Apple's speech engine?"
     a: "As a backup. abble turns your dictation into text on your Mac with an on-device speech model, and falls back to Apple's speech engine when it needs to, so dictation works offline either way. We don't claim it hears you better than Apple Dictation. The audio and text never leave the Mac."
   - q: "Is abble free like Apple Dictation?"
-    a: "No. Apple Dictation costs nothing and has no word limit, and abble has no free plan. abble is {price} once after 7 free days, and if your post about abble on X hits 1k views, you get your {price} back."
+    a: "No. Apple Dictation costs nothing and has no word limit, and abble has no free plan. abble is {price} once, with a 7 day money back guarantee."
   - q: "Does abble work on iPhone or older Macs?"
     a: "No. abble is Mac only and needs macOS 26 or later on Apple silicon. Apple Dictation also works on iPhone and iPad, and on older versions of macOS."
 ---
@@ -29,21 +29,21 @@ We make abble, so we wrote this page and it's our view. I checked every Apple fa
 | | Apple Dictation | abble |
 | --- | --- | --- |
 | Price | Free, no word limit | [{price} once](/pricing) |
-| How you start | Microphone key, a shortcut or Edit > Start Dictation | Hold fn and talk |
-| When it stops | Esc or the shortcut again, or 30 seconds without speech | When you let go of fn |
+| How you start | Microphone key, a shortcut or Edit > Start Dictation | Hold fn and talk, or double-press it to go hands-free |
+| When it stops | Esc or the shortcut again, or 30 seconds without speech | When you let go of fn, or double-press it again |
 | Where speech becomes text | On the Mac for 48 languages and regions, on Apple's servers for others | On the Mac, with an on-device speech model and Apple's engine as a backup |
 | Your own words | Not described in Apple's guide | Yes, plus text replacements and a history |
 | Tidying text | Better spelling, punctuation and capitals in macOS 27 (English, M3 or later, 12GB memory) | AI clean up of filler words is planned |
 | Claude Code | Dictate into it like any app | Questions, permission requests and plans as cards in the notch |
 | Running the Mac by voice | Voice Control, a separate free feature | Not a feature |
 | Platforms | Mac, iPhone, iPad | Mac only, macOS 26 or later on Apple silicon |
-| Available | Now | Now, free for 7 days |
+| Available | Now | Now |
 
 ## What they have in common
 
 Both type what you say into whatever text field you're in: a note, an email, a chat box, a terminal. Both work offline. For Apple Dictation that holds in the languages it processes on the Mac, and the text under Dictation in System Settings > Keyboard tells you if your dictation stays on the Mac.
 
-abble always turns dictation into text on your Mac, with an on-device speech model and Apple's own speech engine, which ships with macOS 26, as a backup, so you can keep dictating with no connection. Where they differ is cost: Apple Dictation is free, and abble is {price} once after 7 free days.
+abble always turns dictation into text on your Mac, with an on-device speech model and Apple's own speech engine, which ships with macOS 26, as a backup, so you can keep dictating with no connection. Where they differ is cost: Apple Dictation is free, and abble is {price} once, with a 7 day money back guarantee.
 
 ## When Apple Dictation is enough
 
@@ -53,7 +53,7 @@ If that's you, our [Mac dictation guide](/blog/how-to-use-dictation-on-mac) show
 
 ## Where Apple Dictation is better
 
-Apple Dictation is free with no cap, while abble costs {price} once and has no free plan, only 7 free days. You also have nothing to install, because it's already on your Mac.
+Apple Dictation is free with no cap, while abble costs {price} once and has no free plan, only a 7 day money back guarantee. You also have nothing to install, because it's already on your Mac.
 
 It reaches more devices. Apple Dictation works on iPhone and iPad, and Apple keeps Mac dictation guides for older versions of macOS, such as [Sequoia](https://support.apple.com/guide/mac-help/mh40584/15.0/mac/15.0). abble is Mac only and needs macOS 26 or later on Apple silicon.
 
@@ -65,7 +65,7 @@ Apple also has [Voice Control](https://support.apple.com/guide/mac-help/use-voic
 
 ## Where abble is better
 
-The biggest difference is how you start and stop. You hold fn, speak and let go, and the text lands in the app you're in. It listens while you hold the key, so a pause to think never cuts you off, as 30 seconds of silence does in Apple Dictation. That's why we built it this way.
+The biggest difference is how you start and stop. You hold fn, speak and let go, and the text lands in the app you're in. It listens while you hold the key, so a pause to think never cuts you off, as 30 seconds of silence does in Apple Dictation. For anything long, double-press fn and talk hands-free: it stops when you double-press again, or after 10 minutes without a word.
 
 You can teach abble names, product terms and jargon, and set up text replacements. [Apple's Dictation guide](https://support.apple.com/guide/mac-help/mh40584/mac) doesn't describe a custom word list. Voice Control has one, but it replaces standard Dictation while it's on. abble also keeps your dictation history, so you can go back to something you said earlier.
 
@@ -81,9 +81,9 @@ With abble, your dictation is turned into text on your Mac, and the audio and te
 
 ## Price
 
-Apple Dictation is free on every Mac, iPhone and iPad. abble costs **{price} once** after 7 free days with no card needed. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it covers dictation and Claude Code in the notch.
+Apple Dictation is free on every Mac, iPhone and iPad. abble costs **{price} once**, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it covers dictation and Claude Code in the notch.
 
-The details are on our [pricing page](/pricing). If your post about abble on X hits 1k views, you [get your {price} back](/post).
+The details are on our [pricing page](/pricing). Pay the full {price}, and if your post about abble on X hits 1k views, you [get it back](/post).
 
 An example: say you dictate a few short replies and one 400 word update every workday. That's around 2,500 words a week, and Apple Dictation handles it for nothing. abble would do the same job for {price} once, so it's only worth it if holding fn or your own words save you time.
 
@@ -93,7 +93,7 @@ Pick Apple Dictation if you dictate short things, want it on your iPhone and iPa
 
 Pick abble if you dictate for long stretches and want to hold a key instead of having dictation stop at a long pause, or if you want your own words or Claude Code.
 
-What I'd do is start with Apple Dictation. It costs nothing, and you'll find out quickly if its limits cost you time. If they do, [download abble](/download) and try it free for 7 days. Weighing other apps too? See [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives), or, if you're coming from Dragon, [what to use instead of Dragon for Mac](/blog/dragon-for-mac-alternatives). Everything about the free tool is in our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac).
+What I'd do is start with Apple Dictation. It costs nothing, and you'll find out quickly if its limits cost you time. If they do, [download abble](/download). It's {price} once, with a 7 day money back guarantee. Weighing other apps too? See [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives), or, if you're coming from Dragon, [what to use instead of Dragon for Mac](/blog/dragon-for-mac-alternatives). Everything about the free tool is in our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac).
 
 ## Sources
 

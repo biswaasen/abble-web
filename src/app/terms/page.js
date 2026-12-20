@@ -1,20 +1,22 @@
 import Link from 'next/link';
+import { pricing } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'Terms of Service',
-  description: 'The terms for using abble and buying it: the free trial, the one-time price, the refund on X and what we each promise. In plain words.',
+  description: 'The terms for using abble and buying it: the one-time price, the 7 day money back guarantee, the refund on X and what we each promise. In plain words.',
   path: '/terms',
 });
 
-export default function Terms() {
+export default async function Terms() {
+  const { price } = await pricing();
   return (
     <div className="page">
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">the <em>terms</em>.</h1>
-          <p className="ss">last updated 17 december 2026.</p>
+          <p className="ss">last updated 19 december 2026.</p>
         </div>
       </section>
       <section className="simple">
@@ -26,9 +28,6 @@ export default function Terms() {
             </p>
             <h2>Buying abble</h2>
             <ul>
-              <li>
-                <strong>Try it first.</strong> abble is free for 7 days. You aren&rsquo;t charged for the trial.
-              </li>
               <li>
                 <strong>One payment, no subscription.</strong> You pay once, in US dollars, at the price on the{' '}
                 <Link href="/pricing">pricing page</Link>, plus any tax your country charges. It includes every 1.x update.
@@ -42,13 +41,13 @@ export default function Terms() {
                 don&rsquo;t share, resell or work around it.
               </li>
               <li>
-                <strong>Refunds.</strong> See the <Link href="/refund">refund policy</Link>.
+                <strong>7 day money back guarantee.</strong> Ask within 7 days of buying and you get a full refund, no questions asked. See the <Link href="/refund">refund policy</Link>.
               </li>
             </ul>
             <h2>The refund on X</h2>
             <p>
-              Buy abble and post about it on X. When the post reaches the number of views shown on the{' '}
-              <Link href="/post">post page</Link>, we refund what you paid and abble stays yours. We check each post by hand and can turn down posts that break the rules on that page. One per person.
+              Buy abble at the {price} price and post about it on X. When the post reaches the number of views shown on the{' '}
+              <Link href="/post">post page</Link>, we refund your {price} and abble stays yours. We check each post by hand and can turn down posts that break the rules on that page. One per person.
             </p>
             <h2>Using abble</h2>
             <ul>
@@ -72,7 +71,7 @@ export default function Terms() {
                 As far as the law allows, we aren&rsquo;t liable for indirect losses, and our total liability is limited to what you paid
                 for abble.
               </li>
-              <li>We may suspend accounts that abuse the trial, the offer or these terms.</li>
+              <li>We may suspend accounts that abuse the offer or these terms.</li>
             </ul>
             <h2>Changes</h2>
             <p>If we change these terms, we&rsquo;ll post the new version here with a new date.</p>

@@ -5,7 +5,7 @@ description: "abble vs VoiceInk for Mac dictation: {price} once against a $25 li
 keyword: "voiceink"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2026-12-20"
 rival: "VoiceInk"
 faqs:
   - q: "How much does VoiceInk cost?"
@@ -31,8 +31,8 @@ We make abble, so this is written by us, about a rival, and I say plainly where 
 | | abble | VoiceInk |
 | --- | --- | --- |
 | Price | [{price} once](/pricing) | Paid once: $25 (1 Mac), $39 (2), $49 (3), $159 (10) |
-| Free option | 7 free days, then {price}, which you get back if your post on X hits 1k views | Trial of 7 days, or build it from source |
-| How you dictate | Hold fn, talk, let go | Your shortcut: push to talk, toggle, hybrid or double tap; fn works alone |
+| Free option | None; {price} once, with a 7 day money back guarantee | Trial of 7 days, or build it from source |
+| How you dictate | Hold fn, talk, let go, or double-press fn to go hands-free | Your shortcut: push to talk, toggle, hybrid or double tap; fn works alone |
 | Speech engine | An on-device speech model on the Mac, with Apple's engine as a backup | Parakeet, Whisper, Nemotron, Cohere Transcribe, SenseVoice, Apple Speech, or cloud providers |
 | Works offline | Yes | Yes, with a local model |
 | AI clean up of filler words | Planned | Yes, in the cloud or on the Mac with VoiceInk Refine |
@@ -40,7 +40,7 @@ We make abble, so this is written by us, about a rival, and I say plainly where 
 | Audio file transcription | No | Yes |
 | Claude Code | Questions, permission requests and plans as cards in the notch | No Claude Code cards described |
 | Platforms | macOS 26 on Apple silicon only | macOS 15 or later, plus a separate iPhone and iPad app |
-| Available today | Yes, free for 7 days | Yes |
+| Available today | Yes | Yes |
 
 ## What they have in common
 
@@ -52,7 +52,7 @@ They can even share an engine. Apple's speech engine on the Mac is abble's backu
 
 VoiceInk's [pricing page](https://tryvoiceink.com/pricing) lists four licences, each paid once: Solo at $25 for one Mac, Personal at $39 for two, Extended at $49 for three, and Startup at $159 for ten. All include lifetime updates and a money back guarantee for 14 days, and you get a free trial of 7 days first. The code is public, so you can also build VoiceInk yourself for free, while the paid licence adds the signed app, automatic updates and support.
 
-abble is {price}, once. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it covers dictation and Claude Code in the notch. There's no free plan, but you get 7 free days with no card needed, and if your post about abble on X hits 1k views, you [get your {price} back](/post).
+abble is {price}, once. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it covers dictation and Claude Code in the notch. There's no free plan, but you get a 7 day money back guarantee. Pay the full {price}, and if your post about abble on X hits 1k views, you [get it back](/post).
 
 As an example, take one Mac over three years. VoiceInk Solo costs $25 once, with lifetime updates. abble costs {price} once, with every 1.x update. Both stay the same however long you use them, and abble's is the smaller payment. Only building VoiceInk from source costs less, and that's free if you're happy to do it yourself.
 
@@ -92,7 +92,7 @@ Pick VoiceInk if you like open source, want AI clean up now (even offline), want
 
 Pick abble if you're on a recent Apple silicon Mac, want the lower price, or use Claude Code.
 
-See [abble's pricing](/pricing), or [download abble](/download) now and use it free for 7 days. If neither fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more.
+See [abble's pricing](/pricing), or [download abble](/download) now. It's {price} once, with a 7 day money back guarantee. If neither fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more.
 
 ## Sources
 

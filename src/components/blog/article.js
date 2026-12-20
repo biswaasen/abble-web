@@ -3,9 +3,9 @@ import AppleMark from '@/components/ui/applemark';
 import Faq from '@/components/ui/faq';
 import Banner from '@/components/blog/banner';
 import PostCard from '@/components/blog/postcard';
+import Priceline from '@/components/ui/priceline';
 import { CLUSTERS, getAll, niceDate, pathOf } from '@/lib/content';
 import { JsonLd, breadcrumbJsonLd } from '@/lib/seo';
-import Cost from '@/components/ui/cost';
 import { SITE } from '@/lib/site';
 
 export default async function Article({ post }) {
@@ -76,10 +76,10 @@ export default async function Article({ post }) {
             <img src="/mascot.png" alt="" width="64" height="64" />
             <div>
               <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
-              <p>abble pings you in the notch when claude code needs you. answer with a click, or hold fn and talk. free for 7 days, then <Cost /> once.</p>
+              <p>abble pings you in the notch when claude code needs you. answer with a click, or hold fn and talk.</p>
               <div className="callout-go">
                 <Link href="/download" className="gbtn sm"><AppleMark size={15} />download</Link>
-                <Link href="/post" className="callout-free">post on x, get your <Cost /> back ›</Link>
+                <span className="needs"><Priceline /></span>
               </div>
             </div>
           </aside>

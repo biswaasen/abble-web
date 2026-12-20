@@ -97,7 +97,7 @@ On a Mac, start with Apple Dictation. If you want a key you hold in any app, you
 
 If you need any of these to work with no internet, read our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text) before you rely on it. For phones and Windows, see our list of [the best voice to text apps](/blog/voice-to-text-app).
 
-abble isn't free, so it isn't on this list: it costs {price} once after 7 free days, and if your post about abble on X hits 1k views, you [get your {price} back](/post). If you're on a recent Apple silicon Mac and also want Claude Code in the notch, you can [download abble](/download) and use it free for 7 days. And when you're ready to pay for something better, [the best dictation software](/blog/best-dictation-software) compares the paid apps.
+abble isn't free, so it isn't on this list: it costs {price} once, with a 7 day money back guarantee. Pay the full {price}, and if your post about abble on X hits 1k views, you [get it back](/post). If you're on a recent Apple silicon Mac and also want Claude Code in the notch, you can [download abble](/download). And when you're ready to pay for something better, [the best dictation software](/blog/best-dictation-software) compares the paid apps.
 
 ## Sources
 

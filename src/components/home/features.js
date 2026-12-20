@@ -33,6 +33,7 @@ const ROWS = [
   {
     id: 'dictation',
     title: <>hold <kbd>fn</kbd><br />to dictate.</>,
+    more: <>double-press it to go hands-free.</>,
     say: <p className="fr-me">make the login test retry</p>,
     screen: (
       <Screen>
@@ -62,6 +63,7 @@ export default function Features() {
               <div className="fr-text">
                 <div className="fr-say" aria-hidden="true">{r.say}</div>
                 <h3>{r.title}</h3>
+                {r.more && <p className="fr-more">{r.more}</p>}
               </div>
             </article>
           ))}

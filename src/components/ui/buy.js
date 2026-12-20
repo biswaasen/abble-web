@@ -21,7 +21,7 @@ export default function Buy({ open, onClose }) {
         </button>
         <img src="/mascot.png" alt="" width="64" height="64" />
         <h2 id="buy-title" className="sr">buy abble</h2>
-        <Plans clock onPick={onClose} />
+        <Plans onPick={onClose} />
       </div>
     </dialog>
   );

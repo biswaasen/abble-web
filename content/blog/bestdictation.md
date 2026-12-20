@@ -93,7 +93,7 @@ If you dictate now and then, or write mostly in Docs or Word, use what you alrea
 
 On a Mac, if you dictate daily, try two of Superwhisper's free plan, VoiceInk's trial and Wispr Flow's free tier, and keep whichever gets your words right. If privacy comes first, stay local with Superwhisper, VoiceInk or Spokenly.
 
-I built abble for people who want dictation and Claude Code cards in one Mac app for {price}, once. You can [download it](/download) and use it free for 7 days.
+I built abble for people who want dictation and Claude Code cards in one Mac app for {price}, once. You can [download it](/download), with a 7 day money back guarantee.
 
 ## Sources
 

@@ -1,15 +1,17 @@
+import Image from 'next/image';
+import Cut from '@/components/ui/cut';
 import Faq from '@/components/ui/faq';
 import Plans from '@/components/ui/plans';
 import Rivals from '@/components/ui/rivals';
-import { RIVALS, pricing, reach } from '@/lib/pricing';
+import { RIVALS, once, pricing, reach } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export async function generateMetadata() {
   const { price } = await pricing();
   return pageMeta({
-    title: `Pricing: Free for 7 Days, Then ${price} Once`,
-    description: `abble is free for 7 days, then ${price} once and yours forever, with all 1.x updates. Post about abble on X, hit ${reach()} views, and get your ${price} back. No subscription.`,
+    title: `Pricing: ${price} Once, Yours Forever`,
+    description: `abble is ${price} once and yours forever, with all 1.x updates. Not a subscription, and there's a 7 day money back guarantee.`,
     path: '/pricing',
   });
 }
@@ -17,12 +19,16 @@ export async function generateMetadata() {
 const faqs = (price, deal) => [
   {
     q: 'How much does abble cost?',
-    a: `Free for 7 days with no card. Then ${price} once, and abble is yours forever, with all 1.x updates. No subscription. Post about abble on X, hit ${reach()} views, and you get your ${price} back. Prices are in US dollars; checkout may show yours in your currency.`,
-    ...(deal && { india: `Free for 7 days with no card. Then ${deal.price} once, the India launch price until ${deal.short}, and abble is yours forever, with all 1.x updates. No subscription. Post about abble on X, hit ${reach()} views, and you get your ${deal.price} back.` }),
+    a: `${once(price, deal)}, and abble is yours forever, with all 1.x updates. It's not a subscription. There's a 7 day money back guarantee. Prices are in US dollars; checkout may show yours in your currency.`,
   },
   {
-    q: 'How do I get my money back on X?',
-    a: `Buy abble, then post about it on X with a short screen recording of the notch. When the post hits ${reach()} views, email its link to ${SITE.email} from the email you sign in to abble with. We check it by hand, usually within a day, and refund what you paid. The post needs to be public, mention abble and stay up. One per person.`,
+    q: 'Can I get a refund?',
+    a: `Yes, within 7 days, no questions asked. Email ${SITE.email} or use the link in your receipt.`,
+    link: ['/refund', 'refund policy'],
+  },
+  {
+    q: `How do I get my ${price} back on X?`,
+    a: `It's for the ${price} price, not the launch price. Buy abble, then post about it on X with a short screen recording of the notch. When the post hits ${reach()} views, email its link to ${SITE.email} from the email you sign in to abble with. We check it by hand, usually within a day, and refund your ${price}. The post needs to be public, mention abble and stay up. One per person.`,
     link: ['/post', 'how to post'],
   },
   {
@@ -36,26 +42,24 @@ export default async function Pricing() {
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Pricing', path: '/pricing' }])} />
-      <section className="page-hero">
+      <section className="cost">
         <div className="wrap">
-          <h1 className="sh">free for 7 days. then <em>yours forever</em>.</h1>
-          <p className="ss">
-            {deal && <span className="india">{deal.price} once, launch price till {deal.short}.</span>}
-            <span className={deal ? 'world' : undefined}>{price} once, less than one month of wispr flow.</span>
-          </p>
-        </div>
-      </section>
-
-      <section className="pricing2" style={{ paddingTop: 0, paddingBottom: 32 }}>
-        <div className="medium center">
-          <Plans />
+          <h1 className="sh">pay once. <em>yours forever</em>.</h1>
+          <p className="ss">not a subscription. 7 day money back guarantee.</p>
+          <div className="cost-card">
+            <div className="cost-art" aria-hidden="true">
+              <Image src="/sky/screen.webp" alt="" fill unoptimized preload className="fr-backdrop" />
+              <Cut src="/panels/question.png" w={1240} h={840} x={161} y={0} cw={918} ch={737} r={68} width="80%" sizes="(max-width: 734px) 80vw, 480px" alt="" />
+            </div>
+            <Plans />
+          </div>
         </div>
       </section>
 
       <section className="block">
         <div className="medium">
           <h2 className="sh sh-s">wispr types for you. abble also <em>tells you</em> when claude needs you.</h2>
-          <p className="ss rivals-ss">dictation that lives in your notch, and keeps working offline.</p>
+          <p className="ss">{deal ? deal.price : price} once. less than one month of wispr flow.</p>
           <Rivals />
           <p className="note">
             {RIVALS.map((r) => `${r.name}: ${r.source}, checked ${r.checked}.`).join(' ')} Prices in US dollars before tax.

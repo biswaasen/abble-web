@@ -46,7 +46,7 @@ abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is paste
 
 It also does something most dictation apps don't. Claude Code's questions, permission requests and plans drop from the notch as cards you answer with a click or by holding fn and speaking. Risky commands still need a click.
 
-It costs {price} once, with no subscription, and Claude Code in the notch is included. There's no free plan, but if your public post about abble on X hits 1k views, you [get your {price} back](/post). It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. You can [download abble](/download) now and use it free for 7 days, no card needed.
+It costs {price} once, with no subscription, and Claude Code in the notch is included. There's no free plan. Pay the full {price}, and if your public post about abble on X hits 1k views, you [get it back](/post). It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. You can [download abble](/download) now, with a 7 day money back guarantee.
 
 If you dictate only now and then, Apple Dictation is already on your Mac. Turn it on under Keyboard in System Settings, then press the Microphone key or your shortcut. Apple listed 48 languages and regions with dictation on the device in macOS 27. It stops after 30 seconds of silence and listens for one language at a time. Our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) has every step.
 
@@ -86,7 +86,7 @@ Start with where your voice goes. Cloud apps send audio to a server, while local
 
 If you dictate now and then, use what each device came with, and on Windows turn on voice access if you need to work offline. For one app on your computer and phone, choose Superwhisper or Wispr Flow. On a Mac, if you hate subscriptions, VoiceInk is paid once.
 
-If you're on a recent Apple silicon Mac and want dictation and Claude Code in one app that works offline, that's what I'm building with abble. You can [download it](/download) now and use it free for 7 days. For Word's Dictate, Dragon and other desktop tools, read the full roundup of [the best dictation software](/blog/best-dictation-software).
+If you're on a recent Apple silicon Mac and want dictation and Claude Code in one app that works offline, that's what I'm building with abble. You can [download it](/download) now. It's {price} once, with a 7 day money back guarantee. For Word's Dictate, Dragon and other desktop tools, read the full roundup of [the best dictation software](/blog/best-dictation-software).
 
 ## Sources
 

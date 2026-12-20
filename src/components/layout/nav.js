@@ -77,7 +77,7 @@ export default function Nav() {
             <span className="pill-icon" aria-hidden="true"><i /><i /></span>menu
           </button>
           <button type="button" className="pill-buy" onClick={show}>
-            buy · {deal && <span className="india">{deal.price}</span>}<span className={deal ? 'world' : undefined}>{price}</span>
+            buy · {deal ? deal.price : price}
           </button>
         </div>
         <div className="bar-r">

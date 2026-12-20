@@ -70,7 +70,7 @@ abble is the other route, and it's ours, so weigh this part with that in mind. Y
 
 It turns your speech into text on the Mac, with Apple's speech engine as a backup, so dictation works with no connection and the audio never leaves your Mac. You can add the library and project names you use and set text replacements for code terms, so the spoken phrase "use effect" could type `useEffect`.
 
-It's Mac only and needs macOS 26 or later on Apple silicon. abble costs {price} once after 7 free days, with no subscription.
+It's Mac only and needs macOS 26 or later on Apple silicon. abble costs {price} once, with no subscription and a 7 day money back guarantee.
 
 ## If you run Claude Code inside Cursor
 
@@ -100,7 +100,7 @@ Most people speak far faster than they type, and our post on [average typing spe
 
 If you only want to speak prompts to Cursor's agent, its own dictation is already there and costs nothing extra. If you'd rather talk things through and hear progress, try voice chat. If you want one key for the chat, the editor, the terminal and every other app, use macOS Dictation or a dictation app. Our roundup of [the best dictation software](/blog/best-dictation-software) compares them.
 
-For the wider picture, see [voice coding in 2027](/blog/voice-coding). For Claude Code, start with [how to talk to Claude Code with your voice](/blog/claude-code-voice). And to hold fn and talk into Cursor on your Mac, [download abble](/download) and use it free for 7 days.
+For the wider picture, see [voice coding in 2027](/blog/voice-coding). For Claude Code, start with [how to talk to Claude Code with your voice](/blog/claude-code-voice). And to hold fn and talk into Cursor on your Mac, [download abble](/download). It's {price} once, with a 7 day money back guarantee.
 
 ## Sources
 

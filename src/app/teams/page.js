@@ -24,7 +24,7 @@ const why = (price) => [
 
 const START = [
   ['1', 'book a call', 'tell us how many people and which agents they use. we’ll work out how your team buys it.'],
-  ['2', 'download abble', 'everyone downloads it and signs in with google. it’s free for 7 days.'],
+  ['2', 'download abble', 'everyone downloads it, signs in with google and pays once.'],
   ['3', 'install and talk', `abble needs ${SITE.requirements.replace('Apple silicon', 'apple silicon')}. it settles into the notch in a minute.`],
 ];
 
@@ -44,7 +44,8 @@ const faqs = (price) => [
 ];
 
 export default async function Teams() {
-  const { price } = await pricing();
+  const { price, deal } = await pricing();
+  const now = deal?.price ?? price;
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Teams', path: '/teams' }])} />
@@ -56,14 +57,14 @@ export default async function Teams() {
             <a className="gbtn" href={CALL}>book a call</a>
             <Link className="gbtn white" href="/pricing">see pricing</Link>
           </div>
-          <p className="note">abble is {price} a person, once. free for 7 days.</p>
+          <p className="note">abble is {now} a person, once{deal && `, launch price till ${deal.short}`}. 7 day money back guarantee.</p>
         </div>
       </section>
 
       <section className="block">
         <div className="wrap">
           <h2 className="sh sh-s">why teams pick <em>abble</em>.</h2>
-          <Steps items={why(price)} />
+          <Steps items={why(now)} />
         </div>
       </section>
 
@@ -77,7 +78,7 @@ export default async function Teams() {
       <section className="faq2">
         <div className="medium">
           <h2 className="sh sh-s">team <em>questions</em>.</h2>
-          <Faq items={faqs(price)} />
+          <Faq items={faqs(now)} />
         </div>
       </section>
     </div>

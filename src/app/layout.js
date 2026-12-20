@@ -28,16 +28,13 @@ export const metadata = {
 
 export const viewport = { themeColor: '#fafafa' };
 
-const REGION = "document.documentElement.dataset.region=/(^|; )region=in(;|$)/.test(document.cookie)?'in':'world'";
-
 export const revalidate = 600;
 
 export default async function RootLayout({ children }) {
   const prices = await pricing();
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en">
       <head>
-        <script dangerouslySetInnerHTML={{ __html: REGION }} />
         <link rel="preconnect" href="https://api.fontshare.com" crossOrigin="" />
         <link rel="preconnect" href="https://cdn.fontshare.com" crossOrigin="" />
         <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" />
@@ -46,7 +43,7 @@ export default async function RootLayout({ children }) {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" />
       </head>
       <body>
-        <JsonLd data={siteJsonLd(prices.price)} />
+        <JsonLd data={siteJsonLd(prices)} />
         <Prices value={prices}>
           <Banner />
           <Nav />

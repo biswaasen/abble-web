@@ -6,6 +6,7 @@ import AppleMark from '@/components/ui/applemark';
 import Cut from '@/components/ui/cut';
 import Flip from '@/components/home/flip';
 import Offer from '@/components/ui/offer';
+import Priceline from '@/components/ui/priceline';
 import { cue } from '@/lib/sounds';
 
 const STORY = [
@@ -213,7 +214,7 @@ export default function Hero() {
   return (
     <section className="hero2">
       <div className="hero2-text">
-        <Offer local={false} />
+        <Offer />
         <h1>abble pings you when <br />your <Flip /> <em>agent</em> needs you.</h1>
         <p className="lede">answer with your voice or a click. hold fn to type anywhere too.</p>
         <div className="cta2">
@@ -221,7 +222,7 @@ export default function Hero() {
           <a className="gbtn white" href="#how">see how it works</a>
         </div>
         <a className="handoff" href={HANDOFF}>on your phone? email abble to your Mac</a>
-        <p className="note">free for 7 days. macOS 26 or later.</p>
+        <p className="note"><Priceline /></p>
       </div>
 
       <div className="stage-wrap" ref={wrap}>

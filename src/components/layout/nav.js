@@ -44,7 +44,7 @@ export default function Nav() {
   useEffect(() => {
     if (path === '/thanks' || seen()) return;
     const id = setTimeout(() => {
-      if (seen()) return;
+      if (seen() || document.querySelector('dialog[open]')) return;
       try {
         localStorage.setItem('abble-seen', '1');
       } catch {}
@@ -83,7 +83,7 @@ export default function Nav() {
         <div className="bar-r">
           <Link href="/#claude-code" onClick={close}>agents</Link>
           <Link href="/pricing" aria-current={on('/pricing')} onClick={close}>pricing</Link>
-          <Link href="/download" aria-current={on('/download')} onClick={close}>log in</Link>
+          <a href="/#download" onClick={close}>log in</a>
         </div>
       </nav>
       {open && (

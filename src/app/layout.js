@@ -2,6 +2,7 @@ import { Analytics } from '@vercel/analytics/next';
 import Banner from '@/components/layout/banner';
 import Nav from '@/components/layout/nav';
 import Footer from '@/components/layout/footer';
+import Get from '@/components/ui/get';
 import Prices from '@/components/ui/prices';
 import { pricing } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
@@ -49,6 +50,7 @@ export default async function RootLayout({ children }) {
           <Nav />
           <main>{children}</main>
           <Footer />
+          <Get />
         </Prices>
         <Analytics />
       </body>

@@ -23,7 +23,7 @@ export default function Plans({ onPick }) {
           <li>pings you when claude code needs you</li>
           <li>dictation in any app, works offline</li>
         </ul>
-        <Link href="/download" className="gbtn" onClick={onPick}><AppleMark size={18} />download</Link>
+        <a href="/download" className="gbtn" onClick={onPick}><AppleMark size={18} />download</a>
         <a href="/buy" className="gbtn white">buy now</a>
         <p className="plan-needs">{SITE.needs}</p>
       </div>

@@ -78,7 +78,7 @@ export default async function Article({ post }) {
               <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
               <p>abble pings you in the notch when claude code needs you. answer with a click, or hold fn and talk.</p>
               <div className="callout-go">
-                <Link href="/download" className="gbtn sm"><AppleMark size={15} />download</Link>
+                <a href="/download" className="gbtn sm"><AppleMark size={15} />download</a>
                 <span className="needs"><Priceline /></span>
               </div>
             </div>

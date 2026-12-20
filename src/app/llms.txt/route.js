@@ -37,7 +37,7 @@ Key facts:
 - [Home](${SITE.url}/): what abble does
 - [Pricing](${SITE.url}/pricing): ${once(price, deal)}, and how it compares with other apps
 - [Teams](${SITE.url}/teams): abble for teams, and how to book a call
-- [Download](${SITE.url}/download): the download, install steps and requirements
+- [Download](${SITE.download}): the app, for ${SITE.requirements}. Or install it from Terminal: \`${SITE.install}\`
 - [Refund on X](${SITE.url}/post): post about abble on X; at ${reach()} views your ${price} is refunded, with a post to copy
 - [Privacy](${SITE.url}/privacy): what stays on the Mac and what the server keeps
 - [Blog](${SITE.url}/blog) and [comparisons](${SITE.url}/vs)

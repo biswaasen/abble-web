@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import Copy from '@/components/ui/copy';
 import XMark from '@/components/ui/xmark';
 import { pricing, reach } from '@/lib/pricing';
@@ -37,7 +36,7 @@ export default async function Post() {
             <li>
               <span>1</span>
               <b>buy abble for {price}</b>
-              <Link href="/download" className="gbtn sm">buy abble</Link>
+              <a href="/buy" className="gbtn sm">buy abble</a>
               <p className="needs">{SITE.needs}</p>
             </li>
             <li>

@@ -7,13 +7,13 @@ import Cut from '@/components/ui/cut';
 import Flip from '@/components/home/flip';
 import Offer from '@/components/ui/offer';
 import Priceline from '@/components/ui/priceline';
+import { SITE } from '@/lib/site';
 import { cue } from '@/lib/sounds';
 
 const STORY = [
   ['idle', 1000], ['talk', 2900], ['send', 700], ['work', 2600],
   ['stuck', 2600], ['ask', 1700], ['press', 450], ['resume', 1900], ['shipped', 2600],
 ];
-const HANDOFF = `mailto:?subject=${encodeURIComponent('abble for my Mac')}&body=${encodeURIComponent('https://abble.si/download')}`;
 const AT = Object.fromEntries(STORY.map(([k], i) => [k, i]));
 const SOUND = { talk: 'pop', send: 'bottle', ask: 'glass', press: 'click', shipped: 'purr' };
 const TIP = {
@@ -221,7 +221,7 @@ export default function Hero() {
           <a className="gbtn" href="/download"><AppleMark size={20} />download</a>
           <a className="gbtn white" href="#how">see how it works</a>
         </div>
-        <a className="handoff" href={HANDOFF}>on your phone? email abble to your Mac</a>
+        <a className="handoff" href={SITE.handoff}>on your phone? email abble to your Mac</a>
         <p className="note"><Priceline /></p>
       </div>
 

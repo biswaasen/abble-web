@@ -74,7 +74,7 @@ At list price, three years of yearly Pro is $254.97 and lifetime is $249.99, clo
 
 ## How it compares with abble
 
-abble is {price}, once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code in the notch. Both are one-time prices, then: {price} for abble against $249.99 for Superwhisper's lifetime licence, or $84.99 a year for its yearly plan. Pay the full {price}, and if your post about abble on X, in your own words with the link, hits 1k views, you [get it back](/post).
+abble is {price}, once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code in the notch. Both are one-time prices, then: {price} for abble against $249.99 for Superwhisper's lifetime licence, or $84.99 a year for its yearly plan. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
 Free is where Superwhisper wins. Its free plan gives you unlimited dictation on local models, and abble has no free plan at all.
 

@@ -1,5 +1,4 @@
-import Link from 'next/link';
-import { pricing, reach } from '@/lib/pricing';
+import { reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -9,8 +8,7 @@ export const metadata = pageMeta({
   path: '/refund',
 });
 
-export default async function Refund() {
-  const { price } = await pricing();
+export default function Refund() {
   return (
     <div className="page">
       <section className="page-hero">
@@ -35,11 +33,11 @@ export default async function Refund() {
               </li>
               <li>Once a purchase is refunded, abble locks the next time it opens.</li>
             </ul>
-            <h2>The refund on X</h2>
+            <h2 id="x">The refund on X</h2>
             <p>
-              This one is for the {price} price, not the launch price. Post about abble on X, and when the post reaches {reach()} views we
-              refund your {price}, and abble stays yours.
-              The rules are on the <Link href="/post">post page</Link>.
+              Post about abble on X. When the post reaches {reach()} views, email its link to{' '}
+              <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('my abble post')}`}>{SITE.email}</a> from the email you sign in to
+              abble with. We refund what you paid, launch price included, and abble stays yours. One per person.
             </p>
             <h2>Cancelling</h2>
             <p>

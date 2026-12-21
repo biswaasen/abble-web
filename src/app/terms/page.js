@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { pricing } from '@/lib/pricing';
+import { pricing, reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -46,8 +46,9 @@ export default async function Terms() {
             </ul>
             <h2>The refund on X</h2>
             <p>
-              Buy abble at the {price} price and post about it on X. When the post reaches the number of views shown on the{' '}
-              <Link href="/post">post page</Link>, we refund your {price} and abble stays yours. We check each post by hand and can turn down posts that break the rules on that page. One per person.
+              Buy abble and post about it on X. When the post reaches {reach()} views, email its link to {SITE.email} from the email you
+              sign in to abble with, and we refund what you paid and abble stays yours. The post must be public and about abble. We check
+              each post by hand. One per person.
             </p>
             <h2>Using abble</h2>
             <ul>

@@ -73,7 +73,7 @@ I'd weigh two things before paying. The first is cost: $144 a year per person is
 
 abble is the Mac dictation app we're building. It lives in the MacBook's notch: you hold fn, talk and let go, and the text is pasted into whatever app you're in. Speech is turned into text on your Mac, by an on-device speech model with Apple's own engine as a backup, so it works offline and your audio never leaves the Mac. I built it that way because needing a connection is one of the two things I'd hold against Wispr. The other is price.
 
-abble costs {price}, once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code cards in the notch. Pay the full {price}, and if your post about abble on X, in your own words with the link, hits 1k views, you [get it back](/post).
+abble costs {price}, once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code cards in the notch. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
 [abble's pricing](/pricing) has the details. Over a year, the gap is $144 for Wispr Flow Pro billed yearly against {price} for abble, paid once.
 

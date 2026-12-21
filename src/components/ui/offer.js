@@ -7,5 +7,5 @@ import { usePrices } from '@/components/ui/prices';
 export default function Offer() {
   const { deal } = usePrices();
   if (deal) return null;
-  return <Link className="offer" href="/post">post on <XMark size={14} /><span className="sr">X</span><span>, get it for free ›</span></Link>;
+  return <Link className="offer" href="/refund#x">post on <XMark size={14} /><span className="sr">X</span><span>, get it for free ›</span></Link>;
 }

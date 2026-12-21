@@ -52,7 +52,7 @@ They can even share an engine. Apple's speech engine on the Mac is abble's backu
 
 VoiceInk's [pricing page](https://tryvoiceink.com/pricing) lists four licences, each paid once: Solo at $25 for one Mac, Personal at $39 for two, Extended at $49 for three, and Startup at $159 for ten. All include lifetime updates and a money back guarantee for 14 days, and you get a free trial of 7 days first. The code is public, so you can also build VoiceInk yourself for free, while the paid licence adds the signed app, automatic updates and support.
 
-abble is {price}, once. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it covers dictation and Claude Code in the notch. There's no free plan, but you get a 7 day money back guarantee. Pay the full {price}, and if your post about abble on X hits 1k views, you [get it back](/post).
+abble is {price}, once. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it covers dictation and Claude Code in the notch. There's no free plan, but you get a 7 day money back guarantee. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
 As an example, take one Mac over three years. VoiceInk Solo costs $25 once, with lifetime updates. abble costs {price} once, with every 1.x update. Both stay the same however long you use them, and abble's is the smaller payment. Only building VoiceInk from source costs less, and that's free if you're happy to do it yourself.
 

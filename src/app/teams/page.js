@@ -1,15 +1,15 @@
 import Link from 'next/link';
 import Faq from '@/components/ui/faq';
 import Steps from '@/components/ui/steps';
-import { pricing } from '@/lib/pricing';
+import { paid, pricing } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export async function generateMetadata() {
-  const { price } = await pricing();
+  const { price, deal } = await pricing();
   return pageMeta({
     title: 'abble for Teams: Answer Claude Code From the Notch',
-    description: `Give your team abble: hold fn to talk to Claude Code, and answer its questions from the notch. Dictation stays on each Mac. abble is ${price} a person, once. Book a call to set up your team.`,
+    description: `Give your team abble: hold fn to talk to Claude Code, and answer its questions from the notch. Dictation stays on each Mac. abble is ${paid(price, deal)} a person, once. Book a call to set up your team.`,
     path: '/teams',
   });
 }
@@ -45,7 +45,7 @@ const faqs = (price) => [
 
 export default async function Teams() {
   const { price, deal } = await pricing();
-  const now = deal?.price ?? price;
+  const now = paid(price, deal);
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Teams', path: '/teams' }])} />
@@ -53,7 +53,7 @@ export default async function Teams() {
         <div className="wrap">
           <h1 className="sh">abble for your <em>team</em>.</h1>
           <p className="ss">your team answers Claude Code from the notch, by click or by voice. dictation stays on each mac.</p>
-          <div className="cta2">
+          <div className="cta">
             <a className="gbtn" href={CALL}>book a call</a>
             <Link className="gbtn white" href="/pricing">see pricing</Link>
           </div>
@@ -75,7 +75,7 @@ export default async function Teams() {
         </div>
       </section>
 
-      <section className="faq2">
+      <section className="questions">
         <div className="medium">
           <h2 className="sh sh-s">team <em>questions</em>.</h2>
           <Faq items={faqs(now)} />

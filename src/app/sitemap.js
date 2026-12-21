@@ -8,7 +8,6 @@ export default async function sitemap() {
     { path: '/', priority: 1, changeFrequency: 'weekly', lastModified: latest },
     { path: '/pricing', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-19' },
     { path: '/teams', priority: 0.8, changeFrequency: 'monthly', lastModified: '2026-12-19' },
-    { path: '/post', priority: 0.6, changeFrequency: 'monthly', lastModified: '2026-12-19' },
     { path: '/blog', priority: 0.8, changeFrequency: 'weekly', lastModified: latest },
     { path: '/vs', priority: 0.7, changeFrequency: 'weekly', lastModified: latest },
     { path: '/privacy', priority: 0.3, changeFrequency: 'yearly', lastModified: '2026-12-19' },

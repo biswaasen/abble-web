@@ -18,7 +18,7 @@ export default function Banner() {
       ) : (
         <p>
           post <span className="wide">about abble </span>on x, hit {reach()} views, get your {price} back.
-          <Link href="/post">how it works →</Link>
+          <Link href="/refund#x">how it works →</Link>
         </p>
       )}
     </div>

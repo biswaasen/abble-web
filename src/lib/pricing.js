@@ -16,6 +16,8 @@ export async function pricing() {
 
 export const once = (price, deal) => (deal ? `${deal.price} once until ${deal.short}, then ${price} once` : `${price} once`);
 
+export const paid = (price, deal) => (deal ? deal.price : price);
+
 export const reach = () => (VIEWS % 1000 === 0 ? `${VIEWS / 1000}k` : VIEWS.toLocaleString('en-US'));
 
 export function left(ms) {

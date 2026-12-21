@@ -3,15 +3,15 @@ import Cut from '@/components/ui/cut';
 import Faq from '@/components/ui/faq';
 import Plans from '@/components/ui/plans';
 import Rivals from '@/components/ui/rivals';
-import { RIVALS, once, pricing, reach } from '@/lib/pricing';
+import { RIVALS, once, paid, pricing, reach } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export async function generateMetadata() {
-  const { price } = await pricing();
+  const { price, deal } = await pricing();
   return pageMeta({
-    title: `Pricing: ${price} Once, Yours Forever`,
-    description: `abble is ${price} once and yours forever, with all 1.x updates. Not a subscription, and there's a 7 day money back guarantee.`,
+    title: `Pricing: ${paid(price, deal)} Once, Yours Forever`,
+    description: `abble is ${once(price, deal)} and yours forever, with all 1.x updates. Not a subscription, and there's a 7 day money back guarantee.`,
     path: '/pricing',
   });
 }
@@ -27,9 +27,9 @@ const faqs = (price, deal) => [
     link: ['/refund', 'refund policy'],
   },
   {
-    q: `How do I get my ${price} back on X?`,
-    a: `It's for the ${price} price, not the launch price. Buy abble, then post about it on X with a short screen recording of the notch. When the post hits ${reach()} views, email its link to ${SITE.email} from the email you sign in to abble with. We check it by hand, usually within a day, and refund your ${price}. The post needs to be public, mention abble and stay up. One per person.`,
-    link: ['/post', 'how to post'],
+    q: `How do I get my ${paid(price, deal)} back on X?`,
+    a: `Post about abble on X. When the post hits ${reach()} views, email its link to ${SITE.email} from the email you sign in to abble with, and we refund what you paid, usually within a day. One per person.`,
+    link: ['/refund#x', 'refund policy'],
   },
   {
     q: 'Does abble need the cloud?',
@@ -67,7 +67,7 @@ export default async function Pricing() {
         </div>
       </section>
 
-      <section className="faq2">
+      <section className="questions">
         <div className="medium">
           <h2 className="sh sh-s">pricing <em>questions</em>.</h2>
           <Faq items={faqs(price, deal)} />

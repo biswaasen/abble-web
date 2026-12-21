@@ -83,7 +83,7 @@ With abble, your dictation is turned into text on your Mac, and the audio and te
 
 Apple Dictation is free on every Mac, iPhone and iPad. abble costs **{price} once**, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it covers dictation and Claude Code in the notch.
 
-The details are on our [pricing page](/pricing). Pay the full {price}, and if your post about abble on X hits 1k views, you [get it back](/post).
+The details are on our [pricing page](/pricing). If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
 An example: say you dictate a few short replies and one 400 word update every workday. That's around 2,500 words a week, and Apple Dictation handles it for nothing. abble would do the same job for {price} once, so it's only worth it if holding fn or your own words save you time.
 

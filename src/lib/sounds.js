@@ -53,7 +53,6 @@ export function cue(ctx, name) {
     tone(3136, 3136, 0.4, 0.06);
   }
   if (name === 'click') tone(1900, 1500, 0.03, 0.25, 0, 'triangle');
-  if (name === 'blow') hiss(500, 1800, 0.38, 0.6);
   if (name === 'purr') {
     const o = ctx.createOscillator();
     const lfo = ctx.createOscillator();

@@ -61,7 +61,7 @@ Aqua's home page says Avalon ranks first of 14 dictation apps on Voice Arena. Th
 
 Aqua's [pricing page](https://aquavoice.com/pricing) has four plans. Free gives you 2,000 words and your first 3 Notetaker meetings. Pro is $10 a month billed yearly, or $12 billed monthly, with unlimited words and 3 meetings a month. Max is $19 a month yearly or $24 monthly and adds Realtime Mode, voice commands and unlimited meetings. Business is $19 a seat a month billed yearly, with at least 2 seats, and students with a school email get 70% off Pro and Max.
 
-abble costs {price}, once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code in the notch. [abble's pricing page](/pricing) has the details. Pay the full {price}, and if your post about abble on X hits 1k views, you [get it back](/post).
+abble costs {price}, once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code in the notch. [abble's pricing page](/pricing) has the details. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
 Over a year, that's **$120 for Aqua Pro billed yearly against {price} once for abble**, or $144 against {price} if you pay Aqua monthly. Aqua has a free plan, where abble has none, and student pricing that brings Pro down to $3 a month billed yearly, which is still $36 a year.
 

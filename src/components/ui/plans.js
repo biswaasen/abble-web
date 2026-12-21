@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import AppleMark from '@/components/ui/applemark';
 import { usePrices } from '@/components/ui/prices';
-import { reach } from '@/lib/pricing';
+import { paid, reach } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 
 export default function Plans({ onPick }) {
@@ -27,7 +27,7 @@ export default function Plans({ onPick }) {
         <a href="/buy" className="gbtn white">buy now</a>
         <p className="plan-needs">{SITE.needs}</p>
       </div>
-      {!deal && <Link href="/post" className="plan-refund" onClick={onPick}>post about abble on x, hit {reach()} views, get your {price} back ›</Link>}
+      <Link href="/refund#x" className="plan-refund" onClick={onPick}>post about abble on x, hit {reach()} views, get your {paid(price, deal)} back ›</Link>
     </>
   );
 }

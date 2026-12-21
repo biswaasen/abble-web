@@ -1,6 +1,6 @@
 # abble.si
 
-The website for abble, the fastest way to talk to your AI agents, all from the fn key on your Mac.
+The website for abble: your Mac's notch pings you when Claude Code needs you, and fn turns your voice into text in any app.
 
 Built with Next.js 16 and React 19. Posts are Markdown files.
 
@@ -22,17 +22,17 @@ public             the app icon and the mascot, in two sizes each
 public/covers      post covers, 720 by 450, in blog and vs folders
 public/banners     post banners, 2240 by 880, in blog and vs folders
 public/og          share image backgrounds, one per topic, plus the notch
-public/apps        Claude's icon for the hero and the features
+public/apps        Claude's and Cursor's icons for the hero and the features
 public/notch       notch screenshots from the app
 public/panels      panel screenshots from the app
-public/people      early users' photos, one per handle, and the hero call's mascot avatars
+public/people      early users' photos, one per handle
 public/sky         the hero's sky backgrounds
 src/app            pages and routes
 src/components     home, blog, layout and ui pieces
 src/lib            content loading, prices, SEO and site details
 ```
 
-The download link and the words and numbers on `/post` come from the abble Worker; its address is in `src/lib/site.js`. The price, the launch price and its end date live in `src/lib/pricing.js`; the launch line drops off by itself in the first build after the end date, or set `LAUNCH` to `null` to remove it.
+The download link and the price come from the abble Worker (`GET /price`); its address is in `src/lib/site.js`. The price, the launch price and its end date live in the database's `pricing` row, never in the code; pages show the launch price while it runs and drop it within 5 minutes of the end date. Contact and refund claims go to `SITE.email`.
 
 ## Writing a post
 

@@ -3,17 +3,18 @@ import Hero from '@/components/home/hero';
 import Features from '@/components/home/features';
 import Love from '@/components/home/love';
 import Faq from '@/components/ui/faq';
+import Help from '@/components/ui/help';
 import Plans from '@/components/ui/plans';
-import { once, pricing } from '@/lib/pricing';
+import { once, paid, pricing } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export async function generateMetadata() {
-  const { price } = await pricing();
+  const { price, deal } = await pricing();
   return pageMeta({
     title: "abble pings you when your AI agent needs you",
     description:
-      `abble drops Claude Code's questions from your Mac's notch, so you can step away until your agent needs you. Answer with a click, or hold fn and talk. ${price} once, yours forever.`,
+      `abble drops Claude Code's questions from your Mac's notch, so you can step away until your agent needs you. Answer with a click, or hold fn and talk. ${once(price, deal)}, yours forever.`,
     path: '/',
   });
 }
@@ -50,7 +51,7 @@ const faqs = (price, deal) => [
   },
   {
     q: 'How is abble different from Wispr Flow?',
-    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and it's ${price} once, with no subscription.`,
+    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and it's ${paid(price, deal)} once, with no subscription.`,
   },
   {
     q: 'When can I download abble?',
@@ -68,18 +69,19 @@ export default async function Home() {
 
       <Love />
 
-      <section className="pricing2" id="pricing">
+      <section className="pricing" id="pricing">
         <div className="medium center">
           <h2 className="sh">pay once. <em>yours forever</em>.</h2>
           <Plans />
-          <p className="works2"><Link href="/pricing">see pricing ›</Link></p>
+          <p className="works"><Link href="/pricing">see pricing ›</Link></p>
         </div>
       </section>
 
-      <section className="faq2" id="faq">
+      <section className="questions" id="faq">
         <div className="medium">
           <h2 className="sh">questions.</h2>
           <Faq items={faqs(price, deal)} />
+          <Help />
         </div>
       </section>
     </div>

@@ -48,7 +48,7 @@ Both work in any text field, from Slack and Gmail to Notion, Cursor and Terminal
 
 Superwhisper's [plans page](https://superwhisper.com/docs/billing/plans) lists Pro at $8.49 a month, $84.99 a year or $249.99 once. Every option has the same features, and only the billing differs. One licence covers all your devices, with no limit on Macs or Windows PCs. Students and nonprofits get 40% off if they ask before buying, and the [pricing page](https://superwhisper.com/pricing) offers a refund within 14 days.
 
-abble is {price} once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update. Pay the full {price}, and if your post about abble on X hits 1k views, you [get it back](/post).
+abble is {price} once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
 Take an example. Say you dictate every day for three years. Superwhisper Pro billed yearly comes to $254.97, or $249.99 if you bought the lifetime licence on day one. abble comes to {price}, whether you use it for three years or ten. Both now let you pay once and be done, and abble's one payment is the smaller one. If you'd rather pay nothing at all, Superwhisper's free plan does that, as long as local models without AI modes are enough for you.
 

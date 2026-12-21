@@ -80,6 +80,7 @@ export default function Get() {
             <Command text={SITE.install} />
             <p>no terminal: after step 1, open abble and close the warning. then go to system settings, privacy & security, scroll down and click open anyway.</p>
           </details>
+          <p className="get-help">stuck? email <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
         </>
       )}
       <p className="get-fine"><Priceline /></p>

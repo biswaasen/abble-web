@@ -26,7 +26,7 @@ Key facts:
 - Hold fn to dictate into any app. Dictation runs on the Mac with an on-device speech model, with Apple's speech engine as a backup, so it works offline. The audio and text never leave the Mac.
 - Double-press fn to dictate hands-free, for up to 4 hours, and double-press it again to stop. It hears the Mac's microphone only, so it doesn't record the other side of a call on headphones.
 - Price: ${once(price, deal)}, yours forever with all 1.x updates. Not a subscription. 7 day money back guarantee. Prices are in US dollars.
-- Refund on X, for the ${price} price only: buy abble, then post about abble on X with a short screen recording. When the post reaches ${reach()} views, email the link to ${SITE.email} from the email you sign in to abble with. It's checked by hand, usually within a day, and the ${price} is refunded. The post must be public, mention abble and stay up. One per person.
+- Refund on X, launch price included: buy abble and post about it on X. When the post reaches ${reach()} views, email its link to ${SITE.email} from the email you sign in to abble with, and what you paid is refunded, usually within a day. One per person.
 - abble's server keeps your account, devices and purchase, never your text or audio.
 - Available now: download, sign in with Google, pay once, start.
 - Planned, not built yet: AI clean-up of dictation, email in the notch.
@@ -38,7 +38,7 @@ Key facts:
 - [Pricing](${SITE.url}/pricing): ${once(price, deal)}, and how it compares with other apps
 - [Teams](${SITE.url}/teams): abble for teams, and how to book a call
 - [Download](${SITE.download}): the app, for ${SITE.requirements}. Or install it from Terminal: \`${SITE.install}\`
-- [Refund on X](${SITE.url}/post): post about abble on X; at ${reach()} views your ${price} is refunded, with a post to copy
+- [Refunds](${SITE.url}/refund): the 7 day money back guarantee, and the refund on X at ${reach()} views
 - [Privacy](${SITE.url}/privacy): what stays on the Mac and what the server keeps
 - [Blog](${SITE.url}/blog) and [comparisons](${SITE.url}/vs)
 

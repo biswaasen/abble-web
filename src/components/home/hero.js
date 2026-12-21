@@ -212,12 +212,12 @@ export default function Hero() {
   if (key === 'cl') cap = <Mark size={22} />;
 
   return (
-    <section className="hero2">
-      <div className="hero2-text">
+    <section className="hero">
+      <div className="hero-text">
         <Offer />
         <h1>abble pings you when <br />your <Flip /> <em>agent</em> needs you.</h1>
         <p className="lede">answer with your voice or a click. hold fn to type anywhere too.</p>
-        <div className="cta2">
+        <div className="cta">
           <a className="gbtn" href="/download"><AppleMark size={20} />download</a>
           <a className="gbtn white" href="#how">see how it works</a>
         </div>

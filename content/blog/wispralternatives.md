@@ -93,7 +93,7 @@ Your dictation is turned into text on your Mac, by an on-device speech model wit
 
 When Claude Code asks a question or needs permission, a card drops from the notch and you answer with a click or your voice.
 
-It costs **{price}, once** ([pricing](/pricing)), with a 7 day money back guarantee. There's no subscription, it's yours to keep with every 1.x update, and it includes Claude Code in the notch. Pay the full {price}, and if your post about abble on X, in your own words with the link, hits 1k views, you [get it back](/post).
+It costs **{price}, once** ([pricing](/pricing)), with a 7 day money back guarantee. There's no subscription, it's yours to keep with every 1.x update, and it includes Claude Code in the notch. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
 Wispr is ahead in a few places. It has a free plan, and abble doesn't. Its editing is built, and ours is only planned. It detects which of its 100 plus languages you're speaking, while abble uses one at a time, and it runs on Windows and phones. abble needs macOS 26 or later on Apple silicon. More in [abble vs Wispr Flow](/vs/wispr-flow).
 

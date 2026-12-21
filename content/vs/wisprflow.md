@@ -50,7 +50,7 @@ Both let you teach them names and jargon. Wispr calls it a dictionary, and abble
 
 Wispr Flow lists four plans on its [pricing page](https://wisprflow.ai/pricing): Free, Pro at $15 a month ($144 a year), Growth for teams at $23 to $33 a seat, and Enterprise at a custom price. Students get 50% off Pro.
 
-abble costs {price}, once. It's a one-time purchase with no subscription, and it's yours to keep, with every 1.x update and Claude Code in the notch. There's no free plan, only a 7 day money back guarantee. Pay the full {price}, and if your post about abble on X hits 1k views, you [get it back](/post).
+abble costs {price}, once. It's a one-time purchase with no subscription, and it's yours to keep, with every 1.x update and Claude Code in the notch. There's no free plan, only a 7 day money back guarantee. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
 A worked example makes the gap concrete. Say you dictate every working day and pay Wispr yearly. That's $144 a year for Wispr Flow Pro, so after three years you've spent $432. abble costs {price} once, however long you use it. A student paying half price for Wispr Pro still pays $72 a year, more than seven times what abble costs in total. Our [Wispr Flow pricing breakdown](/blog/wispr-flow-pricing) covers every Wispr plan, its free limit and its India price.
 

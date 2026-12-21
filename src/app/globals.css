@@ -65,7 +65,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .buy-in { position: relative; display: flex; flex-direction: column; align-items: center; padding: 36px 32px 28px; text-align: center; }
 .buy-x { position: absolute; top: 16px; right: 16px; display: grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 0; border-radius: 50%; background: rgba(0, 0, 0, 0.05); color: var(--muted); }
 .buy-x:hover { background: rgba(0, 0, 0, 0.09); color: var(--ink); }
-.buy.wide { width: min(640px, 100% - 32px); }
 .buy h2 { margin-top: 14px; font-size: 26px; font-weight: 700; letter-spacing: -0.02em; }
 .sheet {
   position: absolute;
@@ -318,7 +317,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .gbtn.get { margin: 40px 0 28px; }
 .cmd { display: flex; align-items: center; gap: 10px; width: 100%; margin: 12px 0; padding: 6px 6px 6px 16px; border: 0; border-radius: 14px; background: #111113; font: inherit; cursor: pointer; }
 .cmd code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; text-align: left; color: #f5f5f7; font: 13px/1.6 var(--mono); }
-.cmd span { flex: none; padding: 8px 14px; border-radius: 10px; background: #2c2c30; color: #fff; font-size: 14px; }
+.cmd span { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: #2c2c30; color: #fff; }
 .cmd:hover span { background: #3a3a3f; }
 
 .page { background: #fafafa; }
@@ -378,18 +377,25 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .install li { position: relative; padding: 18px 0 18px 54px; border-top: 1px solid rgba(0, 0, 0, 0.07); }
 .install b { position: absolute; left: 0; top: 18px; display: grid; place-items: center; width: 34px; height: 29px; border-radius: 9px; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14), 0 3px 0 #c7c7cc; font-size: 14px; font-weight: 600; }
 .install h3 { font-size: 18px; line-height: 1.35; font-weight: 500; letter-spacing: -0.01em; }
-.install p, .get-more p { margin-top: 4px; font-size: 15px; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
+.install p { margin-top: 4px; font-size: 15px; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
 .install .cmd { margin-bottom: 2px; }
-.get-sub { margin-top: 6px; font-size: 16px; color: var(--muted); }
-.get-sub a { color: var(--blue); }
-.wide h2 + .gbtn, .get-sub + .gbtn { margin-top: 18px; }
-.get-more { width: 100%; padding: 16px 0; border-top: 1px solid rgba(0, 0, 0, 0.07); border-bottom: 1px solid rgba(0, 0, 0, 0.07); text-align: left; }
-.get-more summary { font-size: 15px; color: var(--blue); cursor: pointer; list-style: none; }
-.get-more summary::-webkit-details-marker { display: none; }
-.get-more p { margin-top: 12px; }
-.get-help { margin-top: 14px; font-size: 14px; color: var(--muted); }
-.get-help a { color: var(--blue); }
-.get-fine { margin-top: 18px; font-size: 13px; line-height: 1.45; color: var(--muted-2); text-wrap: balance; }
+.hero .cmd.soft { width: auto; max-width: 100%; margin: 20px auto 0; padding: 4px 4px 4px 16px; border-radius: 12px; background: rgba(0, 0, 0, 0.045); }
+.cmd.soft code { color: var(--ink); font-size: 13.5px; }
+.cmd.soft span { width: 32px; height: 32px; border-radius: 9px; background: none; color: var(--muted); }
+.cmd.soft:hover span { background: rgba(0, 0, 0, 0.06); color: var(--ink); }
+.again { margin: 28px 0 8px; font-size: 16px; color: var(--muted); }
+.again a, .way-fine a { color: var(--blue); }
+.ways { display: grid; gap: 16px; margin-top: 40px; text-align: left; }
+.way { position: relative; padding: 28px 28px 24px; border-radius: 24px; background: #fff; box-shadow: var(--card); }
+.way h2 { font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; }
+.way > p { margin-top: 6px; font-size: 16px; line-height: 1.5; color: var(--muted); text-wrap: pretty; }
+.way .install { margin-top: 12px; }
+.way-tag { position: absolute; top: 28px; right: 28px; padding: 3px 10px; border-radius: 999px; background: rgba(10, 110, 240, 0.1); color: var(--blue); font-size: 13px; font-weight: 600; }
+.way-note { padding-top: 16px; border-top: 1px solid rgba(0, 0, 0, 0.07); font-size: 14px; line-height: 1.5; color: var(--muted-2); text-wrap: pretty; }
+.then { margin-top: 48px; }
+.then h2 { font-size: 28px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; }
+.then p { margin-top: 6px; font-size: 17px; color: var(--muted); }
+.way-fine { margin-top: 28px; font-size: 14px; color: var(--muted-2); }
 
 
 .topics { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 32px; }
@@ -554,7 +560,6 @@ body:has(.home) .foot { background: #fafafa; }
   .ic { display: none; }
   .wrap, .medium, .narrow { width: calc(100% - 32px); }
   .steps, .posts { grid-template-columns: 1fr; }
-  .wide .buy-in { padding: 30px 20px 24px; }
   .plan { padding: 28px 24px; }
   .plan .price { font-size: 52px; gap: 10px; }
   .faq summary { padding: 20px 0; font-size: 17.5px; line-height: 23px; }
@@ -667,4 +672,7 @@ body:has(.home) .foot { background: #fafafa; }
   .offer { padding: 7px 15px; font-size: 14px; }
   .hero h1 { font-size: min(40px, 8.4vw); }
   .handoff { display: inline-block; }
+  .hero .cmd.soft { display: none; }
+  .way { padding: 24px 20px 20px; }
+  .way-tag { top: 24px; right: 20px; }
 }

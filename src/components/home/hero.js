@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import AppleMark from '@/components/ui/applemark';
+import Command from '@/components/ui/command';
 import Cut from '@/components/ui/cut';
 import Flip from '@/components/home/flip';
 import Offer from '@/components/ui/offer';
@@ -221,6 +222,7 @@ export default function Hero() {
           <a className="gbtn" href="/download"><AppleMark size={20} />download</a>
           <a className="gbtn white" href="#how">see how it works</a>
         </div>
+        <Command text={SITE.install} className="soft" />
         <a className="handoff" href={SITE.handoff}>on your phone? email abble to your Mac</a>
         <p className="note"><Priceline /></p>
       </div>

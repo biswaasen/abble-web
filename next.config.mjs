@@ -5,8 +5,7 @@ const nextConfig = {
   devIndicators: false,
   async redirects() {
     return [
-      { source: '/waitlist', destination: '/#download', permanent: true },
-      { source: '/download', destination: '/#download', permanent: false },
+      { source: '/waitlist', destination: '/download', permanent: true },
       { source: '/post', destination: '/refund#x', permanent: false },
       { source: '/buy', destination: `${api}/buy`, permanent: false },
     ];

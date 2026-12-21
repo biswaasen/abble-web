@@ -12,5 +12,5 @@ export const SITE = {
   hunt: 'https://www.producthunt.com/posts/abble',
   install: 'curl -fsSL https://abble.si/install.sh | sh',
   unblock: 'xattr -cr /Applications/abble.app && open -a abble',
-  handoff: `mailto:?subject=${encodeURIComponent('abble for my Mac')}&body=${encodeURIComponent('https://abble.si/#download')}`,
+  handoff: `mailto:?subject=${encodeURIComponent('abble for my Mac')}&body=${encodeURIComponent('https://abble.si/download')}`,
 };

@@ -13,7 +13,7 @@ export default function Privacy() {
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">your voice is <em>yours</em>.</h1>
-          <p className="ss">last updated 20 december 2026.</p>
+          <p className="ss">last updated 21 december 2026.</p>
         </div>
       </section>
       <section className="simple">
@@ -33,8 +33,8 @@ export default function Privacy() {
               </li>
               <li>
                 <strong>Your account.</strong> You sign in with Google. abble&rsquo;s server keeps your email, your devices and your purchase, to
-                run your copy of abble. It never receives your text or audio. If you post about abble on X for the refund,
-                we keep the link to your post so we can check it.
+                run your copy of abble. It never receives your text or audio. If you email us your post on X for the refund,
+                we keep that email so we can check the post.
               </li>
               <li>
                 <strong>Your history stays on your Mac.</strong> Recent dictations are saved in files on your Mac so you
@@ -49,6 +49,7 @@ export default function Privacy() {
             <h2>This website</h2>
             <ul>
               <li>We count visits with Vercel Web Analytics, which sets no cookies and doesn&rsquo;t identify you. We do not use advertising cookies.</li>
+              <li>We count downloads of abble with the country they come from, and nothing else: no name, email or address.</li>
             </ul>
             <h2>Contact</h2>
             <p>

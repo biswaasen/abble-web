@@ -14,6 +14,7 @@ export default async function sitemap() {
     { path: '/privacy', priority: 0.3, changeFrequency: 'yearly', lastModified: '2026-12-19' },
     { path: '/terms', priority: 0.3, changeFrequency: 'yearly', lastModified: '2026-12-19' },
     { path: '/refund', priority: 0.3, changeFrequency: 'yearly', lastModified: '2026-12-19' },
+    { path: '/support', priority: 0.3, changeFrequency: 'yearly', lastModified: '2026-12-21' },
   ];
   return [
     ...pages.map((p) => ({ url: `${SITE.url}${p.path === '/' ? '' : p.path}`, lastModified: p.lastModified, changeFrequency: p.changeFrequency, priority: p.priority })),

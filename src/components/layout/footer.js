@@ -39,6 +39,7 @@ const COLS = [
       ['/privacy', 'Privacy'],
       ['/terms', 'Terms'],
       ['/refund', 'Refunds'],
+      ['/support', 'Support'],
       [SITE.hunt, 'Product Hunt'],
       [`mailto:${SITE.email}`, SITE.email],
     ],

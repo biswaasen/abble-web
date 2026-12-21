@@ -83,7 +83,7 @@ export default function Nav() {
         <div className="bar-r">
           <Link href="/#claude-code" onClick={close}>agents</Link>
           <Link href="/pricing" aria-current={on('/pricing')} onClick={close}>pricing</Link>
-          <a href="/download?signin" onClick={close}>log in</a>
+          <a href="/download" onClick={close}>log in</a>
         </div>
       </nav>
       {open && (

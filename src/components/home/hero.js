@@ -219,10 +219,10 @@ export default function Hero() {
         <h1>abble pings you when <br />your <Flip /> <em>agent</em> needs you.</h1>
         <p className="lede">answer with your voice or a click. hold fn to type anywhere too.</p>
         <div className="cta">
-          <a className="gbtn" href="/download"><AppleMark size={20} />download</a>
+          <a className="gbtn" href="/download"><AppleMark size={20} />install abble<span className="go" aria-hidden="true">→</span></a>
           <a className="gbtn white" href="#how">see how it works</a>
         </div>
-        <Command text={SITE.install} className="soft" />
+        <Command text={SITE.install} className="soft" tag="fastest" />
         <a className="handoff" href={SITE.handoff}>on your phone? email abble to your Mac</a>
         <p className="note"><Priceline /></p>
       </div>

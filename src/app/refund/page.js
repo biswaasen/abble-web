@@ -14,7 +14,7 @@ export default function Refund() {
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">refunds, <em>simply</em>.</h1>
-          <p className="ss">last updated 19 december 2026.</p>
+          <p className="ss">last updated 21 december 2026.</p>
         </div>
       </section>
       <section className="simple">

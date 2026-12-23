@@ -28,8 +28,8 @@ export default function Privacy() {
                 so dictation works offline too.
               </li>
               <li>
-                <strong>Your words, not your screen.</strong> Your vocabulary list and the names abble learns stay on your Mac. abble never sends
-                text from your screen.
+                <strong>Your words, not your screen.</strong> The names abble learns when you fix them stay on your Mac. abble never
+                sends text from your screen.
               </li>
               <li>
                 <strong>Your account.</strong> You sign in with Google. abble&rsquo;s server keeps your email, your devices and your purchase, to
@@ -41,8 +41,8 @@ export default function Privacy() {
                 can paste or open them again. You can delete them at any time.
               </li>
               <li>
-                <strong>Claude Code.</strong> Claude Code&rsquo;s questions reach abble through a local connection on your Mac. They are not sent
-                anywhere.
+                <strong>Your agents.</strong> What Claude Code and your other agents ask reaches abble through a local connection on your Mac.
+                abble gives your answer back to the agent that asked, and sends nothing anywhere else.
               </li>
               <li>We never sell your data, and we never use your voice or text to train models.</li>
             </ul>

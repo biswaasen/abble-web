@@ -13,7 +13,7 @@ export default function Privacy() {
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">your voice is <em>yours</em>.</h1>
-          <p className="ss">last updated 21 december 2026.</p>
+          <p className="ss">last updated 23 december 2026.</p>
         </div>
       </section>
       <section className="simple">
@@ -23,8 +23,8 @@ export default function Privacy() {
             <ul>
               <li>
                 <strong>Dictation stays on your Mac.</strong> When you dictate, abble turns your voice into text on your Mac with an on-device
-                speech model, or with Apple&rsquo;s on-device speech engine as a backup. It listens only while you hold fn, or between one
-                double-press of fn and the next. The sound is deleted once it&rsquo;s text. The audio and the text are not sent to us or anyone else,
+                speech model, or with Apple&rsquo;s on-device speech engine as a backup. It listens only while you hold fn.
+                The sound is deleted once it&rsquo;s text. The audio and the text are not sent to us or anyone else,
                 so dictation works offline too.
               </li>
               <li>

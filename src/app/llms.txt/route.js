@@ -23,8 +23,11 @@ Key facts:
 
 - Platform: ${SITE.requirements}. Mac only.
 - Claude Code's questions, permission requests and plans drop from the notch as cards. Answer with a click or by holding fn and speaking; risky commands still need a click.
+- Other agents that support MCP (the Claude app, Cursor, Codex and more) can send a question, an approval, a plan or a note to the notch too, once abble is added to them as an MCP server: ${SITE.url}/support#agents. They choose when to ask; abble doesn't read their own prompts.
+- When several agents need you, their cards wait in one pile, one at a time.
 - Hold fn to dictate into any app. Dictation runs on the Mac with an on-device speech model, with Apple's speech engine as a backup, so it works offline. The audio and text never leave the Mac.
-- Double-press fn to dictate hands-free, for up to 4 hours, and double-press it again to stop. It hears the Mac's microphone only, so it doesn't record the other side of a call on headphones.
+- One hold of fn can last up to 10 minutes. It hears the Mac's microphone only.
+- Fix a misheard name in the text box, and abble learns the spelling. What it learns stays on the Mac.
 - Price: ${once(price, deal)}, yours forever with all 1.x updates. Not a subscription. 7 day money back guarantee. Prices are in US dollars.
 - Refund on X, launch price included: buy abble and post about it on X. When the post reaches ${reach()} views, email its link to ${SITE.email} from the email you sign in to abble with, and what you paid is refunded, usually within a day. One per person.
 - abble's server keeps your account, devices and purchase, never your text or audio.
@@ -38,6 +41,7 @@ Key facts:
 - [Pricing](${SITE.url}/pricing): ${once(price, deal)}, and how it compares with other apps
 - [Teams](${SITE.url}/teams): abble for teams, and how to book a call
 - [Download](${SITE.download}): the app, for ${SITE.requirements}. Or install it from Terminal: \`${SITE.install}\`
+- [Support](${SITE.url}/support): who to email, and how to connect other agents
 - [Refunds](${SITE.url}/refund): the 7 day money back guarantee, and the refund on X at ${reach()} views
 - [Privacy](${SITE.url}/privacy): what stays on the Mac and what the server keeps
 - [Blog](${SITE.url}/blog) and [comparisons](${SITE.url}/vs)

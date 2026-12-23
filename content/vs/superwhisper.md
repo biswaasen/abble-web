@@ -5,7 +5,7 @@ description: "abble vs Superwhisper for Mac dictation, compared on price, offlin
 keyword: "superwhisper"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-20"
+updated: "2026-12-23"
 rival: "Superwhisper"
 faqs:
   - q: "How much does Superwhisper cost?"
@@ -30,7 +30,7 @@ We make abble, so this comparison is written by us, about a rival. I've tried to
 | --- | --- | --- |
 | Price | [{price} once](/pricing) | Free, or Pro at $8.49 a month, $84.99 a year or $249.99 once |
 | Free plan | None; {price} once, with a 7 day money back guarantee | Unlimited dictation with local Whisper models, up to two modes without AI, and a Pro trial of 3,000 words |
-| How you dictate | Hold fn, talk, let go, or double-press fn to start and stop | Hold the right Command key by default, or press Option and Space to start and stop |
+| How you dictate | Hold fn, talk, let go | Hold the right Command key by default, or press Option and Space to start and stop |
 | Speech engine | An on-device speech model on the Mac, with Apple's engine as a backup | Local models (Whisper, plus Parakeet and Cohere Transcribe on Pro) or cloud models |
 | Works offline | Yes | Yes, with a local model |
 | AI formatting | Planned | AI modes on Pro |
@@ -42,7 +42,7 @@ We make abble, so this comparison is written by us, about a rival. I've tried to
 
 ## What they have in common
 
-Both work in any text field, from Slack and Gmail to Notion, Cursor and Terminal. Both let you hold a key while you speak, and both take custom vocabulary and text replacements. Both can turn speech into text without a connection. If that's all you need, either will do, and the rest of this page is about everything else.
+Both work in any text field, from Slack and Gmail to Notion, Cursor and Terminal. Both let you hold a key while you speak, and both handle names and jargon: Superwhisper with a custom vocabulary and text replacements, abble by learning the names you fix. Both can turn speech into text without a connection. If that's all you need, either will do, and the rest of this page is about everything else.
 
 ## What each costs over three years
 

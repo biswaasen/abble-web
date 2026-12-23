@@ -20,7 +20,7 @@ export default function Plans({ onPick }) {
         <ul className="plan-list">
           <li>yours forever, all 1.x updates</li>
           <li>7 day money back guarantee</li>
-          <li>pings you when claude code needs you</li>
+          <li>pings you when your agent needs you</li>
           <li>dictation in any app, works offline</li>
         </ul>
         <a href="/download" className="gbtn" onClick={onPick}><AppleMark size={18} />install abble<span className="go" aria-hidden="true">→</span></a>

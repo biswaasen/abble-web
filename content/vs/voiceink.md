@@ -5,7 +5,7 @@ description: "abble vs VoiceInk for Mac dictation: {price} once against a $25 li
 keyword: "voiceink"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-20"
+updated: "2026-12-23"
 rival: "VoiceInk"
 faqs:
   - q: "How much does VoiceInk cost?"
@@ -32,11 +32,11 @@ We make abble, so this is written by us, about a rival, and I say plainly where 
 | --- | --- | --- |
 | Price | [{price} once](/pricing) | Paid once: $25 (1 Mac), $39 (2), $49 (3), $159 (10) |
 | Free option | None; {price} once, with a 7 day money back guarantee | Trial of 7 days, or build it from source |
-| How you dictate | Hold fn, talk, let go, or double-press fn to go hands-free | Your shortcut: push to talk, toggle, hybrid or double tap; fn works alone |
+| How you dictate | Hold fn, talk, let go | Your shortcut: push to talk, toggle, hybrid or double tap; fn works alone |
 | Speech engine | An on-device speech model on the Mac, with Apple's engine as a backup | Parakeet, Whisper, Nemotron, Cohere Transcribe, SenseVoice, Apple Speech, or cloud providers |
 | Works offline | Yes | Yes, with a local model |
 | AI clean up of filler words | Planned | Yes, in the cloud or on the Mac with VoiceInk Refine |
-| Your own words | Custom words and text replacements | Personal dictionary, word replacements and Auto Learn |
+| Your own words | Learns the names you fix | Personal dictionary, word replacements and Auto Learn |
 | Audio file transcription | No | Yes |
 | Claude Code | Questions, permission requests and plans as cards in the notch | No Claude Code cards described |
 | Platforms | macOS 26 on Apple silicon only | macOS 15 or later, plus a separate iPhone and iPad app |

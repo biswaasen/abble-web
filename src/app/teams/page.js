@@ -35,7 +35,8 @@ const faqs = (price) => [
   },
   {
     q: 'Which agents does abble work with?',
-    a: "Claude Code today, in Terminal, Cursor and VS Code: its questions, permission requests and plans drop from the notch as cards. In the Claude app, the notch tells you a session needs you and opens it. Anyone can dictate prompts into any agent's chat box.",
+    a: "Claude Code, in Terminal, Cursor and VS Code: its questions, permission requests and plans drop from the notch as cards. The Claude app, Cursor's agent, Codex and other agents that support MCP can ask you in the notch too, once you connect them.",
+    link: ['/support#agents', 'how to connect them'],
   },
   {
     q: 'Is there a team plan?',

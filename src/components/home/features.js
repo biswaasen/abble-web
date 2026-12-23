@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import Cut from '@/components/ui/cut';
 import Typing from '@/components/home/typing';
 
@@ -26,14 +27,14 @@ const ROWS = [
     ),
     screen: (
       <Screen at="100% 100%">
-        <Cut src="/panels/allow.png" w={1240} h={608} x={161} y={14} cw={918} ch={491} r={68} width="74%" sizes={SIZES} alt="" />
+        <Cut src="/panels/permission.png" w={1240} h={602} x={161} y={14} cw={918} ch={485} r={68} width="74%" sizes={SIZES} alt="" />
       </Screen>
     ),
   },
   {
     id: 'dictation',
     title: <>hold <kbd>fn</kbd><br />to dictate.</>,
-    more: <>double-press it to go hands-free.</>,
+    more: <>let go, and your words are typed. fix a name, and abble learns it.</>,
     say: <p className="fr-me">make the login test retry</p>,
     screen: (
       <Screen>
@@ -46,6 +47,22 @@ const ROWS = [
             <div className="fr-compose-row"><i className="fr-plus">+</i><i className="fr-send">↑</i></div>
           </div>
         </div>
+      </Screen>
+    ),
+  },
+  {
+    id: 'pile',
+    title: <>many agents,<br />one at a time.</>,
+    more: <>claude code, cursor, codex. they wait their turn in the notch. <Link href="/support#agents">connect yours ›</Link></>,
+    say: (
+      <>
+        <p className="fr-them">Cursor: which database?</p>
+        <p className="fr-me">postgres</p>
+      </>
+    ),
+    screen: (
+      <Screen at="0% 100%">
+        <Cut src="/panels/pile.png" w={1240} h={930} x={161} y={14} cw={918} ch={813} r={68} width="66%" sizes={SIZES} alt="" />
       </Screen>
     ),
   },

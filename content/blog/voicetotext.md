@@ -5,7 +5,7 @@ description: "The best voice to text apps for Mac, iPhone, Windows and Android, 
 keyword: "voice to text app"
 cluster: "apps"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2026-12-23"
 faqs:
   - q: "What is the best free voice to text app?"
     a: "The one that came with your device. Dictation on a Mac, iPhone or iPad, voice typing on Windows (press the Windows key and H) and Gboard voice typing on Android are all free. On a Mac, the free plans from Superwhisper and Spokenly add unlimited dictation with speech models that run on your computer."
@@ -42,7 +42,7 @@ We read each vendor's pricing page, help centre and docs on 11 December 2026 and
 
 ## On a Mac
 
-abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is pasted into whatever app you're in: Slack, Gmail, Notion, a code editor. It turns your speech into text on the Mac, with Apple's speech engine as a backup, so it works with no connection and the audio never leaves your Mac. It takes your own words and text replacements, and keeps your dictation history local.
+abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is pasted into whatever app you're in: Slack, Gmail, Notion, a code editor. It turns your speech into text on the Mac, with Apple's speech engine as a backup, so it works with no connection and the audio never leaves your Mac. It learns the names you fix, and keeps your dictation history local.
 
 It also does something most dictation apps don't. Claude Code's questions, permission requests and plans drop from the notch as cards you answer with a click or by holding fn and speaking. Risky commands still need a click.
 

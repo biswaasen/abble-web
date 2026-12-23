@@ -22,11 +22,16 @@ export async function generateMetadata() {
 const faqs = (price, deal) => [
   {
     q: 'What is abble?',
-    a: "abble pings you when your AI agent needs you. When Claude Code asks a question, wants to run a command or has a plan ready, a card drops from your Mac's notch: click the answer, or hold fn and say it. Hold fn in any other app to dictate, or double-press it to go hands-free, so you talk back instead of typing.",
+    a: "abble pings you when your AI agent needs you. When Claude Code asks a question, wants to run a command or has a plan ready, a card drops from your Mac's notch: click the answer, or hold fn and say it. Hold fn in any other app to dictate, so you talk back instead of typing.",
   },
   {
     q: 'Which agents does abble work with?',
-    a: "Claude Code today, in Terminal, Cursor and VS Code: its questions, permission requests and plans drop from the notch as cards. In the Claude app, the notch tells you a session needs you and opens it. You can dictate prompts into any agent's chat box.",
+    a: "Claude Code, in Terminal, Cursor and VS Code: its questions, permission requests and plans drop from the notch as cards. The Claude app, Cursor's agent, Codex and other agents that support MCP can ask you in the notch too, once you connect them.",
+    link: ['/support#agents', 'how to connect them'],
+  },
+  {
+    q: 'What if several agents need me at once?',
+    a: "Their cards wait in one pile, so you see one at a time. Answer it and the next one comes up, or swipe to look through them.",
   },
   {
     q: 'How much does abble cost?',
@@ -42,8 +47,8 @@ const faqs = (price, deal) => [
     a: "Yes. Dictation runs on your Mac with an on-device speech model, and Apple's speech engine as a backup, so it works with no connection.",
   },
   {
-    q: 'Can I dictate without holding fn?',
-    a: "Yes. Double-press fn to start and double-press it again to stop, for up to 4 hours. Under 10 minutes, the text is typed where your cursor is. Anything longer is copied and saved in the notch. It hears your Mac's microphone only, so on a call with headphones it won't pick up the other side.",
+    q: 'How long can I dictate for?',
+    a: "Up to 10 minutes in one go. Hold fn, talk, and let go: your words are typed where your cursor is.",
   },
   {
     q: 'Which Macs does abble work on?',

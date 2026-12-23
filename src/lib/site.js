@@ -11,6 +11,7 @@ export const SITE = {
   api: (process.env.ABBLE_API || 'https://abble.abbleapp.workers.dev').replace(/\/$/, ''),
   hunt: 'https://www.producthunt.com/posts/abble',
   install: 'curl -fsSL https://abble.si/install.sh | sh',
+  mcp: '/Applications/abble.app/Contents/MacOS/abble',
   unblock: 'xattr -cr /Applications/abble.app && open -a abble',
   handoff: `mailto:?subject=${encodeURIComponent('abble for my Mac')}&body=${encodeURIComponent('https://abble.si/download')}`,
 };

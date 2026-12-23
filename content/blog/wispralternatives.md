@@ -5,7 +5,7 @@ description: "The best Wispr Flow alternatives for Mac, from free Apple Dictatio
 keyword: "wispr flow alternatives"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2026-12-23"
 faqs:
   - q: "What is the best free alternative to Wispr Flow on a Mac?"
     a: "Apple Dictation is free and built into every Mac. If you want a dedicated app, Superwhisper's free plan gives you unlimited dictation with local Whisper models, and Spokenly's free plan gives you unlimited transcription on your Mac."
@@ -87,7 +87,7 @@ It's free to start with 2,000 words, though the [pricing page](https://aquavoice
 
 ## abble, the one I'm building
 
-abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is pasted into whatever app you're in, with your custom vocabulary and text replacements applied. Esc cancels.
+abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is pasted into whatever app you're in, with the names you've fixed before spelled right. Esc cancels.
 
 Your dictation is turned into text on your Mac, by an on-device speech model with Apple's speech engine, built into macOS 26, as a backup. It works offline, and the audio and text never leave the Mac. That fixes two reasons people leave Wispr: the connection, and sending work audio to an outside company.
 

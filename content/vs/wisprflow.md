@@ -5,7 +5,7 @@ description: "abble vs Wispr Flow, written by abble: both type what you say into
 keyword: "wispr flow alternative"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-20"
+updated: "2026-12-23"
 rival: "Wispr Flow"
 faqs:
   - q: "Is there a Wispr Flow alternative that works offline?"
@@ -15,7 +15,7 @@ faqs:
   - q: "Does abble work on Windows, iPhone or Android?"
     a: "No. abble is a Mac app and needs macOS 26 on Apple silicon. Wispr Flow runs on Mac, Windows, iPhone and Android, so it's the better choice if you dictate on several devices."
   - q: "Does abble remove filler words like Wispr Flow does?"
-    a: "Not yet. Removing ums and spoken corrections is planned for abble. Today abble types what you said, with your custom vocabulary and text replacements applied."
+    a: "Not yet. Removing ums and spoken corrections is planned for abble. Today abble types what you said, with the names you've fixed before spelled right."
 ---
 
 Say you like the idea behind Wispr Flow. You hold a key, talk, and the text appears wherever your cursor is. Then you see the $15 a month price, or you try it on a train with no signal and nothing happens, because Wispr's help centre says transcription needs an internet connection.
@@ -30,7 +30,7 @@ We make abble, and we wrote this page, so read it as a rival's view. If you're w
 | --- | --- | --- |
 | Price | [{price} once](/pricing) | Free, or Pro at $15 a month ($12 a month billed yearly) |
 | Free plan | None; {price} once, with a 7 day money back guarantee | A weekly word allowance (the number isn't published) and Notetaker with a weekly meeting limit |
-| How you dictate | Hold fn, talk, let go, or double-press fn to go hands-free | Hold Fn, talk, let go (the Mac default), or Fn and Space to go hands free |
+| How you dictate | Hold fn, talk, let go | Hold Fn, talk, let go (the Mac default), or Fn and Space to go hands free |
 | Where speech becomes text | On your Mac, with an on-device speech model and Apple's engine as a backup | In Wispr's cloud |
 | Works offline | Yes | No, transcription needs a connection |
 | Removes ums and spoken corrections | Planned | Yes |
@@ -44,7 +44,7 @@ We make abble, and we wrote this page, so read it as a rival's view. If you're w
 
 Both apps do the same basic job. You hold a key, speak, and let go, and the words are typed into whatever text field you're in, in Slack, Gmail, Notion, a code editor or a terminal. On a Mac, both use the fn key by default.
 
-Both let you teach them names and jargon. Wispr calls it a dictionary, and abble calls it custom vocabulary. Only Wispr Flow has a free plan, and abble gives you a 7 day money back guarantee.
+Both learn names and jargon. Wispr calls it a dictionary. abble learns a name when you fix it after it's typed. Only Wispr Flow has a free plan, and abble gives you a 7 day money back guarantee.
 
 ## Price
 
@@ -68,7 +68,7 @@ Wispr Flow is a mature product, and it's ahead in several places. The biggest is
 
 It also reaches more people. Wispr Flow runs on Mac, Windows, iPhone and Android, while abble is Mac only. On a Mac, Wispr supports macOS 12 or later on Apple silicon or Intel, while abble needs macOS 26 on Apple silicon. Wispr supports more than 100 languages, with full punctuation in 33, and abble works in one language at a time.
 
-For meetings, Wispr's [Notetaker](https://wisprflow.ai/notetaker) gives you summaries with decisions and next steps. abble doesn't record meetings. You can double-press fn and it writes down what your Mac's microphone hears, but it doesn't hear the other side of a call on headphones. Teams get shared dictionaries, SAML SSO and a HIPAA business associate agreement on Growth, and abble has no team plan.
+For meetings, Wispr's [Notetaker](https://wisprflow.ai/notetaker) gives you summaries with decisions and next steps. abble doesn't record meetings. Teams get shared dictionaries, SAML SSO and a HIPAA business associate agreement on Growth, and abble has no team plan.
 
 ## Where abble is better
 

@@ -5,7 +5,7 @@ description: "Voice coding in 2027: Talon's spoken commands compared with talkin
 keyword: "voice coding"
 cluster: "agents"
 date: "2026-12-11"
-updated: "2026-12-20"
+updated: "2026-12-23"
 faqs:
   - q: "What is voice coding?"
     a: "Voice coding is writing software by speaking instead of typing. With a command tool like Talon you speak letters, symbols and editing commands. With an AI coding agent such as Claude Code, Codex or Cursor, you describe the change in plain sentences and the agent writes the code."
@@ -16,7 +16,7 @@ faqs:
   - q: "Is talking faster than typing for coding?"
     a: "For prompts in plain language, usually. In a study by researchers at Stanford, the University of Washington and Baidu, people entered English text by speech at 153 words per minute against 52 on a phone keyboard, corrections included. For exact symbols and small edits, a keyboard or Talon's commands are more precise."
   - q: "Does abble work with Codex and Cursor?"
-    a: "You can hold fn and dictate into Codex, Cursor or any other app on your Mac. abble's notch cards, which let you answer an agent's questions and permission requests, work with Claude Code only today."
+    a: "You can hold fn and dictate into Codex, Cursor or any other app on your Mac. Claude Code's questions, permission requests and plans come to the notch as cards by themselves. Codex and Cursor's agent can send you a card too, once you add abble to them as an MCP server."
 ---
 
 Say "air bat cap" to a Mac running Talon and it types `abc`. Say "add a retry with backoff to the upload function and test it" to Claude Code and it edits the files. Both are voice coding, and they have very little in common.
@@ -75,11 +75,11 @@ Agents stop and wait. Claude Code asks permission to run commands, asks multiple
 
 That's the part abble handles. Claude Code's questions, permission requests and plans drop from the MacBook notch as cards, and you click or hold fn and say the answer. Risky or destructive commands still need a click. Requests queue up ("1 of 3") with a badge on the notch, and a "Claude finished" pill tells you when it's done.
 
-It works through Claude Code's hooks, in Terminal or in Cursor's or VS Code's terminal, and doesn't read or answer Codex, Cursor's own agent or other agents today.
+It works through Claude Code's hooks, in Terminal or in Cursor's or VS Code's terminal. Codex, Cursor's own agent and others can ask you in the notch too, once you [add abble to them as an MCP server](/support#agents). They choose when to ask: abble doesn't read or answer their own approval prompts.
 
-For everything else, abble is dictation. Hold fn, talk and let go, or double-press fn to keep talking with your hands free, and the text lands in Terminal, the Codex composer, Cursor's chat, a code comment or a commit message. It turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so it works offline. You can add your own names and text replacements for code terms. The audio, your word list and text from your screen never leave the Mac.
+For everything else, abble is dictation. Hold fn, talk and let go, and the text lands in Terminal, the Codex composer, Cursor's chat, a code comment or a commit message. It turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so it works offline. Fix a name or a code term once it's typed, and abble learns the spelling. The audio, the words it learns and text from your screen never leave the Mac.
 
-It isn't fully hands free, since a key press starts and stops it, and it's Mac only, on macOS 26 or later with Apple silicon. It costs {price} once, with the notch cards included, no subscription and a 7 day money back guarantee.
+It isn't hands free, since you hold a key while you talk, and it's Mac only, on macOS 26 or later with Apple silicon. It costs {price} once, with the notch cards included, no subscription and a 7 day money back guarantee.
 
 ## An example prompt
 

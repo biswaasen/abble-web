@@ -1,6 +1,6 @@
 # abble.si
 
-The website for abble: your Mac's notch pings you when Claude Code needs you, and fn turns your voice into text in any app.
+The website for abble: your Mac's notch pings you when your agent needs you, and fn turns your voice into text in any app.
 
 Built with Next.js 16 and React 19. Posts are Markdown files.
 
@@ -22,11 +22,12 @@ public             the app icon and the mascot, in two sizes each
 public/covers      post covers, 720 by 450, in blog and vs folders
 public/banners     post banners, 2240 by 880, in blog and vs folders
 public/og          share image backgrounds, one per topic, plus the notch
-public/apps        Claude's and Cursor's icons for the hero and the features
+public/apps        Claude's and Cursor's icons for the headline and the features
+public/film        the launch film for the hero, wide and small, and its first frame
 public/notch       notch screenshots from the app
 public/panels      panel screenshots from the app
 public/people      early users' photos, one per handle
-public/sky         the hero's sky backgrounds
+public/sky         the sky behind the screenshots
 src/app            pages and routes
 src/components     home, blog, layout and ui pieces
 src/lib            content loading, prices, SEO and site details

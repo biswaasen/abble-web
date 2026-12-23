@@ -76,7 +76,7 @@ export default async function Article({ post }) {
             <img src="/mascot.png" alt="" width="64" height="64" />
             <div>
               <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
-              <p>abble pings you in the notch when claude code needs you. answer with a click, or hold fn and talk.</p>
+              <p>abble pings you in the notch when your agent needs you. answer with a click, or hold fn and talk.</p>
               <div className="callout-go">
                 <a href="/download" className="gbtn sm"><AppleMark size={15} />install abble<span className="go" aria-hidden="true">→</span></a>
                 <span className="needs"><Priceline /></span>

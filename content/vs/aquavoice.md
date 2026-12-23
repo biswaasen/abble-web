@@ -5,7 +5,7 @@ description: "abble vs Aqua Voice: both use fn to dictate on a Mac. Price, platf
 keyword: "aqua voice"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-20"
+updated: "2026-12-23"
 rival: "Aqua Voice"
 faqs:
   - q: "How much does Aqua Voice cost?"
@@ -30,7 +30,7 @@ We make abble, so this is a rival's comparison. I read Aqua Voice's home page, p
 
 ## What the two apps share
 
-Aqua's [Mac guide](https://aquavoice.com/guide/getting-started-mac) sets fn as the default key. Hold it to dictate and let go to insert the text, or press it twice to dictate without holding anything. abble works the same way: hold and release, or double-press to go hands-free.
+Aqua's [Mac guide](https://aquavoice.com/guide/getting-started-mac) sets fn as the default key. Hold it to dictate and let go to insert the text, or press it twice to dictate without holding anything. abble keeps to one way: hold, talk and release, for up to 10 minutes at a time.
 
 Both paste into whatever app you're in.
 

@@ -5,7 +5,7 @@ description: "Cursor voice mode, now in Grok Build: the dictation shortcuts, liv
 keyword: "cursor voice mode"
 cluster: "agents"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2026-12-23"
 faqs:
   - q: "Does Cursor have a voice mode?"
     a: "Yes, two kinds. Dictation, which Cursor first called Voice Mode, turns your speech into text in the chat input, and voice chat is a live spoken call with the agent, which answers out loud. Both are still there now that Cursor is called Grok Build."
@@ -16,7 +16,7 @@ faqs:
   - q: "Can I use Cursor voice chat with an API key?"
     a: "No. The docs say you need to be signed in to an account, and sessions that use an API key can't start voice chat. It's also unavailable for teams that use a custom LLM gateway, enforce Private Inference or allow only first party models."
   - q: "Can abble answer Cursor's agent for me?"
-    a: "No. abble lets you hold fn and dictate into Cursor's chat, editor and terminal, but it doesn't read or answer the prompts of Cursor's own agent. Its notch cards work with Claude Code only, including Claude Code running in Cursor's terminal."
+    a: "Not its own approval prompts. abble lets you hold fn and dictate into Cursor's chat, editor and terminal, and Claude Code's cards work in Cursor's terminal. Add abble to Cursor as an MCP server, and its agent can also ask you a question in the notch when it needs you."
 ---
 
 Say you're in Cursor with an empty agent chat, and the change you want takes a paragraph to explain: which route, which client to reuse, where the limit should live. Typing all that is the slow part.
@@ -68,7 +68,7 @@ It's free, and for many languages Apple processes it on the Mac. It stops by its
 
 abble is the other route, and it's ours, so weigh this part with that in mind. You hold fn, talk and let go, and the text lands wherever your cursor is: the agent's chat, a code comment, a commit message, a pull request description or the integrated terminal. It works the same in every other app.
 
-It turns your speech into text on the Mac, with Apple's speech engine as a backup, so dictation works with no connection and the audio never leaves your Mac. You can add the library and project names you use and set text replacements for code terms, so the spoken phrase "use effect" could type `useEffect`.
+It turns your speech into text on the Mac, with Apple's speech engine as a backup, so dictation works with no connection and the audio never leaves your Mac. Fix a file or function name once it's typed, and abble learns the spelling.
 
 It's Mac only and needs macOS 26 or later on Apple silicon. abble costs {price} once, with no subscription and a 7 day money back guarantee.
 
@@ -78,7 +78,7 @@ Many people run Claude Code in Cursor's integrated terminal. abble connects to C
 
 Risky or destructive commands still need a click. Several requests queue up ("1 of 3") with a badge on the notch, and a "Claude finished" pill shows when it's done.
 
-abble doesn't read or answer the prompts of Cursor's own agent today, or of Codex or other agents. Only Claude Code. For Cursor's agent, use its dictation or voice chat.
+Cursor's own agent can ask you in the notch too, once you [add abble to Cursor as an MCP server](/support#agents). It decides when to ask, and abble doesn't read or answer Cursor's own approval prompts. For those, answer in Cursor.
 
 ## An example prompt
 

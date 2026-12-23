@@ -5,7 +5,7 @@ description: "abble vs MacWhisper: a file transcription app paid once, against l
 keyword: "macwhisper"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-20"
+updated: "2026-12-23"
 rival: "MacWhisper"
 faqs:
   - q: "How much does MacWhisper cost?"
@@ -51,7 +51,7 @@ I kept it to one key and no models to pick on purpose: the fewer choices before 
 | Price | [{price} once](/pricing) | Free, or Pro at €64 paid once |
 | Free version | None; {price} once, with a 7 day money back guarantee | No time limit, fewer models and features |
 | Built around | Live dictation with fn | Transcribing audio and video files |
-| Live dictation | Hold fn in any app, or double-press it to go hands-free | A shortcut you set, in the website version |
+| Live dictation | Hold fn in any app | A shortcut you set, in the website version |
 | Meetings | No | Zoom, Teams, Slack and more, no bot, in beta |
 | Files and subtitles | No | Yes, with batch jobs and YouTube links |
 | Works offline | Yes | Yes, with local models |
@@ -71,7 +71,7 @@ In abble, dictation is the app rather than one feature among many. abble doesn't
 
 MacWhisper's [meeting recording guide](https://docs.macwhisper.com/article/30-record-meetings) lists Zoom, Teams, Webex, Slack, Discord and calls in browsers such as Safari and Chrome. It can notice a meeting starting and offer a Record button, though FaceTime isn't supported. The store page puts system audio recording, the part that captures the other side of a call, under Pro, and the guide still calls the feature a beta, warning "there may be occasional issues or data loss".
 
-abble doesn't record meetings. Its hands-free dictation writes down what your Mac's microphone hears, but not the other side of a call on headphones. If you use MacWhisper's recorder, get everyone's consent before you record.
+abble doesn't record meetings. If you use MacWhisper's recorder, get everyone's consent before you record.
 
 ## An example
 
@@ -93,7 +93,7 @@ And it reaches further. MacWhisper runs on macOS 14 or later, Intel Macs include
 
 ## Where abble is better
 
-abble wins when you speak live and often. The fn key is the whole interface, held or double-pressed, in any app, with dictation that stays on your Mac.
+abble wins when you speak live and often. The fn key is the whole interface, in any app, with dictation that stays on your Mac.
 
 It also answers Claude Code from the notch. MacWhisper's command line tool lets an agent call MacWhisper, which is the other direction. abble brings the agent's questions to you while you're doing something else.
 

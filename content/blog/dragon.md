@@ -5,7 +5,7 @@ description: "Nuance discontinued Dragon for Mac in 2018. The Mac options I'd tr
 keyword: "dragon for mac"
 cluster: "mac"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2026-12-23"
 faqs:
   - q: "Is Dragon still available for Mac?"
     a: "No. Nuance discontinued Dragon Professional Individual for Mac effective 22 October 2018, and its knowledge base says it's no longer available to buy. Nuance's current Dragon products run on Windows, in the cloud with a Windows app, or on iOS and Android."
@@ -87,7 +87,7 @@ Wispr Flow says it removes filler words, adds punctuation and formats your writi
 
 ## abble, the one we make
 
-You hold fn and talk, and the text lands in whatever app you're in. Your speech is turned into text on the Mac, with Apple's speech engine as a backup, so it works offline and the audio never leaves your Mac. It keeps your own words, text replacements and a history of what you dictated.
+You hold fn and talk, and the text lands in whatever app you're in. Your speech is turned into text on the Mac, with Apple's speech engine as a backup, so it works offline and the audio never leaves your Mac. It learns the names you fix, and keeps a history of what you dictated.
 
 Claude Code's questions, permission requests and plans drop from the MacBook notch as cards you answer with a click or by voice; risky commands still need a click.
 

@@ -5,7 +5,7 @@ description: "Talk to Claude Code with your voice on a Mac: its own /voice dicta
 keyword: "claude code voice"
 cluster: "agents"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2026-12-23"
 faqs:
   - q: "Does Claude Code have a voice mode?"
     a: "Yes. The Claude Code CLI has its own voice dictation: run /voice, then hold Space while you talk, or switch to tap mode with /voice tap. Your speech is transcribed into the prompt, and you can mix it with typing."
@@ -76,7 +76,7 @@ When Claude Code asks a question, wants permission or proposes a plan, a blue ca
 
 One rule we didn't bend: risky commands like `rm -rf` or `sudo` need a click. A word said across the room shouldn't be enough to delete a folder.
 
-abble is Mac only, on macOS 26 or later with Apple silicon, and works with Claude Code only, through hooks. The Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. abble costs {price} once, with the Claude Code cards and dictation both included, no subscription and a 7 day money back guarantee; see [pricing](/pricing).
+abble is Mac only, on macOS 26 or later with Apple silicon, and connects to Claude Code through its hooks. A Claude Code session in the Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. Other agents can ask you in the notch once you [add abble to them as an MCP server](/support#agents). abble costs {price} once, with the Claude Code cards and dictation both included, no subscription and a 7 day money back guarantee; see [pricing](/pricing).
 
 Dictation runs on the Mac, with an on-device speech model and Apple's speech engine as a backup, so the audio never leaves your Mac and it works offline. The Claude Code cards stay on the Mac too.
 

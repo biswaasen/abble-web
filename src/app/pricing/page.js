@@ -49,7 +49,7 @@ export default async function Pricing() {
           <div className="cost-card">
             <div className="cost-art" aria-hidden="true">
               <Image src="/sky/screen.webp" alt="" fill unoptimized preload className="fr-backdrop" />
-              <Cut src="/panels/pile.png" w={1240} h={930} x={161} y={0} cw={918} ch={827} r={68} width="80%" sizes="(max-width: 734px) 80vw, 480px" alt="" />
+              <Cut src="/panels/agents.png" w={1240} h={930} x={161} y={0} cw={918} ch={827} r={68} width="80%" sizes="(max-width: 734px) 80vw, 480px" alt="" />
             </div>
             <Plans />
           </div>

@@ -53,16 +53,16 @@ const ROWS = [
   {
     id: 'pile',
     title: <>many agents,<br />one at a time.</>,
-    more: <>claude code, cursor, codex. they wait their turn in the notch. <Link href="/support#agents">connect yours ›</Link></>,
+    more: <>claude code, grok build (was cursor), codex. they wait their turn in the notch. <Link href="/support#agents">connect yours ›</Link></>,
     say: (
       <>
-        <p className="fr-them">Cursor: which database?</p>
+        <p className="fr-them">Grok Build: which database?</p>
         <p className="fr-me">postgres</p>
       </>
     ),
     screen: (
       <Screen at="0% 100%">
-        <Cut src="/panels/pile.png" w={1240} h={930} x={161} y={14} cw={918} ch={813} r={68} width="66%" sizes={SIZES} alt="" />
+        <Cut src="/panels/agents.png" w={1240} h={930} x={161} y={14} cw={918} ch={813} r={68} width="66%" sizes={SIZES} alt="" />
       </Screen>
     ),
   },

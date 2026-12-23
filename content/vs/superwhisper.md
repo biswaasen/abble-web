@@ -42,7 +42,7 @@ We make abble, so this comparison is written by us, about a rival. I've tried to
 
 ## What they have in common
 
-Both work in any text field, from Slack and Gmail to Notion, Cursor and Terminal. Both let you hold a key while you speak, and both handle names and jargon: Superwhisper with a custom vocabulary and text replacements, abble by learning the names you fix. Both can turn speech into text without a connection. If that's all you need, either will do, and the rest of this page is about everything else.
+Both work in any text field, from Slack and Gmail to Notion, Grok Build and Terminal. Both let you hold a key while you speak, and both handle names and jargon: Superwhisper with a custom vocabulary and text replacements, abble by learning the names you fix. Both can turn speech into text without a connection. If that's all you need, either will do, and the rest of this page is about everything else.
 
 ## What each costs over three years
 

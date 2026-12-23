@@ -5,7 +5,7 @@ import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'Support',
-  description: `Need help with abble? Email ${SITE.email} and tell us what happened, or connect the Claude app, Cursor and Codex to your notch.`,
+  description: `Need help with abble? Email ${SITE.email} and tell us what happened, or connect the Claude app, Grok Build (was Cursor) and Codex to your notch.`,
   path: '/support',
 });
 
@@ -15,7 +15,7 @@ const server = JSON.stringify({ mcpServers: { abble: { command: SITE.mcp, args: 
 
 const AGENTS = [
   ['codex', 'paste this in terminal.', `codex mcp add abble -- ${SITE.mcp} mcp`],
-  ['cursor', 'paste this in the file ~/.cursor/mcp.json, then restart cursor.', server],
+  ['grok build (was cursor)', 'paste this in the file ~/.cursor/mcp.json, then restart grok build.', server],
   ['claude app', 'open settings, then developer, then edit config. paste this, then restart claude.', server],
 ];
 

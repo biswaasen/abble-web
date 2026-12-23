@@ -56,9 +56,9 @@ Apple says you can dictate anywhere you can type, a terminal included. Click int
 
 Don't say "new line", because Apple treats it as Return and Return sends your prompt; Claude Code's docs list Ctrl+J for a line break in any terminal. And expect to fix library names and file paths by hand. Apple built Dictation for everyday speech, and its guide doesn't describe a custom word list.
 
-A dictation app types into whatever window is in front: Claude Code in Terminal, Cursor's chat, VS Code, Slack. Most add your own vocabulary and text replacements, and keep listening when you pause to think.
+A dictation app types into whatever window is in front: Claude Code in Terminal, Grok Build's chat, VS Code, Slack. Most add your own vocabulary and text replacements, and keep listening when you pause to think.
 
-They differ on price and on where your audio goes. Our roundup of [the best dictation software](/blog/best-dictation-software) compares them, and our guide to [voice in Cursor](/blog/cursor-voice) covers Cursor's own options. None of them does the second job.
+They differ on price and on where your audio goes. Our roundup of [the best dictation software](/blog/best-dictation-software) compares them, and our guide to [voice in Cursor, now Grok Build](/blog/cursor-voice) covers its own options. None of them does the second job.
 
 ## What Claude waits for
 
@@ -72,7 +72,7 @@ The docs say a `PermissionRequest` hook can return allow or deny, and a hook can
 
 abble lives in the MacBook's notch. Hold fn, talk and let go, and it types into any app. For the second job it listens to Claude Code's hooks.
 
-When Claude Code asks a question, wants permission or proposes a plan, a blue card drops from the notch over whatever you're doing. That works with Claude Code in Terminal, Cursor or VS Code. Click an answer, or hold fn and say it: "go ahead", "allow", or a longer instruction. When Claude finishes, a notice tells you to look back.
+When Claude Code asks a question, wants permission or proposes a plan, a blue card drops from the notch over whatever you're doing. That works with Claude Code in Terminal, Grok Build (formerly Cursor) or VS Code. Click an answer, or hold fn and say it: "go ahead", "allow", or a longer instruction. When Claude finishes, a notice tells you to look back.
 
 One rule we didn't bend: risky commands like `rm -rf` or `sudo` need a click. A word said across the room shouldn't be enough to delete a folder.
 

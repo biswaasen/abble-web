@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Buy from '@/components/ui/buy';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
-import { BUY } from '@/lib/buy';
+import { BUY, WATCHED } from '@/lib/buy';
 import { usePrices } from '@/components/ui/prices';
 
 const LINKS = [
@@ -43,15 +43,20 @@ export default function Nav() {
 
   useEffect(() => {
     if (path === '/thanks' || seen()) return;
-    const id = setTimeout(() => {
+    const offer = () => {
       if (seen() || document.querySelector('dialog[open]')) return;
       try {
         localStorage.setItem('abble-seen', '1');
       } catch {}
       show();
-    }, 3000);
+    };
+    if (path === '/') {
+      window.addEventListener(WATCHED, offer);
+      return () => window.removeEventListener(WATCHED, offer);
+    }
+    const id = setTimeout(offer, 3000);
     return () => clearTimeout(id);
-  }, []);
+  }, [path]);
 
   useEffect(() => {
     if (!open) return;

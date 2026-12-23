@@ -22,7 +22,7 @@ public             the app icon and the mascot, in two sizes each
 public/covers      post covers, 720 by 450, in blog and vs folders
 public/banners     post banners, 2240 by 880, in blog and vs folders
 public/og          share image backgrounds, one per topic, plus the notch
-public/apps        Claude's and Cursor's icons for the headline and the features
+public/apps        Claude's and Grok Build's icons for the headline and the features
 public/film        the launch film for the hero, wide and small, and its first frame
 public/notch       notch screenshots from the app
 public/panels      panel screenshots from the app

@@ -17,7 +17,7 @@ export async function generateMetadata() {
 const CALL = `mailto:${SITE.email}?subject=${encodeURIComponent('Book a call: abble for teams')}&body=${encodeURIComponent('Team size:\nAgents you use:\nGood times for a call:\n')}`;
 
 const why = (price) => [
-  ['fn', 'everyone talks to their agents', 'hold fn to prompt Claude Code by voice. its questions, permission requests and plans drop from the notch in Terminal, Cursor and VS Code, so nobody leaves an agent waiting.'],
+  ['fn', 'everyone talks to their agents', 'hold fn to prompt Claude Code by voice. its questions, permission requests and plans drop from the notch in Terminal, Grok Build and VS Code, so nobody leaves an agent waiting.'],
   ['mac', 'audio stays on the laptop', 'dictation runs on each mac with an on-device model, so it works offline and no audio leaves it.'],
   ['1×', 'one copy each', `${price} once a person. no seats, no subscription.`],
 ];
@@ -35,7 +35,7 @@ const faqs = (price) => [
   },
   {
     q: 'Which agents does abble work with?',
-    a: "Claude Code, in Terminal, Cursor and VS Code: its questions, permission requests and plans drop from the notch as cards. The Claude app, Cursor's agent, Codex and other agents that support MCP can ask you in the notch too, once you connect them.",
+    a: "Claude Code, in Terminal, Grok Build (was Cursor) and VS Code: its questions, permission requests and plans drop from the notch as cards. The Claude app, Grok Build's agent, Codex and other agents that support MCP can ask you in the notch too, once you connect them.",
     link: ['/support#agents', 'how to connect them'],
   },
   {

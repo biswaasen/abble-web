@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { watched } from '@/lib/buy';
 
 const SOUND = {
   on: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11',
@@ -18,9 +19,15 @@ export default function Film() {
   useEffect(() => {
     const el = video.current;
     el.muted = true;
+    let shown = false;
     const io = new IntersectionObserver(([e]) => {
-      if (!e.isIntersecting) el.pause();
-      else if (!still()) play();
+      if (e.isIntersecting) {
+        shown = true;
+        if (!still()) play();
+      } else {
+        el.pause();
+        if (shown) watched();
+      }
     }, { threshold: 0.2 });
     io.observe(el);
     return () => io.disconnect();
@@ -39,6 +46,7 @@ export default function Film() {
   const ended = () => {
     video.current.muted = true;
     setSound(false);
+    watched();
     if (!still()) play();
   };
 
@@ -49,7 +57,6 @@ export default function Film() {
           ref={video}
           muted
           playsInline
-          loop={!sound}
           preload="none"
           poster="/film/poster.webp"
           onEnded={ended}

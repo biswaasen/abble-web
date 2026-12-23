@@ -23,7 +23,7 @@ Key facts:
 
 - Platform: ${SITE.requirements}. Mac only.
 - Claude Code's questions, permission requests and plans drop from the notch as cards. Answer with a click or by holding fn and speaking; risky commands still need a click.
-- Other agents that support MCP (the Claude app, Cursor, Codex and more) can send a question, an approval, a plan or a note to the notch too, once abble is added to them as an MCP server: ${SITE.url}/support#agents. They choose when to ask; abble doesn't read their own prompts.
+- Other agents that support MCP, such as the Claude app, Codex and Grok Build (formerly Cursor), can send a question, an approval, a plan or a note to the notch too, once abble is added to them as an MCP server: ${SITE.url}/support#agents. They choose when to ask; abble doesn't read their own prompts.
 - When several agents need you, their cards wait in one pile, one at a time.
 - Hold fn to dictate into any app. Dictation runs on the Mac with an on-device speech model, with Apple's speech engine as a backup, so it works offline. The audio and text never leave the Mac.
 - One hold of fn can last up to 10 minutes. It hears the Mac's microphone only.

@@ -27,7 +27,7 @@ If you also run Claude Code, our guide to [talking to Claude Code with your voic
 
 ## Cursor is Grok Build now
 
-SpaceX completed its purchase of Cursor in August 2026, according to Cursor's own blog. On 30 November 2026 it renamed the desktop app Grok Build, and the announcement says the IDE, your agent sessions and outside models work as before. One change for teams: from 7 December you tag @Build instead of @Cursor in Slack, GitHub, Linear, Jira and similar apps.
+SpaceX completed its purchase of Cursor in August 2026, according to Cursor's own blog. On 30 November 2026 it renamed the desktop app Grok Build, and the announcement says the IDE, your agent sessions and outside models work as before. One change for teams: since 7 December you tag @Build instead of @Cursor in Slack, GitHub, Linear, Jira and similar apps.
 
 Cursor's docs now redirect to docs.grok.com. I still say Cursor because that's the name people search for, and the voice features and shortcuts haven't changed.
 

@@ -26,7 +26,7 @@ const faqs = (price, deal) => [
   },
   {
     q: 'Which agents does abble work with?',
-    a: "Claude Code, in Terminal, Cursor and VS Code: its questions, permission requests and plans drop from the notch as cards. The Claude app, Cursor's agent, Codex and other agents that support MCP can ask you in the notch too, once you connect them.",
+    a: "Claude Code, in Terminal, Grok Build (was Cursor) and VS Code: its questions, permission requests and plans drop from the notch as cards. The Claude app, Grok Build's agent, Codex and other agents that support MCP can ask you in the notch too, once you connect them.",
     link: ['/support#agents', 'how to connect them'],
   },
   {

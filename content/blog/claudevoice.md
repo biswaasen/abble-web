@@ -75,7 +75,7 @@ On a Mac, [Apple Dictation](https://support.apple.com/guide/mac-help/mh40584/mac
 
 This is also where abble fits. You hold fn in any app, Claude Code included, talk and let go, and the text is pasted in. Speech is turned into text on your Mac, with Apple's engine as a backup, so it works offline. When Claude Code asks a question, wants permission or proposes a plan, a card drops from the notch and you answer with a click or by voice. Risky commands still need a click. The Claude app can ask you in the notch too, once you [add abble to it](/support#agents).
 
-If you code by voice more broadly, [voice coding](/blog/voice-coding) compares command tools like Talon with talking to agents, and we have a separate guide to [using your voice in Cursor](/blog/cursor-voice).
+If you code by voice more broadly, [voice coding](/blog/voice-coding) compares command tools like Talon with talking to agents, and we have a separate guide to [using your voice in Cursor, now Grok Build](/blog/cursor-voice).
 
 ## What I'd use for work
 

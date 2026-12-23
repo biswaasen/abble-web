@@ -75,7 +75,7 @@ Agents stop and wait. Claude Code asks permission to run commands, asks multiple
 
 That's the part abble handles. Claude Code's questions, permission requests and plans drop from the MacBook notch as cards, and you click or hold fn and say the answer. Risky or destructive commands still need a click. Requests queue up ("1 of 3") with a badge on the notch, and a "Claude finished" pill tells you when it's done.
 
-It works through Claude Code's hooks, in Terminal or in Grok Build's or VS Code's terminal. Codex, Grok Build's own agent and others can ask you in the notch too, once you [add abble to them as an MCP server](/support#agents). They choose when to ask: abble doesn't read or answer their own approval prompts.
+It works through Claude Code's hooks, in Terminal or in Grok Build's or VS Code's terminal. Codex, Grok Build's own agent and others can ask you in the notch too, once you [connect them with one command](/support#agents). They choose when to ask: abble doesn't read or answer their own approval prompts.
 
 For everything else, abble is dictation. Hold fn, talk and let go, and the text lands in Terminal, the Codex composer, Grok Build's chat, a code comment or a commit message. It turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so it works offline. Fix a name or a code term once it's typed, and abble learns the spelling. The audio, the words it learns and text from your screen never leave the Mac.
 

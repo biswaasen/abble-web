@@ -281,10 +281,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .steps b { display: inline-grid; place-items: center; min-width: 40px; height: 34px; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14), 0 3px 0 #c7c7cc; font-size: 15px; font-weight: 600; }
 .steps h3 { margin-top: 20px; font-size: 22px; line-height: 1.2; font-weight: 500; letter-spacing: -0.02em; }
 .steps p { margin-top: 8px; font-size: 16px; line-height: 1.5; color: var(--muted); text-wrap: pretty; }
-.links { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin: 40px 0 0; padding: 0; list-style: none; }
-.links li { padding: 24px 24px 14px; border-radius: 24px; background: #fff; box-shadow: var(--card); }
-.links h3 { font-size: 22px; line-height: 1.2; font-weight: 500; letter-spacing: -0.02em; }
-.links p { margin-top: 6px; font-size: 16px; line-height: 1.5; color: var(--muted); text-wrap: pretty; }
 
 .install { width: 100%; margin: 24px 0 0; padding: 0; list-style: none; text-align: left; }
 .install li { position: relative; padding: 18px 0 18px 54px; border-top: 1px solid rgba(0, 0, 0, 0.07); }
@@ -292,16 +288,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .install h3 { font-size: 18px; line-height: 1.35; font-weight: 500; letter-spacing: -0.01em; }
 .install p { margin-top: 4px; font-size: 15px; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
 .install .cmd { margin-bottom: 2px; }
-.hero .cmd.soft { width: auto; max-width: 100%; margin: 20px auto 0; padding: 4px 4px 4px 6px; border-radius: 12px; background: rgba(0, 0, 0, 0.045); }
-.cmd.soft code { color: var(--ink); font-size: 13.5px; }
-.cmd-tag { flex: none; padding: 5px 10px; border-radius: 8px; background: rgba(10, 110, 240, 0.1); color: var(--blue); font: 600 13px/1.2 var(--sans); }
-.cmd.soft span { width: 32px; height: 32px; border-radius: 9px; background: none; color: var(--muted); }
-.cmd.soft:hover span { background: rgba(0, 0, 0, 0.06); color: var(--ink); }
+.cmd-tag { flex: none; padding: 6px 11px; border-radius: 9px; background: var(--blue); color: #fff; font: 600 13px/1.2 var(--sans); }
 .setup { display: grid; gap: 20px; width: min(1080px, 100% - 48px); margin: 44px auto 0; padding: 0; list-style: none; text-align: left; }
 .setup li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; gap: 44px; padding: 20px 20px 20px 44px; border-radius: 28px; background: #fff; box-shadow: var(--card); }
 .setup-text b { display: grid; place-items: center; width: 44px; height: 38px; border-radius: 11px; background: var(--blue); box-shadow: 0 3px 0 #0753b8; color: #fff; font-size: 19px; font-weight: 700; }
 .setup-text h2 { margin-top: 22px; font-size: clamp(34px, 3.6vw, 46px); line-height: 1.05; font-weight: 600; letter-spacing: -0.035em; }
 .setup-text p { margin-top: 14px; font-size: 22px; line-height: 1.4; color: #424245; text-wrap: pretty; }
+.cmd.one { margin: 36px 0 0; padding: 10px 10px 10px 22px; border-radius: 20px; }
+.cmd.one code { font-size: 15px; }
+.hero .cmd { width: fit-content; max-width: 100%; margin: 26px auto 0; padding-left: 12px; gap: 14px; }
 .setup-text .cmd { margin: 20px 0 0; padding: 7px 7px 7px 18px; }
 .setup-text .cmd code { font-size: 14.5px; }
 .gbtn .go { margin-left: -2px; transition: transform 0.2s var(--ease); }
@@ -610,6 +605,6 @@ body:has(.home) .foot { background: #fafafa; }
   .offer { padding: 7px 15px; font-size: 14px; }
   .hero h1 { font-size: min(40px, 8.4vw); }
   .handoff { display: inline-block; }
-  .hero .cmd.soft { display: none; }
+  .hero .cmd { display: none; }
   .file-in { padding: 20px; }
 }

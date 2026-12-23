@@ -47,6 +47,8 @@ install() {
   fi
   mv "$side/new.app" "$app" || stop "couldn't add abble to Applications. try again."
 
+  say "connecting your agents"
+  "$app/Contents/MacOS/abble" connect </dev/null || true
   open "$app"
   say "done. abble is in your notch."
 }

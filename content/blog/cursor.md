@@ -78,7 +78,7 @@ Many people run Claude Code in Cursor's integrated terminal. abble connects to C
 
 Risky or destructive commands still need a click. Several requests queue up ("1 of 3") with a badge on the notch, and a "Claude finished" pill shows when it's done.
 
-Cursor's own agent can ask you in the notch too, once you [add abble to Cursor as an MCP server](/support#agents). It decides when to ask, and abble doesn't read or answer Cursor's own approval prompts. For those, answer in Cursor.
+Cursor's own agent can ask you in the notch too, once you [connect it with one command](/support#agents). It decides when to ask, and abble doesn't read or answer Cursor's own approval prompts. For those, answer in Cursor.
 
 ## An example prompt
 

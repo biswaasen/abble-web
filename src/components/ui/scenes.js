@@ -65,6 +65,7 @@ export function Done() {
       <Terminal low>
         <p>~ % {SITE.install}</p>
         <p>downloading abble</p>
+        <p>connecting your agents</p>
         <p>done. abble is in your notch.</p>
         <p>~ % <i className="scene-caret" /></p>
       </Terminal>

@@ -41,7 +41,7 @@ export default function Hero() {
           <a className="gbtn" href="/download"><AppleMark size={20} />install abble<span className="go" aria-hidden="true">→</span></a>
           <a className="gbtn white" href="#how">see how it works</a>
         </div>
-        <Command text={SITE.install} className="soft" tag="fastest" />
+        <Command text={SITE.install} className="one" tag="install" />
         <a className="handoff" href={SITE.handoff}>on your phone? email abble to your Mac</a>
         <p className="note"><Priceline /></p>
       </div>

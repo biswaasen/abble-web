@@ -13,7 +13,7 @@ export default function Privacy() {
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">your voice is <em>yours</em>.</h1>
-          <p className="ss">last updated 23 december 2026.</p>
+          <p className="ss">last updated 25 december 2026.</p>
         </div>
       </section>
       <section className="simple">
@@ -49,6 +49,11 @@ export default function Privacy() {
             <h2>This website</h2>
             <ul>
               <li>We count visits with Vercel Web Analytics, which sets no cookies and doesn&rsquo;t identify you. We do not use advertising cookies.</li>
+              <li>
+                We use Mixpanel to see which pages people open, what they click and how far they scroll, with their browser, rough
+                location and the site they came from. It keeps a random number in your browser to tell visits apart, not your name or email.
+                It is off if your browser sends Do Not Track. This is only on the website, never in the app.
+              </li>
               <li>We count downloads of abble with the country they come from, and nothing else: no name, email or address.</li>
             </ul>
             <h2>Contact</h2>

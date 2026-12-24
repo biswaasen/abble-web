@@ -1,6 +1,8 @@
 'use client';
 
 import { useState } from 'react';
+import { SITE } from '@/lib/site';
+import { track } from '@/lib/track';
 
 const ICON = {
   copy: 'M9 9h10v10H9zM5 15V5h10',
@@ -12,6 +14,7 @@ export default function Copy({ text, className, children }) {
 
   async function copy(e) {
     const code = e.currentTarget.querySelector('code');
+    track('Command Copied', { command: ['install', 'connect', 'unblock'].find((key) => SITE[key] === text) });
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);

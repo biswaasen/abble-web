@@ -57,6 +57,10 @@ When you change a post later, add `updated: "YYYY-MM-DD"` under `date` so the by
 
 Clusters are listed in `src/lib/content.js`. Add a cover to `public/covers/blog/<key>.webp` and a banner to `public/banners/blog/<key>.webp`. The build stops if either is missing. Set `draft: true` to hide a post and `featured: true` to put it at the top of the blog.
 
+## Tracking
+
+Mixpanel, in `src/lib/track.js`. It runs only where `NEXT_PUBLIC_MIXPANEL` (the project token) is set, which is production. Pages, clicks, scrolls and page exits are recorded on their own; the named events are Install Clicked, Command Copied, App Downloaded, Price Opened, Checkout Started, Purchase Completed, Film Sound On, Film Finished, Link Emailed and Support Emailed. Everything after `?` in an address is dropped except `ref` and `utm_`, so checkout details never reach it.
+
 ## Deploy
 
 Vercel builds every push to `main`. Set the variables from `.env.example` in the project settings.

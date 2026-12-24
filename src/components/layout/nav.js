@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { BUY, WATCHED } from '@/lib/buy';
 import { usePrices } from '@/components/ui/prices';
+import { track } from '@/lib/track';
 
 const LINKS = [
   ['/#claude-code', 'agents'],
@@ -31,14 +32,16 @@ export default function Nav() {
   const { price, deal } = usePrices();
   const on = (href) => (path === href || path.startsWith(`${href}/`) ? 'page' : undefined);
   const close = () => setOpen(false);
-  const show = () => {
+  const show = (from) => {
+    track('Price Opened', { from });
     close();
     setBuy(true);
   };
 
   useEffect(() => {
-    window.addEventListener(BUY, show);
-    return () => window.removeEventListener(BUY, show);
+    const banner = () => show('banner');
+    window.addEventListener(BUY, banner);
+    return () => window.removeEventListener(BUY, banner);
   }, []);
 
   useEffect(() => {
@@ -48,7 +51,7 @@ export default function Nav() {
       try {
         localStorage.setItem('abble-seen', '1');
       } catch {}
-      show();
+      show('popup');
     };
     if (path === '/') {
       window.addEventListener(WATCHED, offer);
@@ -81,7 +84,7 @@ export default function Nav() {
           <button type="button" className="pill-menu" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
             <span className="pill-icon" aria-hidden="true"><i /><i /></span>menu
           </button>
-          <button type="button" className="pill-buy" onClick={show}>
+          <button type="button" className="pill-buy" onClick={() => show('menu')}>
             buy · {deal ? deal.price : price}
           </button>
         </div>

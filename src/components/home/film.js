@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { watched } from '@/lib/buy';
+import { track } from '@/lib/track';
 
 const SOUND = {
   on: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11',
@@ -12,6 +13,7 @@ const still = () => window.matchMedia('(prefers-reduced-motion: reduce)').matche
 
 export default function Film() {
   const video = useRef(null);
+  const finished = useRef(false);
   const [sound, setSound] = useState(false);
 
   const play = () => video.current?.play().catch(() => {});
@@ -37,6 +39,7 @@ export default function Film() {
     const el = video.current;
     el.muted = sound;
     if (!sound) {
+      track('Film Sound On');
       el.currentTime = 0;
       play();
     }
@@ -44,6 +47,8 @@ export default function Film() {
   };
 
   const ended = () => {
+    if (!finished.current) track('Film Finished', { sound });
+    finished.current = true;
     video.current.muted = true;
     setSound(false);
     watched();

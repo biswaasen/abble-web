@@ -2,6 +2,7 @@ import Link from 'next/link';
 import AppleMark from '@/components/ui/applemark';
 import Faq from '@/components/ui/faq';
 import Banner from '@/components/blog/banner';
+import Scene from '@/components/ui/scene';
 import PostCard from '@/components/blog/postcard';
 import Priceline from '@/components/ui/priceline';
 import { CLUSTERS, getAll, niceDate, pathOf } from '@/lib/content';
@@ -35,7 +36,8 @@ export default async function Article({ post }) {
     <article className="article">
       <JsonLd data={article} />
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, section, { name: post.title, path }])} />
-      <header className="article-head narrow">
+      <header className="head article-head air">
+        <div className="narrow">
         <nav className="crumbs" aria-label="Breadcrumb">
           <Link href="/">home</Link>
           <span aria-hidden="true">/</span>
@@ -55,6 +57,8 @@ export default async function Article({ post }) {
             {SITE.founder} · <time dateTime={updated}>{niceDate(updated)}</time> · {post.readingMinutes} min read
           </span>
         </div>
+        </div>
+        <Scene name="field" eager />
       </header>
 
       <div className="wrap article-banner">
@@ -78,7 +82,7 @@ export default async function Article({ post }) {
               <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
               <p>abble pings you in the notch when your agent needs you. answer with a click, or hold fn and talk.</p>
               <div className="callout-go">
-                <a href="/download" className="gbtn sm"><AppleMark size={15} />install abble<span className="go" aria-hidden="true">→</span></a>
+                <a href="/#install" className="gbtn sm"><AppleMark size={15} />install abble<span className="go" aria-hidden="true">→</span></a>
                 <span className="needs"><Priceline /> {SITE.needs}.</span>
               </div>
             </div>

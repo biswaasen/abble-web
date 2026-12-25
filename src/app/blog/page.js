@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Featured from '@/components/blog/featured';
 import PostCard from '@/components/blog/postcard';
+import Head from '@/components/ui/head';
 import { CLUSTERS, getAll } from '@/lib/content';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 
@@ -21,19 +22,17 @@ export default async function Blog() {
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog' }])} />
-      <section className="page-hero">
-        <div className="wrap">
-          <h1 className="sh">the abble <em>blog</em>.</h1>
-          <p className="ss">guides to talking to your mac, fair app comparisons, and our research on quiet speech.</p>
-          <nav className="topics" aria-label="Topics">
-            {groups.map((g) => (
-              <Link key={g.key} href={`#${g.key}`}>
-                {g.name}<span>{g.posts.length + (featured?.cluster === g.key ? 1 : 0)}</span>
-              </Link>
-            ))}
-          </nav>
-        </div>
-      </section>
+      <Head>
+      <h1 className="sh">the abble <em>blog</em>.</h1>
+      <p className="ss">guides to talking to your mac, fair app comparisons, and our research on quiet speech.</p>
+      <nav className="topics" aria-label="Topics">
+        {groups.map((g) => (
+          <Link key={g.key} href={`#${g.key}`}>
+            {g.name}<span>{g.posts.length + (featured?.cluster === g.key ? 1 : 0)}</span>
+          </Link>
+        ))}
+      </nav>
+      </Head>
 
       {featured && (
         <section className="wrap">

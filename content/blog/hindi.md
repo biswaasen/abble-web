@@ -86,7 +86,7 @@ For Hindi on a Mac today, I'd use Apple Dictation. It comes with macOS, it works
 
 If you also use a Windows PC, [Microsoft lists Hindi](https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f) for voice typing in Windows 11, with Hindi commands and punctuation. Press Windows key + H to start. For more free options in any language, see [free speech to text apps that are actually good](/blog/free-speech-to-text-apps).
 
-For Dictation beyond Hindi, from shortcuts to commands, our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) covers it. And if you want abble for English dictation or Claude Code, you can [download it](/download). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee.
+For Dictation beyond Hindi, from shortcuts to commands, our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) covers it. And if you want abble for English dictation or Claude Code, you can [download it](/#install). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee.
 
 ## Sources
 

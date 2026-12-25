@@ -4,8 +4,8 @@ export default async function Priceline() {
   const { price, deal } = await pricing();
   return (
     <>
-      no account needed. use it free for 7 days, or buy it now{' '}
-      {deal ? <>at the christmas offer: <b>{deal.price}</b> <s><span className="sr">instead of </span>{price}</s>.</> : <>for {price}.</>}
+      <span className="free">7 days free, no account</span> or buy it now{' '}
+      {deal ? <>for <b>{deal.price}</b> <s><span className="sr">instead of </span>{price}</s>, once.</> : <>for <b>{price}</b>, once.</>}
     </>
   );
 }

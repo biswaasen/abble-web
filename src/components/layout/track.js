@@ -5,9 +5,11 @@ import { SITE } from '@/lib/site';
 import { start, track } from '@/lib/track';
 
 const LINKS = {
-  '/download': 'Install Clicked',
+  '/#install': 'Install Clicked',
   '/buy': 'Checkout Started',
   [SITE.download]: 'App Downloaded',
+  [SITE.post]: 'Post Started',
+  [SITE.claim]: 'Free Key Asked',
   [SITE.handoff]: 'Link Emailed',
 };
 

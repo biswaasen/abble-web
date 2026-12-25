@@ -105,7 +105,7 @@ And it answers Claude Code from the notch. If you run Claude Code all day, the c
 
 If you work across a Mac and a Windows PC or a phone, want AI clean-up now, or want meeting notes, pick Aqua Voice. Its free plan is enough to find out if you like it.
 
-If you're on a recent Apple silicon Mac, want dictation that works offline, and use Claude Code, abble fits better, at {price} once. You can [download abble](/download), with a 7 day money back guarantee. If you're still choosing, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) covers the rest, and [abble vs Wispr Flow](/vs/wispr-flow) compares abble with Wispr Flow.
+If you're on a recent Apple silicon Mac, want dictation that works offline, and use Claude Code, abble fits better, at {price} once. You can [download abble](/#install), with a 7 day money back guarantee. If you're still choosing, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) covers the rest, and [abble vs Wispr Flow](/vs/wispr-flow) compares abble with Wispr Flow.
 
 ## Sources
 

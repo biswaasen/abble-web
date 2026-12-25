@@ -1,56 +1,27 @@
-'use client';
-
-import { useEffect, useRef } from 'react';
-import AppleMark from '@/components/ui/applemark';
-import Command from '@/components/ui/command';
 import Film from '@/components/home/film';
 import Flip from '@/components/home/flip';
-import { SITE } from '@/lib/site';
+import Gift from '@/components/home/gift';
+import AppleMark from '@/components/ui/applemark';
+import Petals from '@/components/ui/petals';
+import Scene from '@/components/ui/scene';
 
-export default function Hero({ children }) {
-  const wrap = useRef(null);
-
-  useEffect(() => {
-    const el = wrap.current;
-    if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
-    let raf = 0;
-    const move = (e) => {
-      if (e.pointerType !== 'mouse') return;
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => {
-        el.style.setProperty('--mx', ((e.clientX / window.innerWidth) * 2 - 1).toFixed(3));
-        el.style.setProperty('--my', ((e.clientY / window.innerHeight) * 2 - 1).toFixed(3));
-      });
-    };
-    window.addEventListener('pointermove', move);
-    return () => {
-      window.removeEventListener('pointermove', move);
-      cancelAnimationFrame(raf);
-    };
-  }, []);
-
+export default function Hero({ price, was }) {
   return (
-    <section className="hero">
+    <section className="hero air">
+      <Gift />
       <div className="hero-text">
+        <Petals />
         <h1>abble pings you when <br />your <Flip /> <em>agent</em> needs you.</h1>
-        <p className="lede">answer with your voice or a click. hold fn to type anywhere too.</p>
-        <div className="cta">
-          <a className="gbtn" href="/download"><AppleMark size={20} />install abble<span className="go" aria-hidden="true">→</span></a>
-          <a className="gbtn white" href="#how">see how it works</a>
+        <p>hold fn, say “allow”, and keep working.</p>
+        <div className="hero-go">
+          <a className="gbtn white" href="/#install"><AppleMark size={20} />install free</a>
+          <a className="gbtn" href="/buy">buy · {price}{was && <s><span className="sr">instead of </span>{was}</s>}</a>
         </div>
-        <Command text={SITE.install} className="one" tag="install" />
-        <a className="handoff" href={SITE.handoff}>on your phone? email abble to your Mac</a>
-        <p className="note">{children} {SITE.needs}.</p>
+        <p className="free">7 days free, no account</p>
       </div>
-
-      <div className="stage-wrap" ref={wrap}>
-        <div className="icons" aria-hidden="true">
-          <span className="ic" style={{ '--l': 88, '--t': -30, '--s': 86, '--d': 1.5, '--f': 6, '--glow': 'rgba(255, 184, 0, 0.3)' }}>
-            <img src="/mascot.png" alt="" width="86" height="86" />
-          </span>
-        </div>
-
+      <div className="monitor">
         <Film />
+        <Scene name="film" eager />
       </div>
     </section>
   );

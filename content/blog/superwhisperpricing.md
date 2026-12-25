@@ -84,7 +84,7 @@ The price gap buys real things. Superwhisper runs on Mac, Windows, iPhone, Andro
 
 Start on Superwhisper's free plan if you use one Apple silicon Mac and mostly dictate. If you need Pro and you're sure you'll keep it three years or more, buy lifetime; otherwise pay yearly. Skip monthly unless you're testing one Pro feature for a few weeks, and if you're a student, email for the 40% first.
 
-If you're on a Mac and also want Claude Code in the notch for {price}, once, see [abble's pricing](/pricing), or [download it](/download), with a 7 day money back guarantee. To see how another rival prices the same job, read [Wispr Flow pricing](/blog/wispr-flow-pricing), and for every other option, our [list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+If you're on a Mac and also want Claude Code in the notch for {price}, once, see [abble's pricing](/pricing), or [download it](/#install), with a 7 day money back guarantee. To see how another rival prices the same job, read [Wispr Flow pricing](/blog/wispr-flow-pricing), and for every other option, our [list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

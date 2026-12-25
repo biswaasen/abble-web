@@ -93,7 +93,7 @@ Pick Apple Dictation if you dictate short things, want it on your iPhone and iPa
 
 Pick abble if you dictate for long stretches and want to hold a key instead of having dictation stop at a long pause, or if you want an app that learns your names, or use Claude Code.
 
-What I'd do is start with Apple Dictation. It costs nothing, and you'll find out quickly if its limits cost you time. If they do, [download abble](/download). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. Weighing other apps too? See [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives), or, if you're coming from Dragon, [what to use instead of Dragon for Mac](/blog/dragon-for-mac-alternatives). Everything about the free tool is in our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac).
+What I'd do is start with Apple Dictation. It costs nothing, and you'll find out quickly if its limits cost you time. If they do, [download abble](/#install). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. Weighing other apps too? See [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives), or, if you're coming from Dragon, [what to use instead of Dragon for Mac](/blog/dragon-for-mac-alternatives). Everything about the free tool is in our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac).
 
 ## Sources
 

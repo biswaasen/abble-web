@@ -84,7 +84,7 @@ Pick Superwhisper if you want your own models, custom AI modes, file transcripti
 
 Pick abble if you're on a recent Apple silicon Mac, want a lower price than Superwhisper Pro, or use Claude Code.
 
-You can [download abble](/download) today. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. If you're also looking at Wispr Flow, read our [Superwhisper vs Wispr Flow comparison](/vs/superwhisper-vs-wispr-flow), or go back to the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+You can [download abble](/#install) today. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. If you're also looking at Wispr Flow, read our [Superwhisper vs Wispr Flow comparison](/vs/superwhisper-vs-wispr-flow), or go back to the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

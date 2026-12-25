@@ -1,3 +1,4 @@
+import Head from '@/components/ui/head';
 import Link from 'next/link';
 import { pricing, reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
@@ -13,12 +14,10 @@ export default async function Terms() {
   const { price } = await pricing();
   return (
     <div className="page">
-      <section className="page-hero">
-        <div className="narrow">
-          <h1 className="sh">the <em>terms</em>.</h1>
-          <p className="ss">last updated 25 december 2026.</p>
-        </div>
-      </section>
+      <Head>
+      <h1 className="sh">the <em>terms</em>.</h1>
+      <p className="ss">last updated 25 december 2026.</p>
+      </Head>
       <section className="simple">
         <div className="narrow">
           <div className="prose">

@@ -84,7 +84,7 @@ Pick Wispr Flow if you dictate on Windows or your phone, want AI editing right n
 
 Pick abble if you're on a recent Apple silicon Mac, want dictation that works offline, use Claude Code, or don't want to pay $15 a month to type with your voice.
 
-You can [download abble](/download) now. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. And if neither app fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more options.
+You can [download abble](/#install) now. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. And if neither app fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more options.
 
 ## Sources
 

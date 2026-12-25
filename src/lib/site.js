@@ -14,5 +14,16 @@ export const SITE = {
   connect: 'curl -fsSL https://abble.si/connect.sh | sh',
   mcp: '/Applications/abble.app/Contents/MacOS/abble mcp',
   unblock: 'xattr -cr /Applications/abble.app && open -a abble',
-  handoff: `mailto:?subject=${encodeURIComponent('abble for my Mac')}&body=${encodeURIComponent('https://abble.si/download')}`,
+  post: `https://x.com/intent/post?text=${encodeURIComponent("abble pings you in your mac's notch when claude code needs you. answer with a click or your voice 🤯\n\nposting this for a free key 🔑\n\nhttps://abble.si")}`,
+  claim: `mailto:biswa@abble.si?subject=${encodeURIComponent('my free abble key')}&body=${encodeURIComponent('hi biswa, here is the link to my post on x:\n\n')}`,
+  handoff: `mailto:?subject=${encodeURIComponent('abble for my Mac')}&body=${encodeURIComponent('https://abble.si')}`,
 };
+
+export const PROMPT = `Install abble on this Mac for me. It's a small app that shows your questions in my Mac's notch, so I can answer with a click or my voice.
+
+1. Check that this Mac has macOS 26 or later and Apple silicon.
+2. Look over https://abble.si/install.sh, then run it: ${SITE.install}
+   It puts abble in Applications, adds it to the settings of the AI agents on this Mac, and opens it.
+3. Tell me when abble is in my notch.
+
+If you can't run commands here, tell me to open Terminal, paste the line from step 2 and press return.`;

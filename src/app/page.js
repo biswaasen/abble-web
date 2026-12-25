@@ -1,11 +1,9 @@
-import Link from 'next/link';
 import Hero from '@/components/home/hero';
-import Features from '@/components/home/features';
+import Try from '@/components/home/try';
+import Story from '@/components/home/story';
 import Love from '@/components/home/love';
+import Buy from '@/components/ui/buy';
 import Faq from '@/components/ui/faq';
-import Help from '@/components/ui/help';
-import Plans from '@/components/ui/plans';
-import Priceline from '@/components/ui/priceline';
 import { TRIAL, once, paid, pricing } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
@@ -60,36 +58,32 @@ const faqs = (price, deal) => [
     a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and it's ${paid(price, deal)} once, with no subscription.`,
   },
   {
-    q: 'When can I download abble?',
-    a: `Now. ${TRIAL} You pay once on abble.si and paste the key you get by email into abble. Hold fn to talk.`,
+    q: 'How do I get abble?',
+    a: `Click install, copy the prompt and paste it to Claude Code: it installs abble for you. You can also paste one line in Terminal yourself. ${TRIAL} When you buy, your key comes by email. Paste it into abble.`,
+    link: ['/#install', 'install abble'],
   },
 ];
 
 export default async function Home() {
   const { price, deal } = await pricing();
+  const now = paid(price, deal);
+  const was = deal && price;
   return (
     <div className="home">
-      <Hero><Priceline /></Hero>
-
-      <Features />
-
-      <Love />
-
-      <section className="pricing" id="pricing">
-        <div className="medium center">
-          <h2 className="sh">pay once. <em>yours forever</em>.</h2>
-          <Plans />
-          <p className="works"><Link href="/pricing">see pricing ›</Link></p>
-        </div>
-      </section>
-
-      <section className="questions" id="faq">
-        <div className="medium">
-          <h2 className="sh">questions.</h2>
-          <Faq items={faqs(price, deal)} />
-          <Help />
-        </div>
-      </section>
+      <Hero price={now} was={was} />
+      <div className="sheet"><Story /></div>
+      <Try price={now} />
+      <div className="sheet">
+        <Love />
+        <section className="questions" id="faq">
+          <div className="medium">
+            <h2 className="sh">questions.</h2>
+            <p className="ask">stuck? <a href={`mailto:${SITE.email}`}>email me</a>.</p>
+            <Faq items={faqs(price, deal)} />
+          </div>
+        </section>
+      </div>
+      <Buy />
     </div>
   );
 }

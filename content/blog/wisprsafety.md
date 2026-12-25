@@ -87,7 +87,7 @@ Your vocabulary list and learned words stay on your Mac too. abble has no accoun
 
 abble is behind in places. Wispr Flow cleans up filler words and spoken corrections today, and abble's version is only planned. Wispr runs on Mac, Windows, iPhone and Android, while abble is Mac only and needs macOS 26 or later on Apple silicon.
 
-abble costs {price} once, with no subscription and a 7 day money back guarantee, against $15 a month for Wispr Flow Pro. Our [Wispr Flow pricing guide](/blog/wispr-flow-pricing) has every plan, and [abble vs Wispr Flow](/vs/wispr-flow) puts the two side by side. You can also go back to [our list of Wispr Flow alternatives](/blog/wispr-flow-alternatives), or [download abble](/download), with a 7 day money back guarantee.
+abble costs {price} once, with no subscription and a 7 day money back guarantee, against $15 a month for Wispr Flow Pro. Our [Wispr Flow pricing guide](/blog/wispr-flow-pricing) has every plan, and [abble vs Wispr Flow](/vs/wispr-flow) puts the two side by side. You can also go back to [our list of Wispr Flow alternatives](/blog/wispr-flow-alternatives), or [download abble](/#install), with a 7 day money back guarantee.
 
 ## Sources
 

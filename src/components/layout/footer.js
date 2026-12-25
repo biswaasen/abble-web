@@ -5,11 +5,11 @@ const COLS = [
   {
     title: 'abble',
     links: [
-      ['/#claude-code', 'Agents'],
+      ['/#agents', 'Agents'],
       ['/#dictation', 'Dictation'],
       ['/pricing', 'Pricing'],
       ['/teams', 'Teams'],
-      ['/download', 'Download'],
+      ['/#install', 'Install'],
     ],
   },
   {
@@ -46,7 +46,7 @@ const COLS = [
   },
 ];
 
-export default function Footer() {
+export default function Footer({ price }) {
   return (
     <footer className="foot">
       <div className="wrap foot-in">
@@ -56,6 +56,10 @@ export default function Footer() {
             abble
           </Link>
           <p className="foot-line">talk to <em>Claude Code</em>.<br /> type less everywhere else.</p>
+          <div className="foot-go">
+            <a className="act white" href="/#install">install free</a>
+            <a className="act" href="/buy">buy · {price}</a>
+          </div>
         </div>
         <nav className="foot-cols" aria-label="Footer">
           {COLS.map((c) => (

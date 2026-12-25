@@ -1,3 +1,4 @@
+import Head from '@/components/ui/head';
 import { reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
@@ -11,12 +12,10 @@ export const metadata = pageMeta({
 export default function Refund() {
   return (
     <div className="page">
-      <section className="page-hero">
-        <div className="narrow">
-          <h1 className="sh">refunds, <em>simply</em>.</h1>
-          <p className="ss">last updated 25 december 2026.</p>
-        </div>
-      </section>
+      <Head>
+      <h1 className="sh">refunds, <em>simply</em>.</h1>
+      <p className="ss">last updated 25 december 2026.</p>
+      </Head>
       <section className="simple">
         <div className="narrow">
           <div className="prose">
@@ -38,6 +37,12 @@ export default function Refund() {
               Post about abble on X. When the post reaches {reach()} views, email its link to{' '}
               <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('my abble post')}`}>{SITE.email}</a> from the email you paid
               with. We refund what you paid, and abble stays yours. One per person.
+            </p>
+            <h2 id="free">A free key for a post on X</h2>
+            <p>
+              Haven&rsquo;t bought abble? Post about it on X, say in the post that you get a free key for it, and email the link to{' '}
+              <a href={SITE.claim}>{SITE.email}</a>. We send you a license key, usually within a day. Say what you really think: it
+              doesn&rsquo;t have to be praise. One per person.
             </p>
             <h2>Cancelling</h2>
             <p>

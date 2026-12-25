@@ -60,7 +60,7 @@ export default function Film() {
           preload="none"
           poster="/film/poster.webp"
           onEnded={ended}
-          onClick={() => (video.current.paused ? play() : video.current.pause())}
+          onClick={() => (!sound ? toggle() : video.current.paused ? play() : video.current.pause())}
           aria-label="The abble film, 24 seconds. Someone holds fn and asks Claude to build a website for a coffee shop, then goes to watch a video. Claude's questions drop from the notch, they answer by voice, and the website is ready without leaving the video."
         >
           <source src="/film/small.mp4" type="video/mp4" media="(max-width: 734px)" />
@@ -68,8 +68,14 @@ export default function Film() {
         </video>
       </div>
 
+      {!sound && (
+        <p className="nudge" aria-hidden="true">
+          better with sound
+          <svg viewBox="0 0 90 44" width="90" height="44" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path pathLength="1" d="M4 14c18-14 40-12 40 4 0 13-17 12-15 1C31 6 58 8 82 28" /><path pathLength="1" d="M66 30l17-1-4-16" /></svg>
+        </p>
+      )}
       <button type="button" className={sound ? 'snd on' : 'snd'} onClick={toggle} aria-pressed={sound}>
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d={sound ? SOUND.on : SOUND.off} />
         </svg>
         <span>{sound ? 'sound on' : 'play with sound'}</span>

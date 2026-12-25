@@ -92,7 +92,7 @@ Pick VoiceInk if you like open source, want AI clean up now (even offline), want
 
 Pick abble if you're on a recent Apple silicon Mac, want the lower price, or use Claude Code.
 
-See [abble's pricing](/pricing), or [download abble](/download) now. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. If neither fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more.
+See [abble's pricing](/pricing), or [download abble](/#install) now. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. If neither fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more.
 
 ## Sources
 

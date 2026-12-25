@@ -59,7 +59,7 @@ You hold fn, talk and let go, and the text is pasted into whatever app you're in
 
 Your vocabulary list, learned words and dictation history stay on the Mac too. abble has no accounts, and its server keeps your purchase, never your text or audio. abble is {price} once, a one-time purchase with no subscription.
 
-abble needs macOS 26 or later on Apple silicon, and AI clean up of filler words is planned. You can [download abble](/download) now. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee.
+abble needs macOS 26 or later on Apple silicon, and AI clean up of filler words is planned. You can [download abble](/#install) now. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee.
 
 ## Superwhisper and VoiceInk need a local model
 
@@ -100,7 +100,7 @@ An app can transcribe offline and still send something out, usually through text
 
 For short notes in a supported language, use Apple Dictation. For a free app with more control, use Superwhisper or Spokenly with a local model. To pay once, pick VoiceInk, which can also clean up text on the Mac with Refine. For recordings, use MacWhisper.
 
-If you want dictation that keeps working offline on a recent Apple silicon Mac, for {price} once, that's why I built abble. You can [download it](/download) now, with a 7 day money back guarantee. For price, platforms and clean up across every major app, see [the best dictation software](/blog/best-dictation-software).
+If you want dictation that keeps working offline on a recent Apple silicon Mac, for {price} once, that's why I built abble. You can [download it](/#install) now, with a 7 day money back guarantee. For price, platforms and clean up across every major app, see [the best dictation software](/blog/best-dictation-software).
 
 ## Sources
 

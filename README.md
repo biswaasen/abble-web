@@ -22,12 +22,12 @@ public             the app icon and the mascot, in two sizes each
 public/covers      post covers, 720 by 450, in blog and vs folders
 public/banners     post banners, 2240 by 880, in blog and vs folders
 public/og          share image backgrounds, one per topic, plus the notch
-public/apps        Claude's and Grok Build's icons for the headline and the features
+public/apps        Claude's and Grok Build's icons
 public/film        the launch film for the hero, wide and small, and its first frame
-public/notch       notch screenshots from the app
-public/panels      panel screenshots from the app
+public/meadow      the sky, the flowers and the old computers, our own 3D renders
+public/notch       the notch on a blog banner
+public/panels      the question card on a blog banner
 public/people      early users' photos, one per handle
-public/sky         the sky behind the screenshots
 src/app            pages and routes
 src/components     home, blog, layout and ui pieces
 src/lib            content loading, prices, SEO and site details
@@ -59,7 +59,7 @@ Clusters are listed in `src/lib/content.js`. Add a cover to `public/covers/blog/
 
 ## Tracking
 
-Mixpanel, in `src/lib/track.js`. It runs only where `NEXT_PUBLIC_MIXPANEL` (the project token) is set, which is production. Pages, clicks, scrolls and page exits are recorded on their own; the named events are Install Clicked, Command Copied, App Downloaded, Checkout Started, Purchase Completed, Film Sound On, Film Finished, Link Emailed and Support Emailed. Everything after `?` in an address is dropped except `ref` and `utm_`, so checkout details never reach it.
+Mixpanel, in `src/lib/track.js`. It runs only where `NEXT_PUBLIC_MIXPANEL` (the project token) is set, which is production. Pages, clicks, scrolls and page exits are recorded on their own; the named events are Install Clicked, Command Copied, App Downloaded, Checkout Started, Purchase Completed, Film Sound On, Film Finished, Post Started, Free Key Asked, Link Emailed and Support Emailed. Everything after `?` in an address is dropped except `ref` and `utm_`, so checkout details never reach it.
 
 ## Deploy
 

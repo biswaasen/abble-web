@@ -9,7 +9,7 @@ const ICON = {
   done: 'M5 12.5l4.5 4.5L19 7.5',
 };
 
-export default function Copy({ text, className, children }) {
+export default function Copy({ text, className, label, children }) {
   const [copied, setCopied] = useState(false);
 
   async function copy(e) {
@@ -34,6 +34,7 @@ export default function Copy({ text, className, children }) {
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
           <path d={copied ? ICON.done : ICON.copy} />
         </svg>
+        {label && (copied ? 'copied' : 'copy')}
       </span>
     </button>
   );

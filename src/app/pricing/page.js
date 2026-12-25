@@ -1,9 +1,7 @@
-import Image from 'next/image';
-import Cut from '@/components/ui/cut';
+import Buy from '@/components/ui/buy';
 import Faq from '@/components/ui/faq';
-import Plans from '@/components/ui/plans';
 import Rivals from '@/components/ui/rivals';
-import { RIVALS, TRIAL, once, paid, pricing, reach } from '@/lib/pricing';
+import { RIVALS, TRIAL, once, paid, pricing } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -31,9 +29,9 @@ const faqs = (price, deal) => [
     link: ['/refund', 'refund policy'],
   },
   {
-    q: `How do I get my ${paid(price, deal)} back on X?`,
-    a: `Post about abble on X. When the post hits ${reach()} views, email its link to ${SITE.email} from the email you paid with, and we refund what you paid, usually within a day. One per person.`,
-    link: ['/refund#x', 'refund policy'],
+    q: 'Can I get abble for free?',
+    a: `Yes. Post about abble on X, say in the post that you get a free key for it, and email the link to ${SITE.email}. You get a license key, usually within a day. One per person.`,
+    link: ['/#free', 'post now'],
   },
   {
     q: 'Does abble need the cloud?',
@@ -46,21 +44,9 @@ export default async function Pricing() {
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Pricing', path: '/pricing' }])} />
-      <section className="cost">
-        <div className="wrap">
-          <h1 className="sh">pay once. <em>yours forever</em>.</h1>
-          <p className="ss">no account needed. use it free for 7 days, or buy it right now.</p>
-          <div className="cost-card">
-            <div className="cost-art" aria-hidden="true">
-              <Image src="/sky/screen.webp" alt="" fill unoptimized preload className="fr-backdrop" />
-              <Cut src="/panels/agents.png" w={1240} h={930} x={161} y={0} cw={918} ch={827} r={68} width="80%" sizes="(max-width: 734px) 80vw, 480px" alt="" />
-            </div>
-            <Plans />
-          </div>
-        </div>
-      </section>
+      <Buy title="h1" />
 
-      <section className="block">
+      <section className="sheet block">
         <div className="medium">
           <h2 className="sh sh-s">wispr types for you. abble also <em>tells you</em> when claude needs you.</h2>
           <p className="ss">{paid(price, deal)} once. less than one month of wispr flow.</p>

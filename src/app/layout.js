@@ -2,7 +2,6 @@ import { Analytics } from '@vercel/analytics/next';
 import Nav from '@/components/layout/nav';
 import Footer from '@/components/layout/footer';
 import Track from '@/components/layout/track';
-import Get from '@/components/ui/get';
 import { paid, pricing } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 import { JsonLd, siteJsonLd } from '@/lib/seo';
@@ -26,7 +25,7 @@ export const metadata = {
   },
 };
 
-export const viewport = { themeColor: '#fafafa' };
+export const viewport = { themeColor: '#0b7fe6' };
 
 export const revalidate = 600;
 
@@ -44,10 +43,9 @@ export default async function RootLayout({ children }) {
       </head>
       <body>
         <JsonLd data={siteJsonLd(prices)} />
-        <Nav price={paid(prices.price, prices.deal)} />
+        <Nav />
         <main>{children}</main>
-        <Footer />
-        <Get />
+        <Footer price={paid(prices.price, prices.deal)} />
         <Track />
         <Analytics />
       </body>

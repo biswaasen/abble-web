@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Faq from '@/components/ui/faq';
 import Steps from '@/components/ui/steps';
+import Head from '@/components/ui/head';
 import { paid, pricing } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
@@ -50,17 +51,15 @@ export default async function Teams() {
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Teams', path: '/teams' }])} />
-      <section className="page-hero">
-        <div className="wrap">
-          <h1 className="sh">abble for your <em>team</em>.</h1>
-          <p className="ss">your team answers Claude Code from the notch, by click or by voice. dictation stays on each mac.</p>
-          <div className="cta">
-            <a className="gbtn" href={CALL}>book a call</a>
-            <Link className="gbtn white" href="/pricing">see pricing</Link>
-          </div>
-          <p className="note">{now} a person, once{deal && `, christmas offer till ${deal.short}`}. no account needed. 7 day money back guarantee.</p>
-        </div>
-      </section>
+      <Head>
+      <h1 className="sh">abble for your <em>team</em>.</h1>
+      <p className="ss">your team answers Claude Code from the notch, by click or by voice. dictation stays on each mac.</p>
+      <div className="cta">
+        <a className="gbtn" href={CALL}>book a call</a>
+        <Link className="gbtn white" href="/pricing">see pricing</Link>
+      </div>
+      <p className="head-note">{now} a person, once{deal && `, christmas offer till ${deal.short}`}. no account needed. 7 day money back guarantee.</p>
+      </Head>
 
       <section className="block">
         <div className="wrap">

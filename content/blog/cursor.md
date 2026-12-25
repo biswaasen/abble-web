@@ -100,7 +100,7 @@ Most people speak far faster than they type, and our post on [average typing spe
 
 If you only want to speak prompts to Cursor's agent, its own dictation is already there and costs nothing extra. If you'd rather talk things through and hear progress, try voice chat. If you want one key for the chat, the editor, the terminal and every other app, use macOS Dictation or a dictation app. Our roundup of [the best dictation software](/blog/best-dictation-software) compares them.
 
-For the wider picture, see [voice coding in 2027](/blog/voice-coding). For Claude Code, start with [how to talk to Claude Code with your voice](/blog/claude-code-voice). And to hold fn and talk into Cursor on your Mac, [download abble](/download). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee.
+For the wider picture, see [voice coding in 2027](/blog/voice-coding). For Claude Code, start with [how to talk to Claude Code with your voice](/blog/claude-code-voice). And to hold fn and talk into Cursor on your Mac, [download abble](/#install). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee.
 
 ## Sources
 

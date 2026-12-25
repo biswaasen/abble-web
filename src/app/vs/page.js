@@ -1,4 +1,5 @@
 import PostCard from '@/components/blog/postcard';
+import Head from '@/components/ui/head';
 import { getAll } from '@/lib/content';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 
@@ -14,12 +15,10 @@ export default async function Compare() {
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Compare', path: '/vs' }])} />
-      <section className="page-hero">
-        <div className="wrap">
-          <h1 className="sh">abble, or something <em>else</em>?</h1>
-          <p className="ss">fair, dated comparisons. each page says where the other app is better, too.</p>
-        </div>
-      </section>
+      <Head>
+      <h1 className="sh">abble, or something <em>else</em>?</h1>
+      <p className="ss">fair, dated comparisons. each page says where the other app is better, too.</p>
+      </Head>
       <section className="clusters">
         <div className="wrap">
           <div className="posts">

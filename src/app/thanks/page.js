@@ -1,5 +1,6 @@
 import Bought from '@/components/ui/bought';
 import AppleMark from '@/components/ui/applemark';
+import Head from '@/components/ui/head';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -13,15 +14,13 @@ export const metadata = pageMeta({
 export default function Thanks() {
   return (
     <div className="page">
-      <section className="page-hero">
-        <div className="narrow">
-          <img className="app-icon" src="/mascot.png" alt="abble’s app icon" width="96" height="96" />
-          <h1 className="sh">thanks for buying <em>abble</em>.</h1>
-          <Bought />
-          <a href="/download" className="gbtn get"><AppleMark size={20} />install abble<span className="go" aria-hidden="true">→</span></a>
-          <p className="fineprint">{SITE.needs}. 7 day money back guarantee. one key works on 5 macs.</p>
-        </div>
-      </section>
+      <Head>
+      <img className="app-icon" src="/mascot.png" alt="abble’s app icon" width="96" height="96" />
+      <h1 className="sh">thanks for buying <em>abble</em>.</h1>
+      <Bought />
+      <a href="/#install" className="gbtn get"><AppleMark size={20} />install abble<span className="go" aria-hidden="true">→</span></a>
+      <p className="head-note">{SITE.needs}. 7 day money back guarantee. one key works on 5 macs.</p>
+      </Head>
     </div>
   );
 }

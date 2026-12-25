@@ -105,7 +105,7 @@ If most of your audio already exists as files, buy MacWhisper. It's the more com
 
 If most of your speaking happens live, at your desk, into Slack, a doc or Claude Code, try abble. If you do both, you could keep MacWhisper for the archive and use abble for the day.
 
-You can [download abble](/download) now. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. Superwhisper also handles files and dictation, so see [abble vs Superwhisper](/vs/superwhisper) too, or go back to [the full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+You can [download abble](/#install) now. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. Superwhisper also handles files and dictation, so see [abble vs Superwhisper](/vs/superwhisper) too, or go back to [the full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

@@ -1,3 +1,4 @@
+import Head from '@/components/ui/head';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -10,12 +11,10 @@ export const metadata = pageMeta({
 export default function Privacy() {
   return (
     <div className="page">
-      <section className="page-hero">
-        <div className="narrow">
-          <h1 className="sh">your voice is <em>yours</em>.</h1>
-          <p className="ss">last updated 25 december 2026.</p>
-        </div>
-      </section>
+      <Head>
+      <h1 className="sh">your voice is <em>yours</em>.</h1>
+      <p className="ss">last updated 25 december 2026.</p>
+      </Head>
       <section className="simple">
         <div className="narrow">
           <div className="prose">

@@ -1,27 +1,36 @@
 'use client';
 
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
+import Install from '@/components/layout/install';
 
-const LINKS = [
-  ['/#claude-code', 'agents'],
-  ['/#dictation', 'dictation'],
-  ['/pricing', 'pricing'],
-  ['/teams', 'teams'],
-  ['/blog', 'blog'],
-];
+const INSTALL = '/#install';
 
-export default function Nav({ price }) {
-  const path = usePathname();
-  const top = useRef(null);
+export default function Nav() {
+  const panel = useRef(null);
   const [open, setOpen] = useState(false);
-  const on = (href) => (path === href || path.startsWith(`${href}/`) ? 'page' : undefined);
   const close = () => setOpen(false);
 
   useEffect(() => {
+    const land = () => window.location.hash === '#install' && setOpen(true);
+    const click = (e) => {
+      if (e.metaKey || e.ctrlKey || !e.target.closest?.(`a[href="${INSTALL}"]`)) return;
+      e.preventDefault();
+      setOpen((now) => !now);
+    };
+    land();
+    window.addEventListener('hashchange', land);
+    document.addEventListener('click', click, true);
+    return () => {
+      window.removeEventListener('hashchange', land);
+      document.removeEventListener('click', click, true);
+    };
+  }, []);
+
+  useEffect(() => {
     if (!open) return;
-    const away = (e) => top.current && !top.current.contains(e.target) && close();
+    panel.current.focus({ preventScroll: true });
+    const away = (e) => !panel.current.contains(e.target) && !e.target.closest(`a[href="${INSTALL}"]`) && close();
     const key = (e) => e.key === 'Escape' && close();
     document.addEventListener('pointerdown', away);
     document.addEventListener('keydown', key);
@@ -32,29 +41,15 @@ export default function Nav({ price }) {
   }, [open]);
 
   return (
-    <div className="top" ref={top}>
-      <nav className="bar" aria-label="Main">
+    <>
+      <header className="top">
         <Link href="/" className="brand" onClick={close}>
-          <img src="/mascot96.png" alt="" width="32" height="32" />
-          <span>abble</span>
+          <img src="/mascot96.png" alt="" width="36" height="36" />abble
         </Link>
-        <div className="pill">
-          <button type="button" className="pill-menu" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
-            <span className="pill-icon" aria-hidden="true"><i /><i /></span>menu
-          </button>
-          <a href="/buy" className="pill-buy" onClick={close}>buy · {price}</a>
-        </div>
-        <div className="bar-r">
-          <Link href="/#claude-code" onClick={close}>agents</Link>
-          <Link href="/pricing" aria-current={on('/pricing')} onClick={close}>pricing</Link>
-          <a href="/download" onClick={close}>install</a>
-        </div>
-      </nav>
-      {open && (
-        <div className="sheet" id="menu">
-          {LINKS.map(([href, label]) => <Link key={href} href={href} aria-current={on(href)} onClick={close}>{label}</Link>)}
-        </div>
-      )}
-    </div>
+      </header>
+      <div className={open ? 'drop open' : 'drop'} id="install" ref={panel} tabIndex={-1} inert={!open} role="region" aria-label="install abble">
+        <Install close={close} />
+      </div>
+    </>
   );
 }

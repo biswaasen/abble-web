@@ -105,7 +105,7 @@ Otherwise, I'd start with Apple Dictation, since it's free. If it keeps cutting 
 
 A worked example: say you dictate every day and keep one app for three years. Wispr Flow Pro billed yearly comes to $432, Superwhisper Lifetime is $249.99, abble is {price} once, and VoiceInk on one Mac is $25.
 
-If you want dictation and Claude Code in one Mac app that works offline, that's why we built abble, and you can [download it](/download). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. Not set on a Mac? Our roundup of [the best dictation software](/blog/best-dictation-software) covers Windows and phones too.
+If you want dictation and Claude Code in one Mac app that works offline, that's why we built abble, and you can [download it](/#install). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. Not set on a Mac? Our roundup of [the best dictation software](/blog/best-dictation-software) covers Windows and phones too.
 
 ## Sources
 

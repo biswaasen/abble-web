@@ -98,7 +98,7 @@ Each early experiment has a kill criterion. If no common mic reaches about 10% W
 
 Some of this rests on thin evidence, like late 2026 preprints and Lipflow's own figures. I also can't yet say whether AirPods gate out whispers, or how gpt-4o-transcribe, Parakeet, Voxtral and Apple's own dictation handle them. Nor do I know whether an app can turn off Center Stage for its own capture, or how comfortable people will be mouthing at a webcam.
 
-If you need quiet today, whisper close to the mic into an app that records while you hold a key. For real silence, nothing on a Mac does it yet. We'll publish what we find. Until then, abble does the spoken version: [hold fn to dictate into any app](/blog/how-to-use-dictation-on-mac) and answer Claude Code from the notch. You can [download it](/download). It's {price} once, with a 7 day money back guarantee.
+If you need quiet today, whisper close to the mic into an app that records while you hold a key. For real silence, nothing on a Mac does it yet. We'll publish what we find. Until then, abble does the spoken version: [hold fn to dictate into any app](/blog/how-to-use-dictation-on-mac) and answer Claude Code from the notch. You can [download it](/download). It's free for a month, then {price} once, with a 7 day money back guarantee.
 
 ## Sources
 

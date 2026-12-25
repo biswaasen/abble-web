@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { watched } from '@/lib/buy';
 import { track } from '@/lib/track';
 
 const SOUND = {
@@ -21,14 +20,11 @@ export default function Film() {
   useEffect(() => {
     const el = video.current;
     el.muted = true;
-    let shown = false;
     const io = new IntersectionObserver(([e]) => {
       if (e.isIntersecting) {
-        shown = true;
         if (!still()) play();
       } else {
         el.pause();
-        if (shown) watched();
       }
     }, { threshold: 0.2 });
     io.observe(el);
@@ -51,7 +47,6 @@ export default function Film() {
     finished.current = true;
     video.current.muted = true;
     setSound(false);
-    watched();
     if (!still()) play();
   };
 

@@ -31,7 +31,7 @@ We make abble, so this is written by us, about a rival, and I say plainly where 
 | | abble | VoiceInk |
 | --- | --- | --- |
 | Price | [{price} once](/pricing) | Paid once: $25 (1 Mac), $39 (2), $49 (3), $159 (10) |
-| Free option | None; {price} once, with a 7 day money back guarantee | Trial of 7 days, or build it from source |
+| Free option | First month free, then {price} once | Trial of 7 days, or build it from source |
 | How you dictate | Hold fn, talk, let go | Your shortcut: push to talk, toggle, hybrid or double tap; fn works alone |
 | Speech engine | An on-device speech model on the Mac, with Apple's engine as a backup | Parakeet, Whisper, Nemotron, Cohere Transcribe, SenseVoice, Apple Speech, or cloud providers |
 | Works offline | Yes | Yes, with a local model |
@@ -52,7 +52,7 @@ They can even share an engine. Apple's speech engine on the Mac is abble's backu
 
 VoiceInk's [pricing page](https://tryvoiceink.com/pricing) lists four licences, each paid once: Solo at $25 for one Mac, Personal at $39 for two, Extended at $49 for three, and Startup at $159 for ten. All include lifetime updates and a money back guarantee for 14 days, and you get a free trial of 7 days first. The code is public, so you can also build VoiceInk yourself for free, while the paid licence adds the signed app, automatic updates and support.
 
-abble is {price}, once. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it covers dictation and Claude Code in the notch. There's no free plan, but you get a 7 day money back guarantee. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
+abble is {price}, once. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it covers dictation and Claude Code in the notch. The first month is free, and there's a 7 day money back guarantee after you buy. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
 As an example, take one Mac over three years. VoiceInk Solo costs $25 once, with lifetime updates. abble costs {price} once, with every 1.x update. Both stay the same however long you use them, and abble's is the smaller payment. Only building VoiceInk from source costs less, and that's free if you're happy to do it yourself.
 
@@ -60,7 +60,7 @@ As an example, take one Mac over three years. VoiceInk Solo costs $25 once, with
 
 VoiceInk's [local models docs](https://tryvoiceink.com/docs/local-models) say local models transcribe on your Mac, your audio never leaves it, and they work offline. You download a model first, though Apple Speech has nothing to download. Its [privacy page](https://tryvoiceink.com/docs/privacy-and-data) spells out what goes out. Cloud transcription sends your audio to that provider, and cloud AI enhancement sends your text, your vocabulary and any context a prompt uses. To keep everything local, it says to use a local model, VoiceInk Refine or Ollama (or no AI), and local Auto Learn. Screen access is optional, and screen text is shared only when a prompt asks for it.
 
-abble turns your dictation into text on your Mac with an on-device speech model, with Apple's engine as a backup. The audio and the text never leave the Mac, so dictation works offline, and it never reads text from your screen. Your dictation history stays on the Mac too. abble's server keeps your account, your devices and your purchase, never your text or audio.
+abble turns your dictation into text on your Mac with an on-device speech model, with Apple's engine as a backup. The audio and the text never leave the Mac, so dictation works offline, and it never reads text from your screen. Your dictation history stays on the Mac too. abble has no accounts, and its server keeps your purchase, never your text or audio.
 
 So both can keep your voice on your Mac all the time: VoiceInk with a local model you choose, and abble by default. For other apps that work with no connection, see our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text).
 
@@ -92,7 +92,7 @@ Pick VoiceInk if you like open source, want AI clean up now (even offline), want
 
 Pick abble if you're on a recent Apple silicon Mac, want the lower price, or use Claude Code.
 
-See [abble's pricing](/pricing), or [download abble](/download) now. It's {price} once, with a 7 day money back guarantee. If neither fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more.
+See [abble's pricing](/pricing), or [download abble](/download) now. It's free for a month, then {price} once, with a 7 day money back guarantee. If neither fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more.
 
 ## Sources
 

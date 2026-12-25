@@ -13,7 +13,7 @@ faqs:
   - q: "Does abble use Apple's speech engine?"
     a: "As a backup. abble turns your dictation into text on your Mac with an on-device speech model, and falls back to Apple's speech engine when it needs to, so dictation works offline either way. We don't claim it hears you better than Apple Dictation. The audio and text never leave the Mac."
   - q: "Is abble free like Apple Dictation?"
-    a: "No. Apple Dictation costs nothing and has no word limit, and abble has no free plan. abble is {price} once, with a 7 day money back guarantee."
+    a: "No. Apple Dictation costs nothing and has no word limit, and abble is only free for the first month. After that it's {price} once, with a 7 day money back guarantee."
   - q: "Does abble work on iPhone or older Macs?"
     a: "No. abble is Mac only and needs macOS 26 or later on Apple silicon. Apple Dictation also works on iPhone and iPad, and on older versions of macOS."
 ---
@@ -53,7 +53,7 @@ If that's you, our [Mac dictation guide](/blog/how-to-use-dictation-on-mac) show
 
 ## Where Apple Dictation is better
 
-Apple Dictation is free with no cap, while abble costs {price} once and has no free plan, only a 7 day money back guarantee. You also have nothing to install, because it's already on your Mac.
+Apple Dictation is free with no cap, while abble is free for a month, then {price} once with a 7 day money back guarantee. You also have nothing to install, because it's already on your Mac.
 
 It reaches more devices. Apple Dictation works on iPhone and iPad, and Apple keeps Mac dictation guides for older versions of macOS, such as [Sequoia](https://support.apple.com/guide/mac-help/mh40584/15.0/mac/15.0). abble is Mac only and needs macOS 26 or later on Apple silicon.
 
@@ -77,7 +77,7 @@ Last, abble doesn't rely on Apple's engine. Your dictation is turned into text o
 
 With Apple Dictation, read the text under Dictation in Keyboard settings to see if your dictation is processed on your Mac or sent to Siri servers. Apple notes that dictating into a search box is a different case. When you first turn Dictation on, Apple asks if you'll share audio recordings to help improve Siri and Dictation, and you can change that later in Privacy and Security > Analytics and Improvements.
 
-With abble, your dictation is turned into text on your Mac, and the audio and text never leave it. abble never reads text from your screen. abble's server keeps your account, your devices and your purchase, never your text or audio.
+With abble, your dictation is turned into text on your Mac, and the audio and text never leave it. abble never reads text from your screen. abble has no accounts, and its server keeps your purchase, never your text or audio.
 
 ## Price
 
@@ -93,7 +93,7 @@ Pick Apple Dictation if you dictate short things, want it on your iPhone and iPa
 
 Pick abble if you dictate for long stretches and want to hold a key instead of having dictation stop at a long pause, or if you want an app that learns your names, or use Claude Code.
 
-What I'd do is start with Apple Dictation. It costs nothing, and you'll find out quickly if its limits cost you time. If they do, [download abble](/download). It's {price} once, with a 7 day money back guarantee. Weighing other apps too? See [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives), or, if you're coming from Dragon, [what to use instead of Dragon for Mac](/blog/dragon-for-mac-alternatives). Everything about the free tool is in our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac).
+What I'd do is start with Apple Dictation. It costs nothing, and you'll find out quickly if its limits cost you time. If they do, [download abble](/download). It's free for a month, then {price} once, with a 7 day money back guarantee. Weighing other apps too? See [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives), or, if you're coming from Dragon, [what to use instead of Dragon for Mac](/blog/dragon-for-mac-alternatives). Everything about the free tool is in our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac).
 
 ## Sources
 

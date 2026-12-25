@@ -84,7 +84,7 @@ If you want to dictate quietly now, whisper close to a mic you control, into an 
 
 Our own first experiment measures accuracy against whisper loudness: normal whispers, whispers inaudible at 1 m and whispers inaudible at 30 cm. We'll run them on AirPods Pro, the MacBook's mics with voice processing on and off, and a wired earbud, across several recognizers. If no common mic reaches about 10% WER at "inaudible at 1 m", the right feature is a whisper mode, not "silent dictation". The whole plan is in [silent speech without new hardware](/blog/silent-speech).
 
-Meanwhile, you can [hold fn and dictate into any app](/download) with abble. It's {price} once, with a 7 day money back guarantee.
+Meanwhile, you can [hold fn and dictate into any app](/download) with abble. It's free for a month, then {price} once, with a 7 day money back guarantee.
 
 ## Sources
 

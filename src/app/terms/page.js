@@ -16,7 +16,7 @@ export default async function Terms() {
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">the <em>terms</em>.</h1>
-          <p className="ss">last updated 21 december 2026.</p>
+          <p className="ss">last updated 25 december 2026.</p>
         </div>
       </section>
       <section className="simple">
@@ -29,6 +29,10 @@ export default async function Terms() {
             <h2>Buying abble</h2>
             <ul>
               <li>
+                <strong>A free month.</strong> abble is free for a month from the first time you open it, with no card and no account. After
+                that it needs a license key.
+              </li>
+              <li>
                 <strong>One payment, no subscription.</strong> You pay once, in US dollars, at the price on the{' '}
                 <Link href="/pricing">pricing page</Link>, plus any tax your country charges. It includes every 1.x update.
               </li>
@@ -37,8 +41,8 @@ export default async function Terms() {
                 for every order. Dodo Payments handles checkout, payment, tax and invoices, and its terms also apply to your payment.
               </li>
               <li>
-                <strong>Your copy.</strong> Your purchase is tied to the account you sign in to abble with, and is for your own use. Please
-                don&rsquo;t share, resell or work around it.
+                <strong>Your copy.</strong> You get a license key by email. It works on up to 5 Macs and is for your own use. Please don&rsquo;t share,
+                resell or work around it.
               </li>
               <li>
                 <strong>7 day money back guarantee.</strong> Ask within 7 days of buying and you get a full refund, no questions asked. See the <Link href="/refund">refund policy</Link>.
@@ -47,7 +51,7 @@ export default async function Terms() {
             <h2>The refund on X</h2>
             <p>
               Buy abble and post about it on X. When the post reaches {reach()} views, email its link to {SITE.email} from the email you
-              sign in to abble with, and we refund what you paid and abble stays yours. The post must be public and about abble. We check
+              paid with, and we refund what you paid and abble stays yours. The post must be public and about abble. We check
               each post by hand. One per person.
             </p>
             <h2>Using abble</h2>
@@ -72,7 +76,7 @@ export default async function Terms() {
                 As far as the law allows, we aren&rsquo;t liable for indirect losses, and our total liability is limited to what you paid
                 for abble.
               </li>
-              <li>We may suspend accounts that abuse the offer or these terms.</li>
+              <li>We may turn off keys that abuse the offer or these terms.</li>
             </ul>
             <h2>Changes</h2>
             <p>If we change these terms, we&rsquo;ll post the new version here with a new date.</p>

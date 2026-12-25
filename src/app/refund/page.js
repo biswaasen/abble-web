@@ -14,7 +14,7 @@ export default function Refund() {
       <section className="page-hero">
         <div className="narrow">
           <h1 className="sh">refunds, <em>simply</em>.</h1>
-          <p className="ss">last updated 21 december 2026.</p>
+          <p className="ss">last updated 25 december 2026.</p>
         </div>
       </section>
       <section className="simple">
@@ -31,16 +31,17 @@ export default function Refund() {
                 Refunds go back to the card or account you paid with, through Dodo Payments, our merchant of record. Your bank may take 5 to 10
                 business days to show it.
               </li>
-              <li>Once a purchase is refunded, abble locks the next time it opens.</li>
+              <li>Once a purchase is refunded, its key stops working.</li>
             </ul>
             <h2 id="x">The refund on X</h2>
             <p>
               Post about abble on X. When the post reaches {reach()} views, email its link to{' '}
-              <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('my abble post')}`}>{SITE.email}</a> from the email you sign in to
-              abble with. We refund what you paid, launch price included, and abble stays yours. One per person.
+              <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('my abble post')}`}>{SITE.email}</a> from the email you paid
+              with. We refund what you paid, and abble stays yours. One per person.
             </p>
             <h2>Cancelling</h2>
             <p>
+              The free month needs no card, so it never turns into a charge.{' '}
               abble is a one-time purchase, not a subscription, so there&rsquo;s nothing to cancel and you&rsquo;re never charged again.
             </p>
             <h2>Contact</h2>

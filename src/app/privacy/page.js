@@ -32,8 +32,8 @@ export default function Privacy() {
                 sends text from your screen.
               </li>
               <li>
-                <strong>Your account.</strong> You sign in with Google. abble&rsquo;s server keeps your email, your devices and your purchase, to
-                run your copy of abble. It never receives your text or audio. If you email us your post on X for the refund,
+                <strong>No account.</strong> You don&rsquo;t sign in. If you buy abble, Dodo Payments takes the payment, and abble&rsquo;s server
+                keeps your email and your purchase. abble sends your license key to that server to check it, never your text or audio. If you email us your post on X for the refund,
                 we keep that email so we can check the post.
               </li>
               <li>

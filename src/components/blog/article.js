@@ -3,7 +3,6 @@ import AppleMark from '@/components/ui/applemark';
 import Faq from '@/components/ui/faq';
 import Banner from '@/components/blog/banner';
 import PostCard from '@/components/blog/postcard';
-import Priceline from '@/components/ui/priceline';
 import { CLUSTERS, getAll, niceDate, pathOf } from '@/lib/content';
 import { JsonLd, breadcrumbJsonLd } from '@/lib/seo';
 import { SITE } from '@/lib/site';
@@ -79,7 +78,7 @@ export default async function Article({ post }) {
               <p>abble pings you in the notch when your agent needs you. answer with a click, or hold fn and talk.</p>
               <div className="callout-go">
                 <a href="/download" className="gbtn sm"><AppleMark size={15} />install abble<span className="go" aria-hidden="true">→</span></a>
-                <span className="needs"><Priceline /></span>
+                <span className="needs">free for a month. no card, no login. {SITE.needs}.</span>
               </div>
             </div>
           </aside>

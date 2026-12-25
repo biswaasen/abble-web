@@ -1,12 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import Buy from '@/components/ui/buy';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
-import { BUY, WATCHED } from '@/lib/buy';
-import { usePrices } from '@/components/ui/prices';
-import { track } from '@/lib/track';
 
 const LINKS = [
   ['/#claude-code', 'agents'],
@@ -16,50 +12,12 @@ const LINKS = [
   ['/blog', 'blog'],
 ];
 
-const seen = () => {
-  try {
-    return Boolean(localStorage.getItem('abble-bought') || localStorage.getItem('abble-seen'));
-  } catch {
-    return true;
-  }
-};
-
 export default function Nav() {
   const path = usePathname();
   const top = useRef(null);
   const [open, setOpen] = useState(false);
-  const [buy, setBuy] = useState(false);
-  const { price, deal } = usePrices();
   const on = (href) => (path === href || path.startsWith(`${href}/`) ? 'page' : undefined);
   const close = () => setOpen(false);
-  const show = (from) => {
-    track('Price Opened', { from });
-    close();
-    setBuy(true);
-  };
-
-  useEffect(() => {
-    const banner = () => show('banner');
-    window.addEventListener(BUY, banner);
-    return () => window.removeEventListener(BUY, banner);
-  }, []);
-
-  useEffect(() => {
-    if (path === '/thanks' || seen()) return;
-    const offer = () => {
-      if (seen() || document.querySelector('dialog[open]')) return;
-      try {
-        localStorage.setItem('abble-seen', '1');
-      } catch {}
-      show('popup');
-    };
-    if (path === '/') {
-      window.addEventListener(WATCHED, offer);
-      return () => window.removeEventListener(WATCHED, offer);
-    }
-    const id = setTimeout(offer, 3000);
-    return () => clearTimeout(id);
-  }, [path]);
 
   useEffect(() => {
     if (!open) return;
@@ -84,14 +42,12 @@ export default function Nav() {
           <button type="button" className="pill-menu" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
             <span className="pill-icon" aria-hidden="true"><i /><i /></span>menu
           </button>
-          <button type="button" className="pill-buy" onClick={() => show('menu')}>
-            buy · {deal ? deal.price : price}
-          </button>
+          <a href="/download" className="pill-buy" onClick={close}>try it for free</a>
         </div>
         <div className="bar-r">
           <Link href="/#claude-code" onClick={close}>agents</Link>
           <Link href="/pricing" aria-current={on('/pricing')} onClick={close}>pricing</Link>
-          <a href="/download" onClick={close}>log in</a>
+          <a href="/download" onClick={close}>install</a>
         </div>
       </nav>
       {open && (
@@ -99,7 +55,6 @@ export default function Nav() {
           {LINKS.map(([href, label]) => <Link key={href} href={href} aria-current={on(href)} onClick={close}>{label}</Link>)}
         </div>
       )}
-      <Buy open={buy} onClose={() => setBuy(false)} />
     </div>
   );
 }

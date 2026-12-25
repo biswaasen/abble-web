@@ -5,8 +5,6 @@ import AppleMark from '@/components/ui/applemark';
 import Command from '@/components/ui/command';
 import Film from '@/components/home/film';
 import Flip from '@/components/home/flip';
-import Offer from '@/components/ui/offer';
-import Priceline from '@/components/ui/priceline';
 import { SITE } from '@/lib/site';
 
 export default function Hero() {
@@ -34,16 +32,15 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="hero-text">
-        <Offer />
         <h1>abble pings you when <br />your <Flip /> <em>agent</em> needs you.</h1>
         <p className="lede">answer with your voice or a click. hold fn to type anywhere too.</p>
         <div className="cta">
-          <a className="gbtn" href="/download"><AppleMark size={20} />install abble<span className="go" aria-hidden="true">→</span></a>
+          <a className="gbtn" href="/download"><AppleMark size={20} />try it for free<span className="go" aria-hidden="true">→</span></a>
           <a className="gbtn white" href="#how">see how it works</a>
         </div>
         <Command text={SITE.install} className="one" tag="install" />
         <a className="handoff" href={SITE.handoff}>on your phone? email abble to your Mac</a>
-        <p className="note"><Priceline /></p>
+        <p className="note">free for a month. no card, no login. {SITE.needs}.</p>
       </div>
 
       <div className="stage-wrap" ref={wrap}>

@@ -12,7 +12,7 @@ export function pageMeta({ title, description, path, type = 'website', noindex =
   };
 }
 
-export function siteJsonLd({ price, deal }) {
+export function siteJsonLd(price) {
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -48,9 +48,8 @@ export function siteJsonLd({ price, deal }) {
         offers: {
           '@type': 'Offer',
           name: 'abble, one-time purchase',
-          price: (deal?.price ?? price).replace(/[^\d.]/g, ''),
+          price: price.replace(/[^\d.]/g, ''),
           priceCurrency: 'USD',
-          ...(deal && { priceValidUntil: deal.ends }),
         },
       },
     ],

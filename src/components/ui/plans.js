@@ -1,33 +1,21 @@
-'use client';
-
-import Link from 'next/link';
 import AppleMark from '@/components/ui/applemark';
-import { usePrices } from '@/components/ui/prices';
-import { paid, reach } from '@/lib/pricing';
+import { pricing } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 
-export default function Plans({ onPick }) {
-  const { price, deal } = usePrices();
+export default async function Plans() {
+  const price = await pricing();
   return (
-    <>
-      <div className="plan">
-        {deal && <p className="plan-tag">launch price, ends {deal.short}</p>}
-        <p className="price">
-          <b>{deal ? deal.price : price}</b>
-          {deal && <s><span className="sr">regular </span>{price}</s>}
-          <span>once</span>
-        </p>
-        <ul className="plan-list">
-          <li>yours forever, all 1.x updates</li>
-          <li>7 day money back guarantee</li>
-          <li>pings you when your agent needs you</li>
-          <li>dictation in any app, works offline</li>
-        </ul>
-        <a href="/download" className="gbtn" onClick={onPick}><AppleMark size={18} />install abble<span className="go" aria-hidden="true">→</span></a>
-        <a href="/buy" className="gbtn white">buy now</a>
-        <p className="plan-needs">{SITE.needs}</p>
-      </div>
-      <Link href="/refund#x" className="plan-refund" onClick={onPick}>post about abble on x, hit {reach()} views, get your {paid(price, deal)} back ›</Link>
-    </>
+    <div className="plan">
+      <p className="price"><b>free</b><span>for a month</span></p>
+      <ul className="plan-list">
+        <li>no card, no login</li>
+        <li>pings you when your agent needs you</li>
+        <li>dictation in any app, works offline</li>
+        <li>after a month, {price} once. yours forever</li>
+      </ul>
+      <a href="/download" className="gbtn"><AppleMark size={18} />try it for free<span className="go" aria-hidden="true">→</span></a>
+      <a href="/buy" className="gbtn white">month over? get your key</a>
+      <p className="plan-needs">{SITE.needs}</p>
+    </div>
   );
 }

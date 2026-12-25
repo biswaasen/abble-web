@@ -119,7 +119,7 @@ Start with Apple Dictation. It costs nothing, and you'll find out quickly whethe
 
 That's what we built abble around. You hold fn, talk and let go, and the text lands in whatever app you're in. We chose holding a key on purpose: dictation lasts exactly as long as you hold it, up to 10 minutes, so a pause to think never ends it.
 
-abble turns your speech into text on the Mac with an on-device speech model, and falls back to Apple's speech engine built into macOS 26, so it works with no connection. It also shows Claude Code's questions as cards from the notch. It needs macOS 26 or later on Apple silicon. You can [download it](/download). It's {price} once, with a 7 day money back guarantee.
+abble turns your speech into text on the Mac with an on-device speech model, and falls back to Apple's speech engine built into macOS 26, so it works with no connection. It also shows Claude Code's questions as cards from the notch. It needs macOS 26 or later on Apple silicon. You can [download it](/download). It's free for a month, then {price} once, with a 7 day money back guarantee.
 
 To compare first, our guide to [the best dictation software](/blog/best-dictation-software) covers free and paid picks for Mac and Windows, and [the best Wispr Flow alternatives](/blog/wispr-flow-alternatives) goes deeper on Mac apps. [Apple Dictation vs abble](/vs/apple-dictation) puts the two side by side, and if you write code, see [how to talk to Claude Code with your voice](/blog/claude-code-voice).
 

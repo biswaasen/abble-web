@@ -14,7 +14,7 @@ faqs:
   - q: "How do I know if Mac dictation is processed on my Mac?"
     a: "Turn Dictation on, open System Settings, choose Keyboard and read the text under Dictation. It tells you if your dictation is processed on your Mac. If your language isn't on Apple's list for dictation on the device, it needs a connection."
   - q: "What is the best free offline speech to text app for Mac?"
-    a: "Apple Dictation is free and comes with every Mac. For an app, Superwhisper's free plan includes unlimited dictation with local Whisper models, and Spokenly's free plan includes unlimited transcription on the device. abble isn't free, but for {price} once, with a 7 day money back guarantee, it turns speech into text on the Mac, online or off."
+    a: "Apple Dictation is free and comes with every Mac. For an app, Superwhisper's free plan includes unlimited dictation with local Whisper models, and Spokenly's free plan includes unlimited transcription on the device. abble is free for a month, then {price} once with a 7 day money back guarantee, and it turns speech into text on the Mac, online or off."
   - q: "Can AI clean-up of filler words work offline?"
     a: "Sometimes. VoiceInk Refine runs on the Mac with no API key or internet, on Apple silicon with at least 8 GB of memory. Superwhisper's AI formatting works offline only with its local S1-mini model in Message or Mail mode, and abble's AI clean up is planned."
 ---
@@ -57,9 +57,9 @@ It has limits. Dictation stops after 30 seconds of silence, listens for one lang
 
 You hold fn, talk and let go, and the text is pasted into whatever app you're in. abble turns your speech into text on the Mac with an on-device speech model, online or off, and Apple's speech engine is its backup. So dictation works with the Wi-Fi off, and the audio never leaves your Mac.
 
-Your vocabulary list, learned words and dictation history stay on the Mac too. abble's server keeps your account, devices and purchase, never your text or audio. abble is {price} once, a one-time purchase with no subscription.
+Your vocabulary list, learned words and dictation history stay on the Mac too. abble has no accounts, and its server keeps your purchase, never your text or audio. abble is {price} once, a one-time purchase with no subscription.
 
-abble needs macOS 26 or later on Apple silicon, and AI clean up of filler words is planned. You can [download abble](/download) now. It's {price} once, with a 7 day money back guarantee.
+abble needs macOS 26 or later on Apple silicon, and AI clean up of filler words is planned. You can [download abble](/download) now. It's free for a month, then {price} once, with a 7 day money back guarantee.
 
 ## Superwhisper and VoiceInk need a local model
 

@@ -91,7 +91,7 @@ With Talon you'd write that fix yourself, command by command. With the agent, th
 
 If you can't or shouldn't use a keyboard and mouse, start with Talon. If you mostly direct agents on a Mac, use hold to talk dictation for prompts, plus your agent's own voice features. If you like to think out loud, try Codex's ChatGPT Voice or Grok Build's voice chat, which talk back. If you run long Claude Code sessions and switch away, the notch cards save trips back to the terminal.
 
-Whatever you use, lead with the outcome, name the file, function and test, read before you send, and approve risky commands by hand. To go deeper, see [our Claude Code voice guide](/blog/claude-code-voice). To try the notch cards, [download abble](/download). It's {price} once, with a 7 day money back guarantee.
+Whatever you use, lead with the outcome, name the file, function and test, read before you send, and approve risky commands by hand. To go deeper, see [our Claude Code voice guide](/blog/claude-code-voice). To try the notch cards, [download abble](/download). It's free for a month, then {price} once, with a 7 day money back guarantee.
 
 ## Sources
 

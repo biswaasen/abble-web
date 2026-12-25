@@ -19,8 +19,7 @@ const Mark = ({ yes }) => (
 );
 
 export default async function Rivals() {
-  const { price, deal } = await pricing();
-  const now = deal ? deal.price : price;
+  const price = await pricing();
   return (
     <div className="vs">
       <table>
@@ -35,14 +34,14 @@ export default async function Rivals() {
           <tr className="vs-price">
             <th scope="row">price</th>
             <td className="us">
-              <b>{now}</b>{deal && <s><span className="sr">regular </span>{price}</s>}
-              <small>once{deal && ', launch price'}</small>
+              <b>{price}</b>
+              <small>once, after a free month</small>
             </td>
             {RIVALS.map((r) => <td key={r.name}><b>{r.month}</b><small>a month</small></td>)}
           </tr>
           <tr className="vs-year">
             <th scope="row">cost for a year</th>
-            <td className="us"><Year cost={now} /></td>
+            <td className="us"><Year cost={price} /></td>
             {RIVALS.map((r) => <td key={r.name}><Year cost={r.year} /></td>)}
           </tr>
           <tr>

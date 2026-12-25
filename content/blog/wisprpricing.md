@@ -77,7 +77,7 @@ abble costs {price}, once, with a 7 day money back guarantee. It's a one-time pu
 
 [abble's pricing](/pricing) has the details. Over a year, the gap is $144 for Wispr Flow Pro billed yearly against {price} for abble, paid once.
 
-abble gives up some things for that price. There's no free plan, only a 7 day money back guarantee. It's Mac only and needs macOS 26 on Apple silicon. It doesn't clean up ums and false starts yet, though that's planned. It works in one language at a time.
+abble gives up some things for that price. The first month is free, and there's a 7 day money back guarantee after you buy. It's Mac only and needs macOS 26 on Apple silicon. It doesn't clean up ums and false starts yet, though that's planned. It works in one language at a time.
 
 ## What I'd do
 

@@ -37,7 +37,7 @@ Both paste into whatever app you're in.
 | | abble | Aqua Voice |
 | --- | --- | --- |
 | Price | [{price} once](/pricing) | Pro at $10 a month billed yearly, $12 monthly |
-| Free plan | None; {price} once, with a 7 day money back guarantee | 2,000 words and your first 3 meetings |
+| Free plan | First month free, then {price} once | 2,000 words and your first 3 meetings |
 | Platforms | Mac only | Mac, Windows, iPhone, Android |
 | Mac needed | macOS 26 on Apple silicon | macOS 12.4 or later, Intel too |
 | Speech engine | An on-device speech model on your Mac, with Apple's engine as a backup | Aqua's Avalon model, in the cloud |
@@ -53,7 +53,7 @@ Aqua's [download page](https://aquavoice.com/download) answers this directly: Aq
 
 A feature called Deep Context uses what's on your screen to get names and terms right. Its [guide](https://aquavoice.com/guide/deep-context) says it's off by default and needs screen capture permission.
 
-abble keeps your dictation on your Mac. An on-device speech model turns it into text, with Apple's speech engine as a backup, and the audio and text never leave the Mac, so dictation works the same on a plane. abble's server keeps your account, your devices and your purchase, never your text or audio. It never reads text from your screen.
+abble keeps your dictation on your Mac. An on-device speech model turns it into text, with Apple's speech engine as a backup, and the audio and text never leave the Mac, so dictation works the same on a plane. abble has no accounts, and its server keeps your purchase, never your text or audio. It never reads text from your screen.
 
 Aqua's home page says Avalon ranks first of 14 dictation apps on Voice Arena. That's its own claim; I haven't tested it. If accuracy on hard names matters more to you than working offline, that's a fair reason to pick Aqua. For apps that do work with no connection, see [offline speech to text on a Mac](/blog/offline-speech-to-text).
 
@@ -63,7 +63,7 @@ Aqua's [pricing page](https://aquavoice.com/pricing) has four plans. Free gives 
 
 abble costs {price}, once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code in the notch. [abble's pricing page](/pricing) has the details. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
-Over a year, that's **$120 for Aqua Pro billed yearly against {price} once for abble**, or $144 against {price} if you pay Aqua monthly. Aqua has a free plan, where abble has none, and student pricing that brings Pro down to $3 a month billed yearly, which is still $36 a year.
+Over a year, that's **$120 for Aqua Pro billed yearly against {price} once for abble**, or $144 against {price} if you pay Aqua monthly. Aqua has a free plan, where abble has a free month, and student pricing that brings Pro down to $3 a month billed yearly, which is still $36 a year.
 
 ## An example
 
@@ -71,7 +71,7 @@ Say you dictate about 1,500 words a day, five days a week.
 
 On Aqua's free plan, the 2,000 words run out during your second day. Pro covers the words at $10 a month billed yearly, or $120 a year.
 
-abble has no free plan, so you pay {price}, once. That covers all the words, this year and next.
+abble is free for the first month, then you pay {price}, once. That covers all the words, this year and next.
 
 The gap pays for things Aqua does and abble doesn't: apps for Windows and phones, AI clean-up, and meeting notes. If you need those, the sums change.
 

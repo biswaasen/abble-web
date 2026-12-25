@@ -14,7 +14,7 @@ export default function Copy({ text, className, children }) {
 
   async function copy(e) {
     const code = e.currentTarget.querySelector('code');
-    track('Command Copied', { command: ['install', 'connect', 'unblock'].find((key) => SITE[key] === text) });
+    track('Command Copied', { command: ['install', 'connect', 'unblock'].find((key) => SITE[key] === text) ?? 'key' });
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);

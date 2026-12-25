@@ -83,7 +83,7 @@ Use voice mode when you're away from your desk, want to think out loud, and are 
 
 If you're wondering whether talking really saves time over typing, we looked at the research in [average typing speed vs speaking speed](/blog/average-typing-speed).
 
-For every way to talk to Claude Code, including answering its questions from the notch, read [how to talk to Claude Code with your voice](/blog/claude-code-voice). If you'd like to try abble's notch cards, you can [download it](/download). It's {price} once, with a 7 day money back guarantee.
+For every way to talk to Claude Code, including answering its questions from the notch, read [how to talk to Claude Code with your voice](/blog/claude-code-voice). If you'd like to try abble's notch cards, you can [download it](/download). It's free for a month, then {price} once, with a 7 day money back guarantee.
 
 ## Sources
 

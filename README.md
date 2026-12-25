@@ -33,7 +33,7 @@ src/components     home, blog, layout and ui pieces
 src/lib            content loading, prices, SEO and site details
 ```
 
-The download link and the price come from the abble Worker (`GET /price`); its address is in `src/lib/site.js`. The price, the launch price and its end date live in the database's `pricing` row, never in the code; pages show the launch price while it runs and drop it within 5 minutes of the end date. Contact and refund claims go to `SITE.email`.
+The download link and the price come from the abble Worker (`GET /price`); its address is in `src/lib/site.js`. The price lives in the database's `pricing` row, never in the code; pages pick a change up within 5 minutes. Contact and refund claims go to `SITE.email`.
 
 ## Writing a post
 
@@ -59,7 +59,7 @@ Clusters are listed in `src/lib/content.js`. Add a cover to `public/covers/blog/
 
 ## Tracking
 
-Mixpanel, in `src/lib/track.js`. It runs only where `NEXT_PUBLIC_MIXPANEL` (the project token) is set, which is production. Pages, clicks, scrolls and page exits are recorded on their own; the named events are Install Clicked, Command Copied, App Downloaded, Price Opened, Checkout Started, Purchase Completed, Film Sound On, Film Finished, Link Emailed and Support Emailed. Everything after `?` in an address is dropped except `ref` and `utm_`, so checkout details never reach it.
+Mixpanel, in `src/lib/track.js`. It runs only where `NEXT_PUBLIC_MIXPANEL` (the project token) is set, which is production. Pages, clicks, scrolls and page exits are recorded on their own; the named events are Install Clicked, Command Copied, App Downloaded, Checkout Started, Purchase Completed, Film Sound On, Film Finished, Link Emailed and Support Emailed. Everything after `?` in an address is dropped except `ref` and `utm_`, so checkout details never reach it.
 
 ## Deploy
 

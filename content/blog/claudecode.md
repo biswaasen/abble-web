@@ -100,7 +100,7 @@ Only `/voice` runs on Linux and Windows, so start there if that's your system, o
 
 Whichever you pick, say the goal first. Read the transcript before you press Enter, since file names and libraries are where any speech engine slips, and leave auto send off until you trust it. And read every command before you allow it.
 
-For the wider picture, see [voice coding in 2027](/blog/voice-coding). To try the notch cards, [download abble](/download). It's {price} once, with a 7 day money back guarantee.
+For the wider picture, see [voice coding in 2027](/blog/voice-coding). To try the notch cards, [download abble](/download). It's free for a month, then {price} once, with a 7 day money back guarantee.
 
 ## Sources
 

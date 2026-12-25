@@ -83,7 +83,7 @@ And don't report a dictation that contains anything private.
 
 abble is the Mac dictation app we make. You hold fn and talk, and the text lands in any app. abble turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so dictation works offline and the audio never leaves your Mac.
 
-Your vocabulary list and learned words stay on your Mac too. abble's server keeps your account, devices and purchase, never your text or audio.
+Your vocabulary list and learned words stay on your Mac too. abble has no accounts, and its server keeps your purchase, never your text or audio.
 
 abble is behind in places. Wispr Flow cleans up filler words and spoken corrections today, and abble's version is only planned. Wispr runs on Mac, Windows, iPhone and Android, while abble is Mac only and needs macOS 26 or later on Apple silicon.
 

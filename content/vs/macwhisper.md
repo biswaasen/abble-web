@@ -49,7 +49,7 @@ I kept it to one key and no models to pick on purpose: the fewer choices before 
 | | abble | MacWhisper |
 | --- | --- | --- |
 | Price | [{price} once](/pricing) | Free, or Pro at €64 paid once |
-| Free version | None; {price} once, with a 7 day money back guarantee | No time limit, fewer models and features |
+| Free version | First month free, then {price} once | No time limit, fewer models and features |
 | Built around | Live dictation with fn | Transcribing audio and video files |
 | Live dictation | Hold fn in any app | A shortcut you set, in the website version |
 | Meetings | No | Zoom, Teams, Slack and more, no bot, in beta |
@@ -83,7 +83,7 @@ With MacWhisper Pro, you'd record the interviews with its meeting recorder, dict
 
 ## Where MacWhisper is better
 
-You can start for nothing. MacWhisper's free version has no time limit, while abble has no free plan and costs {price} once, with a 7 day money back guarantee. If you need more, Pro is **€64 on [MacWhisper's website](https://www.macwhisper.com/)** with lifetime updates, and a personal licence has a [soft limit of three devices](https://docs.macwhisper.com/article/39-licensing). Students, journalists and nonprofits can also ask MacWhisper for 25% off.
+You can start for nothing. MacWhisper's free version has no time limit, while abble is free for a month and then costs {price} once, with a 7 day money back guarantee. If you need more, Pro is **€64 on [MacWhisper's website](https://www.macwhisper.com/)** with lifetime updates, and a personal licence has a [soft limit of three devices](https://docs.macwhisper.com/article/39-licensing). Students, journalists and nonprofits can also ask MacWhisper for 25% off.
 
 Files are the big one. Batch jobs, subtitles, YouTube links, watched folders, an editor with audio synced to the text, and exports from subtitles to Word. abble has none of this.
 
@@ -105,7 +105,7 @@ If most of your audio already exists as files, buy MacWhisper. It's the more com
 
 If most of your speaking happens live, at your desk, into Slack, a doc or Claude Code, try abble. If you do both, you could keep MacWhisper for the archive and use abble for the day.
 
-You can [download abble](/download) now. It's {price} once, with a 7 day money back guarantee. Superwhisper also handles files and dictation, so see [abble vs Superwhisper](/vs/superwhisper) too, or go back to [the full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+You can [download abble](/download) now. It's free for a month, then {price} once, with a 7 day money back guarantee. Superwhisper also handles files and dictation, so see [abble vs Superwhisper](/vs/superwhisper) too, or go back to [the full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

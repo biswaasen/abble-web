@@ -41,7 +41,7 @@ export default function Refund() {
             </p>
             <h2>Cancelling</h2>
             <p>
-              The free month needs no card, so it never turns into a charge.{' '}
+              The 7 free days need no card, so they never turn into a charge.{' '}
               abble is a one-time purchase, not a subscription, so there&rsquo;s nothing to cancel and you&rsquo;re never charged again.
             </p>
             <h2>Contact</h2>

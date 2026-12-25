@@ -103,7 +103,7 @@ If you need to run the Mac by voice, because typing hurts or for accessibility, 
 
 If you want Dragon itself, the closest you'll get on Apple hardware is Dragon Anywhere Mobile on an iPhone or iPad (US and Canada only). Otherwise it's Dragon Professional v16 on a Windows PC.
 
-If Apple's tool misbehaves, see our fixes for [Mac dictation that isn't working](/blog/mac-dictation-not-working). [Apple Dictation vs abble](/vs/apple-dictation) covers when the free tool is enough, and [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) is the full walkthrough. See [abble's pricing](/pricing), or [download abble](/download). It's free for a month, then {price} once, with a 7 day money back guarantee.
+If Apple's tool misbehaves, see our fixes for [Mac dictation that isn't working](/blog/mac-dictation-not-working). [Apple Dictation vs abble](/vs/apple-dictation) covers when the free tool is enough, and [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) is the full walkthrough. See [abble's pricing](/pricing), or [download abble](/download). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee.
 
 ## Sources
 

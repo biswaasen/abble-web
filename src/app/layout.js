@@ -3,7 +3,7 @@ import Nav from '@/components/layout/nav';
 import Footer from '@/components/layout/footer';
 import Track from '@/components/layout/track';
 import Get from '@/components/ui/get';
-import { pricing } from '@/lib/pricing';
+import { paid, pricing } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 import { JsonLd, siteJsonLd } from '@/lib/seo';
 import './globals.css';
@@ -31,7 +31,7 @@ export const viewport = { themeColor: '#fafafa' };
 export const revalidate = 600;
 
 export default async function RootLayout({ children }) {
-  const price = await pricing();
+  const prices = await pricing();
   return (
     <html lang="en">
       <head>
@@ -43,8 +43,8 @@ export default async function RootLayout({ children }) {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" />
       </head>
       <body>
-        <JsonLd data={siteJsonLd(price)} />
-        <Nav />
+        <JsonLd data={siteJsonLd(prices)} />
+        <Nav price={paid(prices.price, prices.deal)} />
         <main>{children}</main>
         <Footer />
         <Get />

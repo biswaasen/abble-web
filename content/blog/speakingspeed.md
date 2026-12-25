@@ -96,7 +96,7 @@ If you're timing a talk, plan around the audiobook pace of 140 to 180 words per 
 
 If you write a lot, the speech and typing studies point the same way: you can say words several times faster than you can type them. On a Mac, Apple's own Dictation is free. Our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac) walks through it, and [the best dictation software](/blog/best-dictation-software) compares the apps.
 
-abble is the one we make. Hold fn, talk, and the words land in whatever app you're in, transcribed on your Mac by an on-device speech model, with Apple's speech engine as a backup, so it works with no connection. It's Mac only, for macOS 26 or later on Apple silicon. You can [download it](/download). It's free for a month, then {price} once, with a 7 day money back guarantee. For the full typing side of the comparison, read [average typing speed vs speaking speed](/blog/average-typing-speed).
+abble is the one we make. Hold fn, talk, and the words land in whatever app you're in, transcribed on your Mac by an on-device speech model, with Apple's speech engine as a backup, so it works with no connection. It's Mac only, for macOS 26 or later on Apple silicon. You can [download it](/download). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. For the full typing side of the comparison, read [average typing speed vs speaking speed](/blog/average-typing-speed).
 
 ## Sources
 

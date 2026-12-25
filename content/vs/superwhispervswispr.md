@@ -92,7 +92,7 @@ abble is a dictation app for the Mac that lives in the MacBook's notch: hold fn,
 
 One more thing sets it apart. Claude Code's questions and permission prompts drop from the notch, and you answer with a click or your voice.
 
-Where it falls short: it's free only for the first month, it needs macOS 26 on Apple silicon, its AI editing is still planned, and it works in one language at a time. You can [download it](/download). It's free for a month, then {price} once, with a 7 day money back guarantee. Compare it in detail in [abble vs Superwhisper](/vs/superwhisper) and [abble vs Wispr Flow](/vs/wispr-flow), or see the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+Where it falls short: it's free only for the first 7 days, it needs macOS 26 on Apple silicon, its AI editing is still planned, and it works in one language at a time. You can [download it](/download). No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. Compare it in detail in [abble vs Superwhisper](/vs/superwhisper) and [abble vs Wispr Flow](/vs/wispr-flow), or see the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
 
 ## Sources
 

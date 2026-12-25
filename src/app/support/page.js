@@ -5,7 +5,7 @@ import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'Support',
-  description: `Need help with abble? Email ${SITE.email} and tell us what happened, or connect the Claude app, Grok Build (was Cursor) and Codex to your notch.`,
+  description: `Need help with abble? Email ${SITE.email} and tell us what happened, or see which agents abble connects to your notch.`,
   path: '/support',
 });
 
@@ -28,9 +28,9 @@ export default function Support() {
       <section className="block" id="agents">
         <div className="narrow">
           <h2 className="sh sh-s">connect your <em>agents</em>.</h2>
-          <p className="ss">the install command does it for you. already have abble, or a new agent? paste this in terminal.</p>
+          <p className="ss">abble does it for you, for every agent it finds on your mac. to do it again, paste this in terminal.</p>
           <Command text={SITE.connect} className="one" />
-          <p className="note">claude code, the claude app, codex and grok build (was cursor).<br />then tell your agent: ping me on abble.</p>
+          <p className="note">claude code, the claude app, codex, grok build (was cursor), copilot, gemini, antigravity, windsurf, devin, opencode, amp, kiro, droid, cline, qwen and zed.<br />then tell your agent: ping me on abble.</p>
         </div>
       </section>
     </div>

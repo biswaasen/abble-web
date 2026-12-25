@@ -50,7 +50,7 @@ export default function Install() {
           <div className="setup-text">
             <b>3</b>
             <h2>press return</h2>
-            <p>abble goes into applications, connects your agents and opens in your notch. the first month is free, with nothing to sign in to.</p>
+            <p>abble goes into applications, connects your agents and opens in your notch. no account needed: use it free for 7 days, or buy it now.</p>
           </div>
           <Done />
         </li>

@@ -23,9 +23,14 @@ export default function Privacy() {
             <ul>
               <li>
                 <strong>Dictation stays on your Mac.</strong> When you dictate, abble turns your voice into text on your Mac with an on-device
-                speech model, or with Apple&rsquo;s on-device speech engine as a backup. It listens only while you hold fn.
+                speech model, or with Apple&rsquo;s on-device speech engine as a backup. It listens only while you hold fn, or while you record a meeting.
                 The sound is deleted once it&rsquo;s text. The audio and the text are not sent to us or anyone else,
                 so dictation works offline too.
+              </li>
+              <li>
+                <strong>Meetings stay on your Mac too.</strong> A meeting is recorded only when you press start, until you press stop. abble records your
+                microphone and your Mac&rsquo;s sound, so it has everyone&rsquo;s voice, and writes the words down on your Mac. The sound and the text
+                stay in a folder on your Mac until you delete them. Tell the others before you record.
               </li>
               <li>
                 <strong>Your words, not your screen.</strong> The names abble learns when you fix them stay on your Mac. abble never
@@ -43,6 +48,7 @@ export default function Privacy() {
               <li>
                 <strong>Your agents.</strong> What Claude Code and your other agents ask reaches abble through a local connection on your Mac.
                 abble gives your answer back to the agent that asked, and sends nothing anywhere else.
+                To connect them, abble adds itself to each agent&rsquo;s own settings on your Mac. You can disconnect any of them in abble.
               </li>
               <li>We never sell your data, and we never use your voice or text to train models.</li>
             </ul>

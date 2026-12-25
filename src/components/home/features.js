@@ -53,7 +53,7 @@ const ROWS = [
   {
     id: 'pile',
     title: <>many agents,<br />one at a time.</>,
-    more: <>claude code, grok build (was cursor), codex. they wait their turn in the notch. <Link href="/support#agents">connect yours ›</Link></>,
+    more: <>claude code, grok build (was cursor), codex, copilot, gemini and more. they wait their turn in the notch. <Link href="/support#agents">connect yours ›</Link></>,
     say: (
       <>
         <p className="fr-them">Grok Build: which database?</p>

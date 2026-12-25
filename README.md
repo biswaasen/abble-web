@@ -33,7 +33,7 @@ src/components     home, blog, layout and ui pieces
 src/lib            content loading, prices, SEO and site details
 ```
 
-The download link and the price come from the abble Worker (`GET /price`); its address is in `src/lib/site.js`. The price lives in the database's `pricing` row, never in the code; pages pick a change up within 5 minutes. Contact and refund claims go to `SITE.email`.
+The download link and the price come from the abble Worker (`GET /price`); its address is in `src/lib/site.js`. The price, the offer and its end date live in the database's `pricing` row, never in the code; pages show the offer while it runs and drop it within 5 minutes of the end date. Contact and refund claims go to `SITE.email`.
 
 ## Writing a post
 

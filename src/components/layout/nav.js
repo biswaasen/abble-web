@@ -12,7 +12,7 @@ const LINKS = [
   ['/blog', 'blog'],
 ];
 
-export default function Nav() {
+export default function Nav({ price }) {
   const path = usePathname();
   const top = useRef(null);
   const [open, setOpen] = useState(false);
@@ -42,7 +42,7 @@ export default function Nav() {
           <button type="button" className="pill-menu" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
             <span className="pill-icon" aria-hidden="true"><i /><i /></span>menu
           </button>
-          <a href="/download" className="pill-buy" onClick={close}>try it for free</a>
+          <a href="/buy" className="pill-buy" onClick={close}>buy · {price}</a>
         </div>
         <div className="bar-r">
           <Link href="/#claude-code" onClick={close}>agents</Link>

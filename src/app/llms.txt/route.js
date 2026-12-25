@@ -1,12 +1,12 @@
 import { CLUSTERS, getAll, pathOf } from '@/lib/content';
-import { month, pricing, reach } from '@/lib/pricing';
+import { TRIAL, once, pricing, reach } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 
 export const dynamic = 'force-static';
 export const revalidate = 300;
 
 export async function GET() {
-  const price = await pricing();
+  const { price, deal } = await pricing();
   const posts = [...(await getAll('blog')), ...(await getAll('vs'))];
   const line = (p) => `- [${p.title}](${SITE.url}${pathOf(p)}): ${p.description}`;
   const groups = Object.entries(CLUSTERS)
@@ -28,17 +28,17 @@ Key facts:
 - Hold fn to dictate into any app. Dictation runs on the Mac with an on-device speech model, with Apple's speech engine as a backup, so it works offline. The audio and text never leave the Mac.
 - One hold of fn can last up to 10 minutes. It hears the Mac's microphone only.
 - Fix a misheard name in the text box, and abble learns the spelling. What it learns stays on the Mac.
-- Price: ${month(price)}, yours forever with all 1.x updates. Not a subscription. 7 day money back guarantee. Prices are in US dollars.
+- Price: ${once(price, deal)}, yours forever with all 1.x updates. Not a subscription. 7 day money back guarantee. Prices are in US dollars.
 - Refund on X: buy abble and post about it on X. When the post reaches ${reach()} views, email its link to ${SITE.email} from the email you paid with, and what you paid is refunded, usually within a day. One per person.
 - No account and no sign in. abble's server keeps purchases, never your text or audio.
-- Available now: download it and use it free for a month, with no card. Then buy it once on abble.si and paste the license key from the email into abble. One key works on 5 Macs.
+- Available now: download it. ${TRIAL} Buy it once on abble.si and paste the license key from the email into abble. One key works on 5 Macs.
 - Planned, not built yet: AI clean-up of dictation, email in the notch.
 - Contact: ${SITE.email}
 
 ## Pages
 
 - [Home](${SITE.url}/): what abble does
-- [Pricing](${SITE.url}/pricing): ${month(price)}, and how it compares with other apps
+- [Pricing](${SITE.url}/pricing): ${once(price, deal)}, and how it compares with other apps
 - [Teams](${SITE.url}/teams): abble for teams, and how to book a call
 - [Download](${SITE.download}): the app, for ${SITE.requirements}. Or install it from Terminal: \`${SITE.install}\`
 - [Support](${SITE.url}/support): who to email, and how to connect other agents

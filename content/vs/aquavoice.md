@@ -37,7 +37,7 @@ Both paste into whatever app you're in.
 | | abble | Aqua Voice |
 | --- | --- | --- |
 | Price | [{price} once](/pricing) | Pro at $10 a month billed yearly, $12 monthly |
-| Free plan | First month free, then {price} once | 2,000 words and your first 3 meetings |
+| Free plan | 7 days free, or {price} once | 2,000 words and your first 3 meetings |
 | Platforms | Mac only | Mac, Windows, iPhone, Android |
 | Mac needed | macOS 26 on Apple silicon | macOS 12.4 or later, Intel too |
 | Speech engine | An on-device speech model on your Mac, with Apple's engine as a backup | Aqua's Avalon model, in the cloud |
@@ -63,7 +63,7 @@ Aqua's [pricing page](https://aquavoice.com/pricing) has four plans. Free gives 
 
 abble costs {price}, once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code in the notch. [abble's pricing page](/pricing) has the details. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
-Over a year, that's **$120 for Aqua Pro billed yearly against {price} once for abble**, or $144 against {price} if you pay Aqua monthly. Aqua has a free plan, where abble has a free month, and student pricing that brings Pro down to $3 a month billed yearly, which is still $36 a year.
+Over a year, that's **$120 for Aqua Pro billed yearly against {price} once for abble**, or $144 against {price} if you pay Aqua monthly. Aqua has a free plan, where abble has 7 free days, and student pricing that brings Pro down to $3 a month billed yearly, which is still $36 a year.
 
 ## An example
 
@@ -71,7 +71,7 @@ Say you dictate about 1,500 words a day, five days a week.
 
 On Aqua's free plan, the 2,000 words run out during your second day. Pro covers the words at $10 a month billed yearly, or $120 a year.
 
-abble is free for the first month, then you pay {price}, once. That covers all the words, this year and next.
+abble is free for the first 7 days, and costs {price}, once. That covers all the words, this year and next.
 
 The gap pays for things Aqua does and abble doesn't: apps for Windows and phones, AI clean-up, and meeting notes. If you need those, the sums change.
 

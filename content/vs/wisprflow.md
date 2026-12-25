@@ -11,7 +11,7 @@ faqs:
   - q: "Is there a Wispr Flow alternative that works offline?"
     a: "Yes. abble turns your speech into text on the Mac, so dictation works with no connection, and your audio never leaves the Mac. Wispr Flow's own help centre says transcription needs an internet connection."
   - q: "Is abble cheaper than Wispr Flow?"
-    a: "Yes, against Pro. abble costs {price} once, with no subscription and a 7 day money back guarantee. Wispr Flow Pro is $15 a month, or $12 a month billed yearly, on its pricing page as of 11 December 2026. Wispr also has a free plan, and abble has a free month."
+    a: "Yes, against Pro. abble costs {price} once, with no subscription and a 7 day money back guarantee. Wispr Flow Pro is $15 a month, or $12 a month billed yearly, on its pricing page as of 11 December 2026. Wispr also has a free plan, and abble has 7 free days."
   - q: "Does abble work on Windows, iPhone or Android?"
     a: "No. abble is a Mac app and needs macOS 26 on Apple silicon. Wispr Flow runs on Mac, Windows, iPhone and Android, so it's the better choice if you dictate on several devices."
   - q: "Does abble remove filler words like Wispr Flow does?"
@@ -29,7 +29,7 @@ We make abble, and we wrote this page, so read it as a rival's view. If you're w
 | | abble | Wispr Flow |
 | --- | --- | --- |
 | Price | [{price} once](/pricing) | Free, or Pro at $15 a month ($12 a month billed yearly) |
-| Free plan | First month free, then {price} once | A weekly word allowance (the number isn't published) and Notetaker with a weekly meeting limit |
+| Free plan | 7 days free, or {price} once | A weekly word allowance (the number isn't published) and Notetaker with a weekly meeting limit |
 | How you dictate | Hold fn, talk, let go | Hold Fn, talk, let go (the Mac default), or Fn and Space to go hands free |
 | Where speech becomes text | On your Mac, with an on-device speech model and Apple's engine as a backup | In Wispr's cloud |
 | Works offline | Yes | No, transcription needs a connection |
@@ -44,13 +44,13 @@ We make abble, and we wrote this page, so read it as a rival's view. If you're w
 
 Both apps do the same basic job. You hold a key, speak, and let go, and the words are typed into whatever text field you're in, in Slack, Gmail, Notion, a code editor or a terminal. On a Mac, both use the fn key by default.
 
-Both learn names and jargon. Wispr calls it a dictionary. abble learns a name when you fix it after it's typed. Only Wispr Flow has a free plan. abble gives you a free month, and a 7 day money back guarantee after you buy.
+Both learn names and jargon. Wispr calls it a dictionary. abble learns a name when you fix it after it's typed. Only Wispr Flow has a free plan. abble gives you 7 free days, and a 7 day money back guarantee after you buy.
 
 ## Price
 
 Wispr Flow lists four plans on its [pricing page](https://wisprflow.ai/pricing): Free, Pro at $15 a month ($144 a year), Growth for teams at $23 to $33 a seat, and Enterprise at a custom price. Students get 50% off Pro.
 
-abble costs {price}, once. It's a one-time purchase with no subscription, and it's yours to keep, with every 1.x update and Claude Code in the notch. The first month is free, and there's a 7 day money back guarantee after you buy. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
+abble costs {price}, once. It's a one-time purchase with no subscription, and it's yours to keep, with every 1.x update and Claude Code in the notch. The first 7 days are free, and there's a 7 day money back guarantee after you buy. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
 
 A worked example makes the gap concrete. Say you dictate every working day and pay Wispr yearly. That's $144 a year for Wispr Flow Pro, so after three years you've spent $432. abble costs {price} once, however long you use it. A student paying half price for Wispr Pro still pays $72 a year, more than seven times what abble costs in total. Our [Wispr Flow pricing breakdown](/blog/wispr-flow-pricing) covers every Wispr plan, its free limit and its India price.
 
@@ -84,7 +84,7 @@ Pick Wispr Flow if you dictate on Windows or your phone, want AI editing right n
 
 Pick abble if you're on a recent Apple silicon Mac, want dictation that works offline, use Claude Code, or don't want to pay $15 a month to type with your voice.
 
-You can [download abble](/download) now. It's free for a month, then {price} once, with a 7 day money back guarantee. And if neither app fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more options.
+You can [download abble](/download) now. No account needed: use it free for 7 days, or buy it now for {price}, with a 7 day money back guarantee. And if neither app fits, our [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) has more options.
 
 ## Sources
 

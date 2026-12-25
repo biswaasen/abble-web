@@ -177,11 +177,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .plan .gbtn.white { margin-top: 10px; }
 .plan-needs { margin-top: 14px; font-size: 14px; color: var(--muted); text-align: center; }
 .needs { font-size: 14px; line-height: 1.4; color: var(--muted); }
+.plan-refund { display: block; margin-top: 18px; font-size: 15px; font-weight: 500; color: var(--blue); text-align: center; text-wrap: balance; }
+.plan-refund:hover { text-decoration: underline; text-underline-offset: 3px; }
 .price { display: flex; align-items: baseline; gap: 12px; font-variant-numeric: lining-nums tabular-nums; }
+.price s { font-size: 0.42em; font-weight: 500; color: var(--muted-2); text-decoration-thickness: 0.08em; }
 .price b { font-weight: 700; letter-spacing: -0.04em; }
 .plan .price { font-size: 64px; line-height: 1; }
 .plan .price > span:last-child { font-size: 0.3em; font-weight: 600; letter-spacing: -0.01em; color: var(--muted); }
 .plan .gbtn { justify-content: center; margin-top: 28px; }
+.plan-tag { align-self: flex-start; margin-bottom: 18px; padding: 4px 12px; border-radius: 999px; background: rgba(10, 110, 240, 0.09); font-size: 13.5px; font-weight: 600; color: var(--blue); }
 
 .faq { display: grid; gap: 10px; }
 .faq details { padding: 0 28px; border-radius: 16px; background: #fff; box-shadow: var(--soft); transition: box-shadow 0.3s var(--ease); }
@@ -245,6 +249,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .vs b { font-weight: 700; font-variant-numeric: lining-nums tabular-nums; }
 .vs-price b { font-size: clamp(32px, 4.3vw, 42px); line-height: 1; letter-spacing: -0.035em; color: var(--muted-2); }
 .vs-price .us b { color: var(--blue); }
+.vs-price s { margin-left: 9px; font-size: 18px; color: var(--muted-2); }
 .vs small { display: block; margin-top: 8px; font-size: 15px; font-weight: 400; color: var(--muted); }
 .vs-year b { font-size: 18px; }
 .vs-bar { display: block; width: var(--share); min-width: 8px; height: 8px; margin-top: 10px; border-radius: 999px; background: #d2d2d7; }
@@ -460,6 +465,7 @@ body:has(.home) .foot { background: #fafafa; }
   .vs tbody tr > th { grid-column: 1 / -1; font-size: 13.5px; }
   .vs td { vertical-align: top; }
   .vs-price b { font-size: 27px; }
+  .vs-price s { display: block; margin: 5px 0 0; font-size: 15px; }
   .vs small { margin-top: 5px; font-size: 13.5px; }
   .vs-year b { font-size: 16px; }
   .gbtn { padding: 13px 24px; font-size: 17px; }

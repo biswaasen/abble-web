@@ -29,7 +29,7 @@ export default async function Terms() {
             <h2>Buying abble</h2>
             <ul>
               <li>
-                <strong>A free month.</strong> abble is free for a month from the first time you open it, with no card and no account. After
+                <strong>7 free days.</strong> abble is free for 7 days from the first time you open it, with no card and no account. After
                 that it needs a license key.
               </li>
               <li>

@@ -36,7 +36,7 @@ export default async function Rivals() {
             <th scope="row">price</th>
             <td className="us">
               <b>{now}</b>{deal && <s><span className="sr">regular </span>{price}</s>}
-              <small>once{deal && ', christmas offer'}</small>
+              <small>once{deal && ', launch offer'}</small>
             </td>
             {RIVALS.map((r) => <td key={r.name}><b>{r.month}</b><small>a month</small></td>)}
           </tr>

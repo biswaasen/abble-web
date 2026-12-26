@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import AppleMark from '@/components/ui/applemark';
 import Scene from '@/components/ui/scene';
 import { paid, pricing } from '@/lib/pricing';
@@ -19,12 +18,12 @@ export default async function Buy({ title: Title = 'h2' }) {
             <ul>
               <li>everything, for 7 days</li>
               <li>no account, no card</li>
-              <li>claude installs it for you</li>
+              <li>one line installs it</li>
             </ul>
             <a className="gbtn" href="/#install"><AppleMark size={18} />install free</a>
           </div>
           <div className="deal blue">
-            <h2>keep it{deal && <span>christmas price, ends {deal.short}</span>}</h2>
+            <h2>keep it{deal && <span>launch offer, ends {deal.short}</span>}</h2>
             <p className="deal-price">{now}{deal && <s><span className="sr">instead of </span>{price}</s>}</p>
             <ul>
               <li>one payment, all 1.x updates</li>
@@ -34,7 +33,7 @@ export default async function Buy({ title: Title = 'h2' }) {
             <a className="gbtn" href="/buy">buy abble · {now}<span className="go" aria-hidden="true">→</span></a>
           </div>
           <p className="deal-note">
-            <Link href="/free">🎁&nbsp; or get it free: write a post about abble on x ›</Link>
+            <b>🎉&nbsp; lifetime, no signups</b>
             <span>{SITE.needs}</span>
           </p>
         </div>

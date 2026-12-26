@@ -48,7 +48,7 @@ export default function Nav() {
         </Link>
       </header>
       <div className={open ? 'drop open' : 'drop'} id="install" ref={panel} tabIndex={-1} inert={!open} role="region" aria-label="install abble">
-        <Install close={close} />
+        <Install />
       </div>
     </>
   );

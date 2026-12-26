@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import Head from '@/components/ui/head';
 import { reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
@@ -15,7 +14,7 @@ export default function Refund() {
     <div className="page">
       <Head>
       <h1 className="sh">refunds, <em>simply</em>.</h1>
-      <p className="ss">last updated 26 december 2026.</p>
+      <p className="ss">last updated 27 december 2026.</p>
       </Head>
       <section className="simple">
         <div className="narrow">
@@ -38,13 +37,6 @@ export default function Refund() {
               Post about abble on X. When the post reaches {reach()} views, email its link to{' '}
               <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('my abble post')}`}>{SITE.email}</a> from the email you paid
               with. We refund what you paid, and abble stays yours. One per person.
-            </p>
-            <h2 id="free">A free key for a post on X</h2>
-            <p>
-              Haven&rsquo;t bought abble? Write your own post about it on X, with paid partnership turned on. Paste the link to your post on{' '}
-              <Link href="/free">abble.si/free</Link>, and you get a code that takes the whole price off one
-              license key. Say what you really think: it doesn&rsquo;t have to be praise. One per person, until
-              30 December 2026, 11:59 pm India time.
             </p>
             <h2>Cancelling</h2>
             <p>

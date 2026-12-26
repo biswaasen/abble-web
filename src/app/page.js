@@ -59,7 +59,7 @@ const faqs = (price, deal) => [
   },
   {
     q: 'How do I get abble?',
-    a: `Click install, copy the prompt and paste it to Claude Code: it installs abble for you. You can also paste one line in Terminal yourself. ${TRIAL} When you buy, your key comes by email. Paste it into abble.`,
+    a: `Click install, copy the line and paste it in Terminal. Or copy the prompt for Claude Code, and it installs abble for you. ${TRIAL} When you buy, your key comes by email. Paste it into abble.`,
     link: ['/#install', 'install abble'],
   },
 ];

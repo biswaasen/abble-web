@@ -29,11 +29,6 @@ const faqs = (price, deal) => [
     link: ['/refund', 'refund policy'],
   },
   {
-    q: 'Can I get abble for free?',
-    a: 'Yes. Write your own post about abble on X, paste its link on the free page and you get a code for a free license key. One per person, until 30 December 2026.',
-    link: ['/free', 'get abble free'],
-  },
-  {
     q: 'Does abble need the cloud?',
     a: "No. Dictation runs on your Mac with an on-device speech model, and Apple's speech engine as a backup, so it works offline. abble has no accounts. Its server keeps your purchase, never your text or audio.",
   },

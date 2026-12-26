@@ -58,7 +58,7 @@ export default async function Teams() {
         <a className="gbtn" href={CALL}>book a call</a>
         <Link className="gbtn white" href="/pricing">see pricing</Link>
       </div>
-      <p className="head-note">{now} a person, once{deal && `, christmas offer till ${deal.short}`}. no account needed. 7 day money back guarantee.</p>
+      <p className="head-note">{now} a person, once{deal && `, launch offer till ${deal.short}`}. no account needed. 7 day money back guarantee.</p>
       </Head>
 
       <section className="block">

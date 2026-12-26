@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import Head from '@/components/ui/head';
 import { reach } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
@@ -14,7 +15,7 @@ export default function Refund() {
     <div className="page">
       <Head>
       <h1 className="sh">refunds, <em>simply</em>.</h1>
-      <p className="ss">last updated 25 december 2026.</p>
+      <p className="ss">last updated 26 december 2026.</p>
       </Head>
       <section className="simple">
         <div className="narrow">
@@ -40,9 +41,10 @@ export default function Refund() {
             </p>
             <h2 id="free">A free key for a post on X</h2>
             <p>
-              Haven&rsquo;t bought abble? Post about it on X, say in the post that you get a free key for it, and email the link to{' '}
-              <a href={SITE.claim}>{SITE.email}</a>. We send you a license key, usually within a day. Say what you really think: it
-              doesn&rsquo;t have to be praise. One per person.
+              Haven&rsquo;t bought abble? Write your own post about it on X from <Link href="/free">abble.si/free</Link>, with the code we give
+              you, and turn on paid partnership. Paste the link to your post there, and you get a code that takes the whole price off one
+              license key. Say what you really think: it doesn&rsquo;t have to be praise. There are 25 codes. One per person, and each works
+              once, until 30 December 2026, 11:59 pm India time.
             </p>
             <h2>Cancelling</h2>
             <p>

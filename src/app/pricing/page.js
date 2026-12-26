@@ -30,8 +30,8 @@ const faqs = (price, deal) => [
   },
   {
     q: 'Can I get abble for free?',
-    a: `Yes. Post about abble on X, say in the post that you get a free key for it, and email the link to ${SITE.email}. You get a license key, usually within a day. One per person.`,
-    link: ['/#free', 'post now'],
+    a: 'Yes, while they last. Write your own post about abble on X, paste its link on the free page and you get a code for a free license key. There are 25, one per person, until 30 December 2026.',
+    link: ['/free', 'get abble free'],
   },
   {
     q: 'Does abble need the cloud?',

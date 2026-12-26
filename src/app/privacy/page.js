@@ -13,7 +13,7 @@ export default function Privacy() {
     <div className="page">
       <Head>
       <h1 className="sh">your voice is <em>yours</em>.</h1>
-      <p className="ss">last updated 25 december 2026.</p>
+      <p className="ss">last updated 26 december 2026.</p>
       </Head>
       <section className="simple">
         <div className="narrow">
@@ -58,6 +58,11 @@ export default function Privacy() {
                 We use Mixpanel to see which pages people open, what they click and how far they scroll, with their browser, rough
                 location and the site they came from. It keeps a random number in your browser to tell visits apart, not your name or email.
                 It is off if your browser sends Do Not Track. This is only on the website, never in the app.
+              </li>
+              <li>
+                If you ask for a free key on abble.si/free, we keep your X handle, the link to your post, the code we gave you and the time,
+                so each person gets one. A cookie remembers you on that page. We turn your internet address into a scrambled number to limit
+                tries, and stop using it after an hour.
               </li>
               <li>We count downloads of abble with the country they come from, and nothing else: no name, email or address.</li>
             </ul>

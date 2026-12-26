@@ -34,7 +34,7 @@ export default async function Buy({ title: Title = 'h2' }) {
             <a className="gbtn" href="/buy">buy abble · {now}<span className="go" aria-hidden="true">→</span></a>
           </div>
           <p className="deal-note">
-            <Link href="/#free">🎁&nbsp; or get it free: post about abble on x, send me the post ›</Link>
+            <Link href="/free">🎁&nbsp; or get it free: write a post about abble on x ›</Link>
             <span>{SITE.needs}</span>
           </p>
         </div>

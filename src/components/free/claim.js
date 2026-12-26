@@ -71,7 +71,6 @@ export default function Claim() {
     const { fresh, ...next } = await call({ link, paid });
     if (fresh) track('Free Key Given');
     if (next.state) setSeat(next);
-    else if (next.error === 'gone') setSeat({ ...seat, state: 'gone', left: 0 });
     else setError(next.error);
     sending.current = false;
     setBusy(false);
@@ -79,7 +78,6 @@ export default function Claim() {
 
   return (
     <>
-      <p className="left" aria-live="polite">{seat ? `${seat.left} of ${seat.total || 25} left` : '\u00a0'}</p>
       <div className="hill">
         <Scene name="mac" eager />
         <div className={open ? 'deals' : 'deals one'}>
@@ -113,7 +111,7 @@ export default function Claim() {
               <p>if that’s wrong, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
             </div>
           )}
-          <p className="fine">one per person. works once. use it by 30 dec, 11:59&nbsp;pm india&nbsp;time. needs {SITE.needs.toLowerCase()}.</p>
+          <p className="fine">one per person. use it by 30 dec, 11:59&nbsp;pm india&nbsp;time. needs {SITE.needs.toLowerCase()}.</p>
         </div>
       </div>
     </>

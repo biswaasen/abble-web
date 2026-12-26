@@ -29,7 +29,7 @@ Key facts:
 - One hold of fn can last up to 10 minutes. It hears the Mac's microphone only.
 - Fix a misheard name in the text box, and abble learns the spelling. What it learns stays on the Mac.
 - Price: ${once(price, deal)}, yours forever with all 1.x updates. Not a subscription. 7 day money back guarantee. Prices are in US dollars.
-- Free key: write your own post about abble on X and paste its link on ${SITE.url}/free to get a code for a free license key. 25 in all, one per person, until 30 December 2026.
+- Free key: write your own post about abble on X and paste its link on ${SITE.url}/free to get a code for a free license key. One per person, until 30 December 2026.
 - Refund on X: buy abble and post about it on X. When the post reaches ${reach()} views, email its link to ${SITE.email} from the email you paid with, and what you paid is refunded, usually within a day. One per person.
 - No account and no sign in. abble's server keeps purchases, never your text or audio.
 - Available now: download it. ${TRIAL} Buy it once on abble.si and paste the license key from the email into abble. One key works on 5 Macs.

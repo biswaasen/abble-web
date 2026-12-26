@@ -43,8 +43,8 @@ export default function Refund() {
             <p>
               Haven&rsquo;t bought abble? Write your own post about it on X from <Link href="/free">abble.si/free</Link>, with the code we give
               you, and turn on paid partnership. Paste the link to your post there, and you get a code that takes the whole price off one
-              license key. Say what you really think: it doesn&rsquo;t have to be praise. There are 25 codes. One per person, and each works
-              once, until 30 December 2026, 11:59 pm India time.
+              license key. Say what you really think: it doesn&rsquo;t have to be praise. One per person, until
+              30 December 2026, 11:59 pm India time.
             </p>
             <h2>Cancelling</h2>
             <p>

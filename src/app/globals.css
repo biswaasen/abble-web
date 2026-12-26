@@ -509,7 +509,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .deal-note a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .deal-note span { color: #a1a1a6; }
 
-.left { margin-top: 26px; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .claim .deals { grid-template-columns: 1fr 1fr; }
 .claim .deals.one { grid-template-columns: minmax(0, 1fr); width: min(560px, 100%); }
 .claim .deal { gap: 16px; }

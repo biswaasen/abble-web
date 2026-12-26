@@ -30,7 +30,7 @@ const faqs = (price, deal) => [
   },
   {
     q: 'Can I get abble for free?',
-    a: 'Yes, while they last. Write your own post about abble on X, paste its link on the free page and you get a code for a free license key. There are 25, one per person, until 30 December 2026.',
+    a: 'Yes. Write your own post about abble on X, paste its link on the free page and you get a code for a free license key. One per person, until 30 December 2026.',
     link: ['/free', 'get abble free'],
   },
   {

@@ -50,7 +50,6 @@ export function siteJsonLd({ price, deal }) {
           name: 'abble, one-time purchase',
           price: (deal?.price ?? price).replace(/[^\d.]/g, ''),
           priceCurrency: 'USD',
-          ...(deal && { priceValidUntil: deal.ends }),
         },
       },
     ],

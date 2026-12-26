@@ -23,7 +23,7 @@ export default async function Buy({ title: Title = 'h2' }) {
             <a className="gbtn" href="/#install"><AppleMark size={18} />install free</a>
           </div>
           <div className="deal blue">
-            <h2>keep it{deal && <span>launch offer, ends {deal.short}</span>}</h2>
+            <h2>keep it{deal && <span>launch offer</span>}</h2>
             <p className="deal-price">{now}{deal && <s><span className="sr">instead of </span>{price}</s>}</p>
             <ul>
               <li>one payment, all 1.x updates</li>

@@ -41,8 +41,8 @@ export default function Refund() {
             </p>
             <h2 id="free">A free key for a post on X</h2>
             <p>
-              Haven&rsquo;t bought abble? Write your own post about it on X from <Link href="/free">abble.si/free</Link>, with the code we give
-              you, and turn on paid partnership. Paste the link to your post there, and you get a code that takes the whole price off one
+              Haven&rsquo;t bought abble? Write your own post about it on X, with paid partnership turned on. Paste the link to your post on{' '}
+              <Link href="/free">abble.si/free</Link>, and you get a code that takes the whole price off one
               license key. Say what you really think: it doesn&rsquo;t have to be praise. One per person, until
               30 December 2026, 11:59 pm India time.
             </p>

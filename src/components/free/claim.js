@@ -1,31 +1,25 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Follow from '@/components/free/follow';
 import Given from '@/components/free/given';
 import AppleMark from '@/components/ui/applemark';
 import Scene from '@/components/ui/scene';
 import { SITE } from '@/lib/site';
 import { track } from '@/lib/track';
 
-const compose = (tag) =>
-  `https://x.com/intent/post?text=${encodeURIComponent(`\n\ni'm getting a free key for this post. my code: ${tag}  https://abble.si/?utm_source=x&utm_medium=freekey`)}`;
-
-const line = (tag) => `my code: ${tag}`;
+const compose = `https://x.com/intent/post?text=${encodeURIComponent("\n\ni'm getting a free abble key for this post. https://abble.si/?utm_source=x&utm_medium=freekey")}`;
 
 const SAY = {
-  link: () => 'that isn’t a link to a post. open your post on x, copy its link and paste it here.',
-  missing: () => 'i can’t find that post. check that it’s public and not deleted.',
-  tag: (tag) => `your code isn’t in that post. it needs this line: ${line(tag)}`,
-  long: (tag) => `x cuts long posts, so i can’t see all of it. put “free key” and “${line(tag)}” near the top, then paste the link again.`,
-  free: () => 'say in the post that it’s for a free key.',
-  abble: () => 'write the word abble in your post.',
-  words: () => 'add a few words of your own about abble. 20 letters or more.',
-  claimed: () => 'that post or x account already got a key. it’s one per person.',
-  paid: () => 'turn on paid partnership on your post, then tick the box.',
-  many: () => 'that’s a lot of tries. try again in an hour.',
-  x: () => 'x isn’t answering, try again in a minute',
-  cookie: () => 'i lost track of you. turn on cookies, then load this page again.',
-  failed: () => 'something went wrong. try again in a minute.',
+  link: 'that isn’t a link to a post. open your post on x, copy its link and paste it here.',
+  missing: 'i can’t find that post. check that it’s public and not deleted.',
+  abble: 'that post doesn’t mention abble. add the word and try again.',
+  long: 'x cuts long posts, so i can’t see all of it. put the word abble near the top, then try again.',
+  claimed: 'that post or x account already got a key. it’s one per person.',
+  many: 'that’s a lot of tries. try again in an hour.',
+  x: 'x isn’t answering, try again in a minute',
+  cookie: 'i lost track of you. turn on cookies, then load this page again.',
+  failed: 'something went wrong. try again in a minute.',
 };
 
 async function call(body) {
@@ -39,81 +33,103 @@ async function call(body) {
 
 export default function Claim() {
   const [seat, setSeat] = useState(null);
+  const [step, setStep] = useState('post');
   const [link, setLink] = useState('');
-  const [paid, setPaid] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(null);
   const sending = useRef(false);
 
-  const open = !seat || seat.state === 'open';
-
   useEffect(() => {
-    if (!open) return;
-    const look = async () => {
-      if (document.hidden || sending.current) return;
-      const next = await call();
-      if (sending.current) return;
-      if (next.state) setSeat(next);
-      else setError((now) => now ?? next.error);
-    };
-    look();
-    const timer = setInterval(look, 30000);
-    return () => clearInterval(timer);
-  }, [open]);
+    call().then((next) => {
+      if (!next.state) return setError(next.error);
+      setSeat(next);
+      if (next.state === 'given') setStep(localStorage.getItem('followed') ? 'given' : 'follow');
+      else if (next.state !== 'open') setStep(next.state);
+    });
+  }, []);
 
-  const submit = async (e) => {
-    e.preventDefault();
-    if (sending.current) return;
+  const send = async (text) => {
+    if (sending.current || !text.trim()) return;
     sending.current = true;
     setBusy(true);
     setError(null);
     track('Free Key Asked');
-    const { fresh, ...next } = await call({ link, paid });
+    const { fresh, ...next } = await call({ link: text });
     if (fresh) track('Free Key Given');
-    if (next.state) setSeat(next);
-    else setError(next.error);
+    if (next.state) {
+      setSeat(next);
+      if (next.state !== 'open') setStep(next.state === 'given' ? 'follow' : next.state);
+    } else {
+      setError(next.error);
+    }
     sending.current = false;
     setBusy(false);
   };
 
+  useEffect(() => {
+    if (step !== 'paste') return;
+    const paste = (e) => {
+      const text = e.clipboardData?.getData('text').trim();
+      if (!text) return;
+      e.preventDefault();
+      setLink(text);
+      send(text);
+    };
+    document.addEventListener('paste', paste);
+    return () => document.removeEventListener('paste', paste);
+  }, [step]);
+
+  const place = ['post', 'paste', 'follow', 'given'].indexOf(step);
+
   return (
-    <>
-      <div className="hill">
-        <Scene name="mac" eager />
-        <div className={open ? 'deals' : 'deals one'}>
-          {open && (
-            <>
-              <div className="deal">
-                <h2><b>1</b>post about abble on x</h2>
-                <a className="gbtn" href={seat ? compose(seat.tag) : undefined} aria-disabled={!seat} target="_blank" rel="noopener" onClick={() => seat && track('Post Started')}>write my post<span className="go" aria-hidden="true">→</span></a>
-                <p className="small">say what you really think. before you post, open content disclosure on x and turn on paid partnership. x asks for this when you get something free.</p>
-              </div>
-              <form className="deal blue" onSubmit={submit} noValidate>
-                <h2><b>2</b>paste your post link</h2>
-                <input type="url" inputMode="url" autoComplete="off" spellCheck="false" aria-label="your post link" placeholder="x.com/you/status/…" value={link} onChange={(e) => setLink(e.target.value)} aria-invalid={Boolean(error)} aria-describedby="wrong" />
-                <label><input type="checkbox" checked={paid} onChange={(e) => setPaid(e.target.checked)} />i turned on paid partnership</label>
-                <p className="wrong" id="wrong" role="alert">{error && (SAY[error] ?? SAY.failed)(seat?.tag)}</p>
-                <button type="submit" className="gbtn" disabled={busy || !seat}>{busy ? 'reading your post…' : 'show my code'}</button>
-              </form>
-            </>
-          )}
-          {seat?.state === 'given' && <Given code={seat.code} />}
-          {seat?.state === 'gone' && (
-            <div className="deal blue">
-              <h2>all the free keys are gone.</h2>
-              <p>you can still use abble for 7 days free, no account.</p>
-              <a className="gbtn" href="/#install"><AppleMark size={18} />install free</a>
-            </div>
-          )}
-          {seat?.state === 'off' && (
-            <div className="deal">
-              <h2>this key was turned off.</h2>
-              <p>if that’s wrong, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
-            </div>
-          )}
-          <p className="fine">one per person. use it by 30 dec, 11:59&nbsp;pm india&nbsp;time. needs {SITE.needs.toLowerCase()}.</p>
+    <div className="monitor">
+      <div className="stage" aria-live="polite">
+        <div className="bar" aria-hidden="true">
+          <img src="/mascot96.png" alt="" />
+          {place >= 0 && <div>{[0, 1, 2, 3].map((n) => <i key={n} className={n <= place ? 'on' : undefined} />)}</div>}
         </div>
+
+        {step === 'post' && (
+          <div className="step" key="post">
+            <h2>write a post about abble.</h2>
+            <p>say anything, good or bad.<br />turn on paid partnership, x asks for it.</p>
+            <a className="gbtn" href={compose} target="_blank" rel="noopener" onClick={() => { track('Post Started'); setStep('paste'); }}>write my post<span className="go" aria-hidden="true">→</span></a>
+            <button type="button" className="skip" onClick={() => setStep('paste')}>i already posted</button>
+          </div>
+        )}
+
+        {step === 'paste' && (
+          <form className="step" key="paste" noValidate onSubmit={(e) => { e.preventDefault(); send(link); }}>
+            <h2>paste your post link.</h2>
+            <div className="field">
+              <input type="url" inputMode="url" autoComplete="off" spellCheck="false" aria-label="your post link" placeholder="x.com/you/status/…" value={link} onChange={(e) => setLink(e.target.value)} aria-invalid={Boolean(error)} aria-describedby="say" />
+              <button type="submit" disabled={busy || !link.trim()} aria-label="check my post">→</button>
+            </div>
+            <p id="say" role="alert">{busy ? 'reading your post…' : error ? (SAY[error] ?? SAY.failed) : 'on x: share, then copy link.'}</p>
+            <button type="button" className="skip" onClick={() => { setError(null); setStep('post'); }}>back</button>
+          </form>
+        )}
+
+        {step === 'follow' && <Follow done={() => { localStorage.setItem('followed', '1'); setStep('given'); }} />}
+
+        {step === 'given' && <Given code={seat.code} />}
+
+        {step === 'gone' && (
+          <div className="step">
+            <h2>all the free keys are gone.</h2>
+            <p>you can still use abble for 7 days free, no account.</p>
+            <a className="gbtn" href="/#install"><AppleMark size={18} />install free</a>
+          </div>
+        )}
+
+        {step === 'off' && (
+          <div className="step">
+            <h2>this key was turned off.</h2>
+            <p>if that’s wrong, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+          </div>
+        )}
       </div>
-    </>
+      <Scene name="film" small="free" eager />
+    </div>
   );
 }

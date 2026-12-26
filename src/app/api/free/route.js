@@ -27,6 +27,6 @@ export const GET = (request) => ask(request, '/free', {});
 
 export async function POST(request) {
   if (!request.headers.get('content-type')?.startsWith('application/json')) return failed();
-  const { link, paid } = (await request.json().catch(() => null)) ?? {};
-  return ask(request, '/free/claim', { link, paid });
+  const { link } = (await request.json().catch(() => null)) ?? {};
+  return ask(request, '/free/claim', { link });
 }

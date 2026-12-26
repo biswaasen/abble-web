@@ -1,5 +1,6 @@
 import Claim from '@/components/free/claim';
 import { pageMeta } from '@/lib/seo';
+import { SITE } from '@/lib/site';
 
 export const metadata = pageMeta({
   title: 'Get abble free',
@@ -10,9 +11,10 @@ export const metadata = pageMeta({
 export default function Free() {
   return (
     <div className="page">
-      <section className="buy air claim mp-no-track">
+      <section className="free-page air mp-no-track">
         <h1 className="sh">get abble <em>free.</em></h1>
         <p className="ss">write a post about abble. get a key. until 30 dec.</p>
+        <p className="needs">needs {SITE.needs.toLowerCase()}</p>
         <Claim />
       </section>
     </div>

@@ -1,11 +1,10 @@
 import AppleMark from '@/components/ui/applemark';
 import Scene from '@/components/ui/scene';
-import { paid, pricing } from '@/lib/pricing';
+import { LESS, pricing } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 
 export default async function Buy({ title: Title = 'h2' }) {
-  const { price, deal } = await pricing();
-  const now = paid(price, deal);
+  const price = await pricing();
   return (
     <section className="buy air" id="pricing">
       <Title className="sh">pay once. <em>yours forever.</em></Title>
@@ -23,14 +22,15 @@ export default async function Buy({ title: Title = 'h2' }) {
             <a className="gbtn" href="/#install"><AppleMark size={18} />install free</a>
           </div>
           <div className="deal blue">
-            <h2>keep it{deal && <span>launch offer</span>}</h2>
-            <p className="deal-price">{now}{deal && <s><span className="sr">instead of </span>{price}</s>}</p>
+            <h2>keep it<span>launch offer</span></h2>
+            <p className="deal-price">{price}<small>once</small></p>
             <ul>
-              <li>one payment, all 1.x updates</li>
+              <li>one payment, {LESS}</li>
+              <li>all 1.x updates</li>
               <li>one key works on 5 macs</li>
               <li>7 day money back guarantee</li>
             </ul>
-            <a className="gbtn" href="/buy">buy abble · {now}<span className="go" aria-hidden="true">→</span></a>
+            <a className="gbtn" href="/buy">buy abble · {price}<span className="go" aria-hidden="true">→</span></a>
           </div>
           <p className="deal-note">
             <b>🎉&nbsp; lifetime, no signups</b>

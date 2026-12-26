@@ -2,15 +2,15 @@ import Link from 'next/link';
 import Faq from '@/components/ui/faq';
 import Steps from '@/components/ui/steps';
 import Head from '@/components/ui/head';
-import { paid, pricing } from '@/lib/pricing';
+import { pricing } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export async function generateMetadata() {
-  const { price, deal } = await pricing();
+  const price = await pricing();
   return pageMeta({
     title: 'abble for Teams: Answer Claude Code From the Notch',
-    description: `Give your team abble: hold fn to talk to Claude Code, and answer its questions from the notch. Dictation stays on each Mac. ${paid(price, deal)} a person, once, with no account. Book a call to set up your team.`,
+    description: `Give your team abble: hold fn to talk to Claude Code, and answer its questions from the notch. Dictation stays on each Mac. ${price} a person, once, with no account. Book a call to set up your team.`,
     path: '/teams',
   });
 }
@@ -46,8 +46,7 @@ const faqs = (price) => [
 ];
 
 export default async function Teams() {
-  const { price, deal } = await pricing();
-  const now = paid(price, deal);
+  const price = await pricing();
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Teams', path: '/teams' }])} />
@@ -58,13 +57,13 @@ export default async function Teams() {
         <a className="gbtn" href={CALL}>book a call</a>
         <Link className="gbtn white" href="/pricing">see pricing</Link>
       </div>
-      <p className="head-note">{now} a person, once{deal && ', launch offer'}. no account needed. 7 day money back guarantee.</p>
+      <p className="head-note">{price} a person, once, launch offer. no account needed. 7 day money back guarantee.</p>
       </Head>
 
       <section className="block">
         <div className="wrap">
           <h2 className="sh sh-s">why teams pick <em>abble</em>.</h2>
-          <Steps items={why(now)} />
+          <Steps items={why(price)} />
         </div>
       </section>
 
@@ -78,7 +77,7 @@ export default async function Teams() {
       <section className="questions">
         <div className="medium">
           <h2 className="sh sh-s">team <em>questions</em>.</h2>
-          <Faq items={faqs(now)} />
+          <Faq items={faqs(price)} />
         </div>
       </section>
     </div>

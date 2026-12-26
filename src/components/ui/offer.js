@@ -1,8 +1,10 @@
-export default function Offer({ price, was }) {
+import Yearly from '@/components/ui/yearly';
+
+export default function Offer({ price }) {
   return (
     <aside className="offer">
-      <p><i aria-hidden="true">🎉</i>{was ? 'launch offer' : 'only'} <b>{price}</b>{was && <s><span className="sr">instead of </span>{was}</s>}</p>
-      <p>lifetime, no signups</p>
+      <p><i aria-hidden="true">🎉</i>launch offer <b>{price}</b>, lifetime</p>
+      <Yearly />
     </aside>
   );
 }

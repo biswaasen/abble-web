@@ -1,23 +1,23 @@
 import Buy from '@/components/ui/buy';
 import Faq from '@/components/ui/faq';
 import Rivals from '@/components/ui/rivals';
-import { RIVALS, TRIAL, once, paid, pricing } from '@/lib/pricing';
+import { LESS, RIVALS, TRIAL, pricing } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export async function generateMetadata() {
-  const { price, deal } = await pricing();
+  const price = await pricing();
   return pageMeta({
-    title: `Pricing: ${paid(price, deal)} Once, Yours Forever`,
-    description: `abble is ${once(price, deal)} and yours forever, with all 1.x updates. No account needed, free to use for 7 days, and a 7 day money back guarantee.`,
+    title: `Pricing: ${price} Once, Yours Forever`,
+    description: `abble is ${price} once and yours forever, with all 1.x updates. No account needed, free to use for 7 days, and a 7 day money back guarantee.`,
     path: '/pricing',
   });
 }
 
-const faqs = (price, deal) => [
+const faqs = (price) => [
   {
     q: 'How much does abble cost?',
-    a: `${once(price, deal)}, and abble is yours forever, with all 1.x updates. It's not a subscription. There's a 7 day money back guarantee. Prices are in US dollars; checkout may show yours in your currency.`,
+    a: `${price} once, and abble is yours forever, with all 1.x updates. It's not a subscription. There's a 7 day money back guarantee. Prices are in US dollars; checkout may show yours in your currency.`,
   },
   {
     q: 'Can I use abble before I buy it?',
@@ -35,7 +35,7 @@ const faqs = (price, deal) => [
 ];
 
 export default async function Pricing() {
-  const { price, deal } = await pricing();
+  const price = await pricing();
   return (
     <div className="page">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Pricing', path: '/pricing' }])} />
@@ -44,7 +44,7 @@ export default async function Pricing() {
       <section className="sheet block">
         <div className="medium">
           <h2 className="sh sh-s">wispr types for you. abble also <em>tells you</em> when claude needs you.</h2>
-          <p className="ss">{paid(price, deal)} once. less than one month of wispr flow.</p>
+          <p className="ss">{price} once. {LESS}.</p>
           <Rivals />
           <p className="note">
             {RIVALS.map((r) => `${r.name}: ${r.source}, checked ${r.checked}.`).join(' ')} Prices in US dollars before tax.
@@ -55,7 +55,7 @@ export default async function Pricing() {
       <section className="questions">
         <div className="medium">
           <h2 className="sh sh-s">pricing <em>questions</em>.</h2>
-          <Faq items={faqs(price, deal)} />
+          <Faq items={faqs(price)} />
           <p className="note">for teams, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
         </div>
       </section>

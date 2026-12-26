@@ -30,7 +30,7 @@ export const viewport = { themeColor: '#0b7fe6' };
 export const revalidate = 600;
 
 export default async function RootLayout({ children }) {
-  const prices = await pricing();
+  const price = await pricing();
   return (
     <html lang="en">
       <head>
@@ -42,10 +42,10 @@ export default async function RootLayout({ children }) {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" />
       </head>
       <body>
-        <JsonLd data={siteJsonLd(prices)} />
+        <JsonLd data={siteJsonLd(price)} />
         <Nav />
         <main>{children}</main>
-        <Footer price={paid(prices.price, prices.deal)} />
+        <Footer price={price} />
         <Track />
         <Analytics />
       </body>

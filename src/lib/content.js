@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
 import { marked } from 'marked';
-import { paid, pricing } from '@/lib/pricing';
+import { pricing } from '@/lib/pricing';
 
 const ROOT = path.join(process.cwd(), 'content');
 const PUBLIC = path.join(process.cwd(), 'public');
@@ -70,11 +70,11 @@ function fill(value, price) {
 }
 
 export async function getAll(kind) {
-  const { price, deal } = await pricing();
+  const price = await pricing();
   return files(kind)
     .map((f) => load(kind, f))
     .filter(live)
-    .map(({ content, ...p }) => fill(p, paid(price, deal)))
+    .map(({ content, ...p }) => fill(p, price))
     .sort(newestFirst);
 }
 
@@ -101,9 +101,9 @@ export async function getOne(kind, slug) {
     .map((f) => load(kind, f))
     .find((p) => p.slug === slug && live(p));
   if (!post) return null;
-  const { price, deal } = await pricing();
+  const price = await pricing();
   const { content, ...rest } = post;
-  return fill({ ...rest, html: render(content) }, paid(price, deal));
+  return fill({ ...rest, html: render(content) }, price);
 }
 
 export const pathOf = (p) => `/${p.kind}/${p.slug}`;

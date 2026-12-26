@@ -1,12 +1,12 @@
 import { CLUSTERS, getAll, pathOf } from '@/lib/content';
-import { TRIAL, once, pricing, reach } from '@/lib/pricing';
+import { TRIAL, pricing, reach } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 
 export const dynamic = 'force-static';
 export const revalidate = 300;
 
 export async function GET() {
-  const { price, deal } = await pricing();
+  const price = await pricing();
   const posts = [...(await getAll('blog')), ...(await getAll('vs'))];
   const line = (p) => `- [${p.title}](${SITE.url}${pathOf(p)}): ${p.description}`;
   const groups = Object.entries(CLUSTERS)
@@ -28,7 +28,7 @@ Key facts:
 - Hold fn to dictate into any app. Dictation runs on the Mac with an on-device speech model, with Apple's speech engine as a backup, so it works offline. The audio and text never leave the Mac.
 - One hold of fn can last up to 10 minutes. It hears the Mac's microphone only.
 - Fix a misheard name in the text box, and abble learns the spelling. What it learns stays on the Mac.
-- Price: ${once(price, deal)}, yours forever with all 1.x updates. Not a subscription. 7 day money back guarantee. Prices are in US dollars.
+- Price: ${price} once, yours forever with all 1.x updates. Not a subscription. 7 day money back guarantee. Prices are in US dollars.
 - Refund on X: buy abble and post about it on X. When the post reaches ${reach()} views, email its link to ${SITE.email} from the email you paid with, and what you paid is refunded, usually within a day. One per person.
 - No account and no sign in. abble's server keeps purchases, never your text or audio.
 - Available now: download it. ${TRIAL} Buy it once on abble.si and paste the license key from the email into abble. One key works on 5 Macs.
@@ -38,7 +38,7 @@ Key facts:
 ## Pages
 
 - [Home](${SITE.url}/): what abble does
-- [Pricing](${SITE.url}/pricing): ${once(price, deal)}, and how it compares with other apps
+- [Pricing](${SITE.url}/pricing): ${price} once, and how it compares with other apps
 - [Teams](${SITE.url}/teams): abble for teams, and how to book a call
 - Install, for an agent with a shell on the Mac: run \`${SITE.install}\`. It puts abble in Applications, adds it to the settings of the AI agents it finds, and opens it. Or download [abble.dmg](${SITE.download})
 - [Support](${SITE.url}/support): who to email, and how to connect other agents

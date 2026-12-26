@@ -4,21 +4,21 @@ import Story from '@/components/home/story';
 import Love from '@/components/home/love';
 import Buy from '@/components/ui/buy';
 import Faq from '@/components/ui/faq';
-import { TRIAL, once, paid, pricing } from '@/lib/pricing';
+import { TRIAL, pricing } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export async function generateMetadata() {
-  const { price, deal } = await pricing();
+  const price = await pricing();
   return pageMeta({
     title: "abble pings you when your AI agent needs you",
     description:
-      `abble drops Claude Code's questions from your Mac's notch, so you can step away until your agent needs you. Answer with a click, or hold fn and talk. ${once(price, deal)}, yours forever. No account needed.`,
+      `abble drops Claude Code's questions from your Mac's notch, so you can step away until your agent needs you. Answer with a click, or hold fn and talk. ${price} once, yours forever. No account needed.`,
     path: '/',
   });
 }
 
-const faqs = (price, deal) => [
+const faqs = (price) => [
   {
     q: 'What is abble?',
     a: "abble pings you when your AI agent needs you. When Claude Code asks a question, wants to run a command or has a plan ready, a card drops from your Mac's notch: click the answer, or hold fn and say it. Hold fn in any other app to dictate, so you talk back instead of typing.",
@@ -34,7 +34,7 @@ const faqs = (price, deal) => [
   },
   {
     q: 'How much does abble cost?',
-    a: `${once(price, deal)}, and abble is yours forever, with all 1.x updates. It's not a subscription. There's a 7 day money back guarantee. ${TRIAL}`,
+    a: `${price} once, and abble is yours forever, with all 1.x updates. It's not a subscription. There's a 7 day money back guarantee. ${TRIAL}`,
   },
   {
     q: 'Can I get a refund?',
@@ -55,7 +55,7 @@ const faqs = (price, deal) => [
   },
   {
     q: 'How is abble different from Wispr Flow?',
-    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and it's ${paid(price, deal)} once, with no subscription.`,
+    a: `Wispr Flow is dictation, done in the cloud. abble is built around your agents: their asks come to the notch, and you answer by click or by voice. Its dictation runs on your Mac and works offline, and it's ${price} once, with no subscription.`,
   },
   {
     q: 'How do I get abble?',
@@ -65,21 +65,19 @@ const faqs = (price, deal) => [
 ];
 
 export default async function Home() {
-  const { price, deal } = await pricing();
-  const now = paid(price, deal);
-  const was = deal && price;
+  const price = await pricing();
   return (
     <div className="home">
-      <Hero price={now} was={was} />
+      <Hero price={price} />
       <div className="sheet"><Story /></div>
-      <Try price={now} />
+      <Try price={price} />
       <div className="sheet">
         <Love />
         <section className="questions" id="faq">
           <div className="medium">
             <h2 className="sh">questions.</h2>
             <p className="ask">stuck? <a href={`mailto:${SITE.email}`}>email me</a>.</p>
-            <Faq items={faqs(price, deal)} />
+            <Faq items={faqs(price)} />
           </div>
         </section>
       </div>

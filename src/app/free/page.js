@@ -1,6 +1,7 @@
 import AppleMark from '@/components/ui/applemark';
 import Scene from '@/components/ui/scene';
-import { paid, pricing } from '@/lib/pricing';
+import Yearly from '@/components/ui/yearly';
+import { pricing } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 
 export const metadata = pageMeta({
@@ -11,8 +12,7 @@ export const metadata = pageMeta({
 });
 
 export default async function Free() {
-  const { price, deal } = await pricing();
-  const now = paid(price, deal);
+  const price = await pricing();
   return (
     <div className="page">
       <section className="free-page air">
@@ -21,9 +21,9 @@ export default async function Free() {
           <div className="stage">
             <div className="bar" aria-hidden="true"><img src="/mascot96.png" alt="" /></div>
             <div className="step">
-              <p>🎉 {deal ? 'launch offer' : 'yours forever'}</p>
-              <h2>{now}{deal && <s><span className="sr">instead of </span>{price}</s>}</h2>
-              <p>lifetime, no signups</p>
+              <p>🎉 launch offer, lifetime</p>
+              <h2>{price}</h2>
+              <Yearly />
               <a className="gbtn" href="/buy">buy abble<span className="go" aria-hidden="true">→</span></a>
               <a className="skip" href="/#install"><AppleMark size={16} />or try it free for 7 days</a>
             </div>

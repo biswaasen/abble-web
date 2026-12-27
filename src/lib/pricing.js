@@ -21,8 +21,3 @@ export const RIVALS = [
   { name: 'Wispr Flow', month: '$15', year: '$144', where: 'in the cloud only', source: 'wisprflow.ai/pricing', checked: '11 December 2026', href: '/vs/wispr-flow' },
   { name: 'Superwhisper', month: '$8.49', year: '$84.99', where: 'on your Mac or in the cloud', source: 'superwhisper.com/docs/billing/plans', checked: '11 December 2026', href: '/vs/superwhisper' },
 ];
-
-export const YEARLY = [
-  { name: 'wispr flow', icon: '/apps/wispr.png', year: RIVALS[0].year },
-  { name: 'granola', icon: '/apps/granola.png', year: '$168' },
-];

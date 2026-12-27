@@ -1,9 +1,7 @@
-import { YEARLY } from '@/lib/pricing';
+import { RIVALS } from '@/lib/pricing';
 
 export default function Yearly() {
   return (
-    <p className="yearly">
-      {YEARLY.map((r) => <span key={r.name}><img src={r.icon} alt="" width="22" height="22" />{r.name} <s>{r.year}/yr</s></span>)}
-    </p>
+    <p className="yearly"><img src="/apps/wispr.png" alt="" width="22" height="22" />wispr flow <s>{RIVALS[0].year}/yr</s></p>
   );
 }

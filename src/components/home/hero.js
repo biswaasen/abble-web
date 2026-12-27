@@ -11,7 +11,7 @@ export default function Hero({ price }) {
       <Offer price={price} />
       <div className="hero-text">
         <Petals />
-        <h1>abble pings you when your <Flip /> <em>agent</em> <br />needs you, types what you say, <br />records your meetings.</h1>
+        <h1>abble pings you when <br />your <Flip /> <em>agent</em> needs you.</h1>
         <p>hold fn, say “allow”, and keep working.</p>
         <div className="hero-go">
           <a className="gbtn white" href="/#install"><AppleMark size={20} />install free</a>

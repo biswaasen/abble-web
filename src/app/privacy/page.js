@@ -22,14 +22,9 @@ export default function Privacy() {
             <ul>
               <li>
                 <strong>Dictation stays on your Mac.</strong> When you dictate, abble turns your voice into text on your Mac with an on-device
-                speech model, or with Apple&rsquo;s on-device speech engine as a backup. It listens only while you hold fn, or while you record a meeting.
+                speech model, or with Apple&rsquo;s on-device speech engine as a backup. It listens only while you hold fn.
                 The sound is deleted once it&rsquo;s text. The audio and the text are not sent to us or anyone else,
                 so dictation works offline too.
-              </li>
-              <li>
-                <strong>Meetings stay on your Mac too.</strong> A meeting is recorded only when you press start, until you press stop. abble records your
-                microphone and your Mac&rsquo;s sound, so it has everyone&rsquo;s voice, and writes the words down on your Mac. The sound and the text
-                stay in a folder on your Mac until you delete them. Tell the others before you record.
               </li>
               <li>
                 <strong>Your words, not your screen.</strong> The names abble learns when you fix them stay on your Mac. abble never

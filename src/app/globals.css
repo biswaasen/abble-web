@@ -400,9 +400,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .petals img:nth-child(even) { animation-delay: -4s; }
 .petals img:nth-child(3n) { animation-delay: -2s; }
 @keyframes drift { from { transform: translateY(8px) rotate(-7deg); } to { transform: translateY(-16px) rotate(9deg); } }
-.hero .petals img:nth-child(1) { left: 3%; top: 50%; }
+.hero .petals img:nth-child(1) { left: -9%; top: -44%; }
 .hero .petals img:nth-child(2) { right: -8%; top: -34%; }
-.hero .petals img:nth-child(3) { left: -13%; bottom: -44%; }
+.hero .petals img:nth-child(3) { left: -13%; bottom: -34%; }
 .hero .petals img:nth-child(4) { right: 1%; bottom: -42%; width: clamp(80px, 8vw, 120px); }
 .hero .petals img:nth-child(5) { right: -15%; bottom: 0; width: clamp(80px, 8vw, 120px); }
 .hero .petals img:nth-child(6) { display: none; }
@@ -429,8 +429,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .drop .or { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 16px; }
 .or .act { height: 44px; padding: 0 16px 0 12px; border-radius: 14px; font-size: 16px; }
 
-.hero-text { position: relative; width: min(1360px, 100% - 40px); margin: clamp(32px, 6vh, 64px) auto 0; }
-.hero h1 { font-size: clamp(38px, min(6.2vw, 10.5vh), 92px); line-height: 1; font-weight: 500; letter-spacing: -0.045em; text-wrap: balance; }
+.hero-text { position: relative; width: min(1080px, 100% - 40px); margin: clamp(32px, 6vh, 64px) auto 0; }
+.hero h1 { font-size: clamp(38px, min(6.4vw, 10.5vh), 96px); line-height: 1; font-weight: 500; letter-spacing: -0.045em; text-wrap: balance; }
 .hero-text p { margin-top: 18px; font-size: clamp(19px, 1.7vw, 24px); font-weight: 700; }
 
 .try { margin-top: -56px; padding: 190px 0 0; }
@@ -564,8 +564,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .offer { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 18px; width: fit-content; max-width: calc(100% - 24px); margin: 0 auto; padding: 14px 28px 14px 22px; border-radius: 24px; background: #000; color: #fff; animation: offer 0.6s cubic-bezier(0.24, 1.4, 0.4, 1); }
 .offer p { font-size: 20px; line-height: 1.3; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; }
 .offer p + p { font-weight: 500; }
-.yearly { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 16px; }
-.yearly span { white-space: nowrap; }
+.yearly { white-space: nowrap; }
 .yearly img { display: inline-block; width: 1.15em; height: 1.15em; margin-right: 7px; border-radius: 26%; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.22); vertical-align: -0.22em; }
 .yearly s { text-decoration-thickness: 2px; }
 .offer i { display: inline-block; margin-right: 10px; font-size: 24px; line-height: 1; font-style: normal; vertical-align: -2px; animation: wiggle 2.8s ease-in-out 2s infinite; }
@@ -584,9 +583,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .free-page .stage { inset: 6.2% 10.7% 33.2%; }
   .step { gap: 12px; padding: 12px 16px; }
   .step p { font-size: 15.5px; }
-  .step .yearly { gap: 2px 12px; font-size: 13.5px; }
   .offer { padding: 14px 18px; }
-  .offer .yearly { gap: 2px 14px; font-size: 16px; }
+  .offer .yearly { font-size: 16px; }
   .step .gbtn { padding: 15px 14px; font-size: 18px; }
   .hill { padding-top: 100vw; }
   .hill::before { content: ''; position: absolute; inset: 330vw -14px -110px; background: #4c8f1f; }
@@ -599,8 +597,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .drop h2 { font-size: 27px; }
   .drop p { font-size: 16px; }
   .drop .card { padding: 26px 18px 18px; }
-  .hero h1 { font-size: 9.1vw; line-height: 1.04; }
-  .hero h1 br { display: none; }
+  .hero h1 { font-size: 9.1vw; }
   .hero-text { width: calc(100% - 24px); }
   .story { gap: 120px; padding: 120px 0 130px; }
   .say { width: calc(100% - 32px); }
@@ -629,6 +626,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .fix { padding: 26px 20px 20px; border-radius: 30px; }
   .drag { gap: 14px; }
 }
+.hero .petals img:first-child { margin-top: 110px; }
 @media (min-width: 761px) and (max-width: 1080px) { .guide ol, .fix-grid { grid-template-columns: minmax(0, 1fr); } .guide li { min-height: 300px; } .guide > img { display: none; } }
 @media (max-width: 1080px) { .monitor .nudge { display: none; } .hero { padding-top: 80px; } }
 @media (prefers-reduced-motion: reduce) { .drop { transition: none !important; } .offer, .offer i, .snd, .snd::before, .snd::after, .nudge, .nudge path, .petals img, .guide > img, .card, .bars i, .toy-wave i, .caret { animation: none !important; } }

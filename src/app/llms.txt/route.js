@@ -1,5 +1,5 @@
 import { CLUSTERS, getAll, pathOf } from '@/lib/content';
-import { TRIAL, pricing, reach } from '@/lib/pricing';
+import { pricing, reach } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 
 export const dynamic = 'force-static';
@@ -31,7 +31,7 @@ Key facts:
 - Price: ${price} once, yours forever with all 1.x updates. Not a subscription. 7 day money back guarantee. Prices are in US dollars.
 - Refund on X: buy abble and post about it on X. When the post reaches ${reach()} views, email its link to ${SITE.email} from the email you paid with, and what you paid is refunded, usually within a day. One per person.
 - No account and no sign in. abble's server keeps purchases, never your text or audio.
-- Available now: download it. ${TRIAL} Buy it once on abble.si and paste the license key from the email into abble. One key works on 5 Macs.
+- Available now. There is no free trial: abble needs a license key to work. Buy it once on abble.si and paste the license key from the email into abble. One key works on 5 Macs.
 - Planned, not built yet: AI clean-up of dictation, email in the notch.
 - Contact: ${SITE.email}
 

@@ -22,6 +22,6 @@ export const PROMPT = `Install abble on this Mac for me. It's a small app that s
 1. Check that this Mac has macOS 26 or later and Apple silicon.
 2. Look over https://abble.si/install.sh, then run it: ${SITE.install}
    It puts abble in Applications, adds it to the settings of the AI agents on this Mac, and opens it.
-3. Tell me when abble is in my notch.
+3. Tell me when abble is in my notch. It asks for a license key there: I get one at https://abble.si/buy and paste it myself.
 
 If you can't run commands here, tell me to open Terminal, paste the line from step 2 and press return.`;

@@ -4,7 +4,7 @@ import Story from '@/components/home/story';
 import Love from '@/components/home/love';
 import Buy from '@/components/ui/buy';
 import Faq from '@/components/ui/faq';
-import { TRIAL, pricing } from '@/lib/pricing';
+import { pricing } from '@/lib/pricing';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -34,7 +34,7 @@ const faqs = (price) => [
   },
   {
     q: 'How much does abble cost?',
-    a: `${price} once, and abble is yours forever, with all 1.x updates. It's not a subscription. There's a 7 day money back guarantee. ${TRIAL}`,
+    a: `${price} once, and abble is yours forever, with all 1.x updates. It's not a subscription. There's a 7 day money back guarantee, and no account to make.`,
   },
   {
     q: 'Can I get a refund?',
@@ -59,7 +59,7 @@ const faqs = (price) => [
   },
   {
     q: 'How do I get abble?',
-    a: `Click install, copy the line and paste it in Terminal. Or copy the prompt for Claude Code, and it installs abble for you. ${TRIAL} When you buy, your key comes by email. Paste it into abble.`,
+    a: `Click install, copy the line and paste it in Terminal. Or copy the prompt for Claude Code, and it installs abble for you. abble needs a key to work: buy it once on abble.si, and the key shows on the page and comes by email. Paste it into abble.`,
     link: ['/#install', 'install abble'],
   },
 ];

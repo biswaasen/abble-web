@@ -104,8 +104,8 @@ export default function Try({ price }) {
                 <p className="card-who"><img src="/mascot96.png" alt="" width="28" height="28" />abble</p>
                 <h3>that’s all there is to it.</h3>
                 <div className="acts">
-                  <a className="act white" href="/#install"><AppleMark size={18} />install free</a>
-                  <a className="act" href="/buy">buy · {price}</a>
+                  <a className="act white" href="/buy">buy · {price}</a>
+                  <a className="act" href="/#install"><AppleMark size={18} />install</a>
                 </div>
               </>
             )}

@@ -27,7 +27,7 @@ export default function Install() {
     <div className="card">
       <h2 className="mac">paste this to your <img src="/apps/terminal.svg" alt="" width="36" height="36" /> terminal.</h2>
       <h2 className="phone">abble lives on your mac.</h2>
-      <p className="mac">it installs abble for you. free for 7 days.</p>
+      <p className="mac">it installs abble for you. no key yet? <a href="/buy">buy one</a>.</p>
       <p className="phone">send yourself the link, and open it there.</p>
       <div className="paste mac">
         <span ref={line}>{SITE.install}</span>

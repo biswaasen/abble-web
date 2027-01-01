@@ -25,7 +25,7 @@ const why = (price) => [
 
 const START = [
   ['1', 'book a call', 'tell us how many people and which agents they use. we’ll work out how your team buys it.'],
-  ['2', 'download abble', 'everyone installs it. no account needed, and the first 7 days are free.'],
+  ['2', 'download abble', 'everyone installs it and pastes their key. no account needed.'],
   ['3', 'install and talk', `abble needs ${SITE.requirements.replace('Apple silicon', 'apple silicon')}. it settles into the notch in a minute.`],
 ];
 
@@ -41,7 +41,7 @@ const faqs = (price) => [
   },
   {
     q: 'Is there a team plan?',
-    a: `No separate plan. Each person gets their own abble for ${price}, once, and can use it free for 7 days first. Book a call or email ${SITE.email}, and we'll work out how your team buys it.`,
+    a: `No separate plan. Each person gets their own abble for ${price}, once, with a 7 day money back guarantee. Book a call or email ${SITE.email}, and we'll work out how your team buys it.`,
   },
 ];
 

@@ -1,7 +1,7 @@
 import Buy from '@/components/ui/buy';
 import Faq from '@/components/ui/faq';
 import Rivals from '@/components/ui/rivals';
-import { LESS, RIVALS, TRIAL, pricing } from '@/lib/pricing';
+import { LESS, RIVALS, pricing } from '@/lib/pricing';
 import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
@@ -9,7 +9,7 @@ export async function generateMetadata() {
   const price = await pricing();
   return pageMeta({
     title: `Pricing: ${price} Once, Yours Forever`,
-    description: `abble is ${price} once and yours forever, with all 1.x updates. No account needed, free to use for 7 days, and a 7 day money back guarantee.`,
+    description: `abble is ${price} once and yours forever, with all 1.x updates. No subscription, no account needed, and a 7 day money back guarantee.`,
     path: '/pricing',
   });
 }
@@ -21,7 +21,7 @@ const faqs = (price) => [
   },
   {
     q: 'Can I use abble before I buy it?',
-    a: `Yes. ${TRIAL} After the 7 days abble asks you to buy it. You pay once on abble.si and get a license key, on the page and by email. Paste it into abble and it stays unlocked. One key works on 5 Macs.`,
+    a: `No, abble needs a license key to work. But if it isn't for you, ask within 7 days and you get all your money back. You pay once on abble.si and get a license key, on the page and by email. Paste it into abble and it stays unlocked. One key works on 5 Macs.`,
   },
   {
     q: 'Can I get a refund?',

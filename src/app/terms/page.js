@@ -16,7 +16,7 @@ export default async function Terms() {
     <div className="page">
       <Head>
       <h1 className="sh">the <em>terms</em>.</h1>
-      <p className="ss">last updated 25 december 2026.</p>
+      <p className="ss">last updated 1 january 2027.</p>
       </Head>
       <section className="simple">
         <div className="narrow">
@@ -28,8 +28,8 @@ export default async function Terms() {
             <h2>Buying abble</h2>
             <ul>
               <li>
-                <strong>7 free days.</strong> abble is free for 7 days from the first time you open it, with no card and no account. After
-                that it needs a license key.
+                <strong>A license key.</strong> abble needs a license key to work. You get it when you buy, on the page and by email, with no account.
+                If you started 7 free days before 1 January 2027, you keep the days you have left.
               </li>
               <li>
                 <strong>One payment, no subscription.</strong> You pay once, in US dollars, at the price on the{' '}

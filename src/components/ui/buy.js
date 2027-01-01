@@ -1,4 +1,3 @@
-import AppleMark from '@/components/ui/applemark';
 import Scene from '@/components/ui/scene';
 import { LESS, pricing } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
@@ -11,18 +10,8 @@ export default async function Buy({ title: Title = 'h2' }) {
       <div className="hill">
         <Scene name="mac" />
         <div className="deals">
-          <div className="deal">
-            <h2>try it</h2>
-            <p className="deal-price">free</p>
-            <ul>
-              <li>everything, for 7 days</li>
-              <li>no account, no card</li>
-              <li>one line installs it</li>
-            </ul>
-            <a className="gbtn" href="/#install"><AppleMark size={18} />install free</a>
-          </div>
           <div className="deal blue">
-            <h2>keep it<span>launch offer</span></h2>
+            <h2>abble<span>launch offer</span></h2>
             <p className="deal-price">{price}<small>once</small></p>
             <ul>
               <li>one payment, {LESS}</li>

@@ -14,7 +14,7 @@ export default function Refund() {
     <div className="page">
       <Head>
       <h1 className="sh">refunds, <em>simply</em>.</h1>
-      <p className="ss">last updated 27 december 2026.</p>
+      <p className="ss">last updated 1 january 2027.</p>
       </Head>
       <section className="simple">
         <div className="narrow">
@@ -40,7 +40,6 @@ export default function Refund() {
             </p>
             <h2>Cancelling</h2>
             <p>
-              The 7 free days need no card, so they never turn into a charge.{' '}
               abble is a one-time purchase, not a subscription, so there&rsquo;s nothing to cancel and you&rsquo;re never charged again.
             </p>
             <h2>Contact</h2>

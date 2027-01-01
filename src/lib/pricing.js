@@ -13,8 +13,6 @@ export async function pricing() {
 
 export const LESS = 'less than one month of wispr flow';
 
-export const TRIAL = 'No account needed: use it free for 7 days, or buy it right away.';
-
 export const reach = () => (VIEWS % 1000 === 0 ? `${VIEWS / 1000}k` : VIEWS.toLocaleString('en-US'));
 
 export const RIVALS = [

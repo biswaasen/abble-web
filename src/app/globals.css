@@ -416,8 +416,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero-go { display: flex; justify-content: center; gap: 12px; margin-top: 28px; }
 .hero-go .gbtn { padding: 18px 30px; border-radius: 18px; font-size: 20px; font-weight: 700; box-shadow: 0 14px 30px -12px rgba(0, 40, 110, 0.55); }
 .hero-go .white, .hero-go .white:hover { background: #fff; }
-.hero-text .trial { margin-top: 16px; font-size: 17px; }
-.free::before { content: '🎉' / ''; margin-right: 7px; }
+.card p.mac a { text-decoration: underline; text-underline-offset: 3px; }
+.hero-text .once { margin-top: 16px; font-size: 17px; }
 .phone { display: none !important; }
 .drop .card { padding: 34px 24px 26px; text-align: center; }
 .drop h2 { font-size: 42px; }
@@ -504,7 +504,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .step .skip:hover { color: var(--ink); }
 .hill { position: relative; padding-top: max(27.5vw, 302px); }
 .hill .scene { position: absolute; top: 0; left: 50%; width: max(100vw, 1100px); transform: translateX(-50%); }
-.deals { position: relative; display: grid; grid-template-columns: 1fr 1.25fr; gap: 14px; width: min(960px, 100%); margin: 0 auto; padding: 14px; border-radius: 44px; background: #000; color: #fff; text-align: left; }
+.deals { position: relative; display: grid; gap: 14px; width: min(560px, 100%); margin: 0 auto; padding: 14px; border-radius: 44px; background: #000; color: #fff; text-align: left; }
 .deal { display: flex; flex-direction: column; align-items: flex-start; padding: 32px; border-radius: 32px; background: #1c1c1f; }
 .deal.blue { background: linear-gradient(180deg, #2391ff, #0a6ef0); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4); }
 .deal h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 22px; font-weight: 700; }
@@ -516,7 +516,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .deal li::before { content: '✓' / ''; font-weight: 700; }
 .deal .gbtn { width: 100%; justify-content: center; margin-top: auto; padding: 18px 24px; background: #fff; color: #111113; font-size: 20px; font-weight: 700; }
 .deal .gbtn:hover { background: #e4eefc; }
-.deal-note { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding: 6px 20px 10px; font-size: 15.5px; font-weight: 500; }
+.deal-note { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding: 6px 20px 10px; font-size: 15.5px; font-weight: 500; }
 .deal-note span { color: #a1a1a6; }
 
 
@@ -613,7 +613,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .try .card h3 { font-size: 25px; }
   .line { font-size: 12.5px; }
   .buy { padding: 150px 14px 110px; }
-  .deals { grid-template-columns: minmax(0, 1fr); padding: 10px; border-radius: 36px; }
+  .deals { padding: 10px; border-radius: 36px; }
   .deal { padding: 26px 22px 22px; border-radius: 27px; }
   .head { padding-top: 124px; }
   .guide ol, .fix-grid { grid-template-columns: minmax(0, 1fr); }

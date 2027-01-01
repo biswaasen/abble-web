@@ -57,8 +57,8 @@ export default function Footer({ price }) {
           </Link>
           <p className="foot-line">talk to <em>Claude Code</em>.<br /> type less everywhere else.</p>
           <div className="foot-go">
-            <a className="act white" href="/#install">install free</a>
-            <a className="act" href="/buy">buy · {price}</a>
+            <a className="act white" href="/buy">buy · {price}</a>
+            <a className="act" href="/#install">install</a>
           </div>
         </div>
         <nav className="foot-cols" aria-label="Footer">

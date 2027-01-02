@@ -8,7 +8,7 @@ export default function Faq({ items }) {
       {items.map((f) => (
         <details key={f.q}>
           <summary>{f.q}</summary>
-          <p>{f.a}{f.link && <> <Link href={f.link[0]}>{f.link[1]} ›</Link></>}</p>
+          <p>{f.a}{f.link && <> <Link href={f.link[0]}>{f.link[1]}</Link></>}</p>
         </details>
       ))}
     </div>

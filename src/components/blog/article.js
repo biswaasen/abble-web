@@ -77,8 +77,9 @@ export default async function Article({ post }) {
           <aside className="callout">
             <img src="/mascot.png" alt="" width="64" height="64" />
             <div>
-              <h3>hold fn and talk in <em>any app</em>.</h3>
-              <p>let go, it&rsquo;s typed. and when Claude writes a lot, abble tells you what matters. launching soon.</p>
+              <h3>claude writes a lot. abble <em>just tells you.</em></h3>
+              <p>like a friend who read the whole thing. launching soon, for mac.</p>
+              <Link className="gbtn" href="/">join the waitlist</Link>
             </div>
           </aside>
         </div>

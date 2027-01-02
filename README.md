@@ -1,6 +1,6 @@
 # abble.si
 
-The website for abble, a Mac app that is launching soon: hold fn and talk in any app, and get a short read of Claude's long answers.
+The website for abble, a Mac app that reads Claude's long answers and just tells you, like a friend. The home page has one job: the waitlist.
 
 Built with Next.js 16 and React 19. Posts are Markdown files.
 
@@ -29,6 +29,10 @@ src/components     home, blog, layout and ui pieces
 src/lib            content loading, SEO and site details
 ```
 
+## Waitlist
+
+`src/components/ui/join.js` posts to `/waitlist` on the abble Worker, and after the tap a second time with the answer. To try it here, point `NEXT_PUBLIC_API` at a Worker of your own. `source` is the `ref` or `utm_source` of the visit.
+
 ## Writing a post
 
 Add a Markdown file to `content/blog` or `content/vs`. The file name is a short key, one lowercase word. The front matter sets the address:
@@ -53,7 +57,7 @@ Clusters are listed in `src/lib/content.js`. Add a cover to `public/covers/blog/
 
 ## Tracking
 
-Mixpanel, in `src/lib/track.js`. It runs only where `NEXT_PUBLIC_MIXPANEL` (the project token) is set, which is production. Pages, clicks, scrolls and page exits are recorded on their own; the one named event is Support Emailed. Everything after `?` in an address is dropped except `ref` and `utm_`.
+Mixpanel, in `src/lib/track.js`. It runs only where `NEXT_PUBLIC_MIXPANEL` (the project token) is set, which is production. Pages, clicks, scrolls and page exits are recorded on their own; the named events are Support Emailed, Waitlist Joined (`place`, `source`) and Waitlist Answered (`use`). The waitlist box is left out of the automatic clicks (`mp-no-track`), and the email is never sent there. Everything after `?` in an address is dropped except `ref` and `utm_`.
 
 ## Deploy
 

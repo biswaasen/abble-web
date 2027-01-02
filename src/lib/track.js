@@ -16,6 +16,10 @@ const scrub = (event) => {
   return event;
 };
 
+const visit = typeof window === 'undefined' ? new URLSearchParams() : new URLSearchParams(window.location.search);
+
+export const source = (visit.get('ref') || visit.get('utm_source') || '').slice(0, 40);
+
 let ready;
 
 export function start() {

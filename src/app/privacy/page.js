@@ -56,6 +56,7 @@ export default function Privacy() {
             </ul>
             <h2>This website</h2>
             <ul>
+              <li>If you join the waitlist, we keep your email, what you said you use Claude for and the time. We use it only to write to you about abble. Ask us and we delete it.</li>
               <li>We count visits with Vercel Web Analytics, which sets no cookies and doesn&rsquo;t identify you. We do not use advertising cookies.</li>
               <li>
                 We use Mixpanel to see which pages people open, what they click and how far they scroll, with their browser, rough

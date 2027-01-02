@@ -32,7 +32,7 @@ export default function Footer() {
             <img src="/mascot96.png" alt="" width="32" height="32" />
             abble
           </Link>
-          <p className="foot-line">launching <em>soon</em>.</p>
+          <p className="foot-line">launching <em>soon.</em></p>
         </div>
         <nav className="foot-cols" aria-label="Footer">
           {COLS.map((c) => (

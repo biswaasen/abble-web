@@ -2,7 +2,7 @@ import { SITE } from '@/lib/site';
 
 export default function manifest() {
   return {
-    name: `${SITE.name}: talk in any app`,
+    name: SITE.title,
     short_name: SITE.name,
     description: SITE.description,
     start_url: '/',

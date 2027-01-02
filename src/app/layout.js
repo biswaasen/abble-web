@@ -9,7 +9,7 @@ import './globals.css';
 export const metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: 'abble: hold fn and talk in any app on your Mac',
+    default: SITE.title,
     template: '%s | abble',
   },
   description: SITE.description,

@@ -2,7 +2,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
 import { marked } from 'marked';
-import { pricing } from '@/lib/pricing';
 
 const ROOT = path.join(process.cwd(), 'content');
 const PUBLIC = path.join(process.cwd(), 'public');
@@ -60,21 +59,11 @@ const live = (p) => !p.draft && p.date <= new Date().toISOString().slice(0, 10);
 
 const newestFirst = (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
 
-function fill(value, price) {
-  if (typeof value === 'string') return value.replaceAll('{price}', price);
-  if (Array.isArray(value)) return value.map((v) => fill(v, price));
-  if (value && typeof value === 'object' && !(value instanceof Date)) {
-    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, fill(v, price)]));
-  }
-  return value;
-}
-
-export async function getAll(kind) {
-  const price = await pricing();
+export function getAll(kind) {
   return files(kind)
     .map((f) => load(kind, f))
     .filter(live)
-    .map(({ content, ...p }) => fill(p, price))
+    .map(({ content, ...p }) => p)
     .sort(newestFirst);
 }
 
@@ -96,14 +85,13 @@ function render(content) {
   return marked.parse(content, { renderer, async: false });
 }
 
-export async function getOne(kind, slug) {
+export function getOne(kind, slug) {
   const post = files(kind)
     .map((f) => load(kind, f))
     .find((p) => p.slug === slug && live(p));
   if (!post) return null;
-  const price = await pricing();
   const { content, ...rest } = post;
-  return fill({ ...rest, html: render(content) }, price);
+  return { ...rest, html: render(content) };
 }
 
 export const pathOf = (p) => `/${p.kind}/${p.slug}`;

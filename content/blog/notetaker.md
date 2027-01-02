@@ -5,7 +5,7 @@ description: "How AI note takers record Zoom, Meet and Teams calls with no bot i
 keyword: "ai note taker"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "Is there an AI note taker that doesn't join the call?"
     a: "Yes. Granola records the audio on your own computer, so no bot appears in the call. Otter, Fireflies, Read and Fathom (in a beta for the Mac) also offer desktop recording without their bot, as of 11 December 2026."
@@ -21,7 +21,7 @@ Say you join a client call and the participant list has one name too many: a not
 
 An AI note taker records a meeting, turns the speech into a transcript and usually writes a summary. They come in two kinds. Otter, Fireflies, Fathom and Read send a bot into Zoom, Google Meet or Teams as an extra participant. Granola records the audio on your own computer, so nothing joins the call.
 
-I'm building abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings, so it isn't on this list. We checked every price and feature below on each vendor's own pages on 11 December 2026, and the line between the two kinds is thinner than it looks.
+I'm building abble, a Mac app that gives you quick reads of Claude's long answers and lets you dictate into any app, launching soon. It doesn't record meetings, so it isn't on this list. We checked every price and feature below on each vendor's own pages on 11 December 2026, and the line between the two kinds is thinner than it looks.
 
 ## How the bots work
 
@@ -43,7 +43,7 @@ No bot doesn't mean local, either. [Granola's docs](https://docs.granola.ai/help
 
 [Otter's desktop app](https://otter.ai/integrations/desktop) records with no bot in the meeting, on macOS 13 or later and Windows 10 or later. [Fireflies' desktop app](https://guide.fireflies.ai/articles/6666374717-how-to-record-meetings-without-a-bot-on-the-fireflies-desktop-app) captures system audio on Mac and Windows, and its Chrome extension records Google Meet without the bot. [Fathom](https://www.fathom.ai/features/bot-free-capture) offers it on every plan, including Free, but only as a beta on the Mac (macOS 14.2 or later), with Teams listed as coming soon.
 
-Read's desktop app has a Record button that captures audio with no bot, though Read says those reports don't yet include video, coaching or its deeper metrics. Zoom's My Notes can transcribe calls on other platforms from your computer's audio, as our guide on [how to transcribe a Zoom meeting on a Mac](/blog/zoom-transcription) explains. And [Wispr Flow](https://wisprflow.ai/notetaker), best known for dictation, sells a Notetaker that skips the bot on Mac, Windows and iPhone; we compare Wispr Flow with abble in [abble vs Wispr Flow](/vs/wispr-flow).
+Read's desktop app has a Record button that captures audio with no bot, though Read says those reports don't yet include video, coaching or its deeper metrics. Zoom's My Notes can transcribe calls on other platforms from your computer's audio, as our guide on [how to transcribe a Zoom meeting on a Mac](/blog/zoom-transcription) explains.
 
 So the better question now is where your audio goes, and what it costs.
 

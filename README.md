@@ -1,6 +1,6 @@
 # abble.si
 
-The website for abble: your Mac's notch pings you when your agent needs you, and fn turns your voice into text in any app.
+The website for abble, a Mac app that is launching soon: hold fn and talk in any app, and get a short read of Claude's long answers.
 
 Built with Next.js 16 and React 19. Posts are Markdown files.
 
@@ -21,19 +21,13 @@ content/vs         comparison pages
 public             the app icon and the mascot, in two sizes each
 public/covers      post covers, 720 by 450, in blog and vs folders
 public/banners     post banners, 2240 by 880, in blog and vs folders
-public/og          share image backgrounds, one per topic, plus the notch
-public/apps        Claude's and Grok Build's icons
-public/film        the launch film for the hero, wide and small, and its first frame
-public/meadow      the sky, the flowers and the old computers, our own 3D renders
-public/notch       the notch on a blog banner
-public/panels      the question card on a blog banner
-public/people      early users' photos, one per handle
+public/og          share image backgrounds, one per topic
+public/apps        Claude's icon
+public/meadow      the sky, the field and the flowers, our own 3D renders
 src/app            pages and routes
 src/components     home, blog, layout and ui pieces
-src/lib            content loading, prices, SEO and site details
+src/lib            content loading, SEO and site details
 ```
-
-The download link and the price come from the abble Worker (`GET /price`); its address is in `src/lib/site.js`. The price, the offer and its end date live in the database's `pricing` row, never in the code; pages show the offer while it runs and drop it within 5 minutes of the end date. Contact and refund claims go to `SITE.email`.
 
 ## Writing a post
 
@@ -59,7 +53,7 @@ Clusters are listed in `src/lib/content.js`. Add a cover to `public/covers/blog/
 
 ## Tracking
 
-Mixpanel, in `src/lib/track.js`. It runs only where `NEXT_PUBLIC_MIXPANEL` (the project token) is set, which is production. Pages, clicks, scrolls and page exits are recorded on their own; the named events are Install Clicked, Command Copied, App Downloaded, Checkout Started, Purchase Completed, Film Sound On, Film Finished, Link Emailed and Support Emailed. Everything after `?` in an address is dropped except `ref` and `utm_`, so checkout details never reach it.
+Mixpanel, in `src/lib/track.js`. It runs only where `NEXT_PUBLIC_MIXPANEL` (the project token) is set, which is production. Pages, clicks, scrolls and page exits are recorded on their own; the one named event is Support Emailed. Everything after `?` in an address is dropped except `ref` and `utm_`.
 
 ## Deploy
 

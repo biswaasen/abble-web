@@ -5,7 +5,7 @@ description: "How to get a Zoom transcription on a Mac: which plans save a trans
 keyword: "zoom transcription"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "Can you get a Zoom transcript on the free plan?"
     a: "Not one you can save. Zoom's free Basic plan has live captions, but since May 2026 they can't be saved, and the meeting transcript and cloud recording transcripts need Pro or higher. Basic does include AI meeting summaries for 3 hosted meetings a month."
@@ -21,7 +21,7 @@ Say you finish a Zoom call with a client and want to check exactly what they sai
 
 You can transcribe a Zoom meeting on a Mac with Zoom's own tools or with a separate app. Zoom transcription you can keep needs a paid plan (Pro is $14.16 a user a month billed yearly), and the host has to turn it on. The free Basic plan only has live captions, which you can no longer save. If you're on Basic or aren't the host, use an [AI note taker](/blog/ai-note-taker) instead.
 
-I'm building abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings. Everything about Zoom here is from its own support and pricing pages, which we checked on 11 December 2026.
+I'm building abble, a Mac app that gives you quick reads of Claude's long answers and lets you dictate into any app, launching soon. It doesn't record meetings. Everything about Zoom here is from its own support and pricing pages, which we checked on 11 December 2026.
 
 ## What Zoom gives you on each plan
 

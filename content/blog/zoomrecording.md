@@ -5,7 +5,7 @@ description: "How to record a Zoom meeting on a Mac: local and cloud recording, 
 keyword: "how to record zoom meeting on mac"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "Can you record a Zoom meeting on the free plan?"
     a: "Yes, to your computer. Zoom's free Basic plan includes local recording in the desktop app for Mac, Windows and Linux. Cloud recording needs a licensed user on a Pro, Business or Enterprise account, and Basic meetings are limited to 40 minutes."
@@ -23,7 +23,7 @@ The call starts in two minutes, someone has asked you to record it, and the Reco
 
 So how do you record a Zoom meeting on a Mac? In the Zoom desktop app, **click Record in the meeting controls and choose Record on this Computer**. That works on the free Basic plan, and the files land in a Zoom folder inside Documents once the meeting ends. Recording to the cloud needs a paid plan, and if you're not the host, you need the host's permission. If what you need is the words rather than the video, a transcript may serve you better, and our guide to [AI note takers that don't join your call](/blog/ai-note-taker) covers that.
 
-I checked everything below on Zoom's own support and pricing pages and in Apple's Mac guide on 11 December 2026. I'm building abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings.
+I checked everything below on Zoom's own support and pricing pages and in Apple's Mac guide on 11 December 2026. I'm building abble, a Mac app that gives you quick reads of Claude's long answers and lets you dictate into any app, launching soon. It doesn't record meetings.
 
 ## Record to your Mac
 

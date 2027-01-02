@@ -5,7 +5,7 @@ description: "Which free speech to text apps are good: Apple Dictation, Windows 
 keyword: "speech to text app free"
 cluster: "apps"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "Is there a free speech to text app?"
     a: "Yes, and you probably have one already. Macs have Dictation, Windows 11 has voice typing (Windows key + H), Google Docs has voice typing and Android has Gboard. On a Mac, Superwhisper and Spokenly also have free plans with no word cap when they run speech models on your computer."
@@ -25,7 +25,7 @@ The best free speech to text app is usually already on your device: Dictation on
 
 ## How I judged them
 
-I didn't run accuracy tests for this post. I read each vendor's own pricing and help pages on 11 December 2026 and checked three things: is there a cap, where does your audio go, and does it type where you work. abble is our app, so weigh what I say about it with that in mind.
+I didn't run accuracy tests for this post. I read each vendor's own pricing and help pages on 11 December 2026 and checked three things: is there a cap, where does your audio go, and does it type where you work. We're making a Mac app with dictation too, abble, which isn't out yet and isn't on this list.
 
 Accuracy depends on your voice, your microphone and your vocabulary, so try two or three of these with the words you type every day.
 
@@ -50,8 +50,6 @@ Four of these come with something you already use. For the apps, what matters mo
 It comes with macOS. Turn it on in System Settings > Keyboard > Dictation, then press the Microphone key, your Dictation shortcut or Edit > Start Dictation, and talk. [Apple's guide](https://support.apple.com/guide/mac-help/mh40584/mac) says you can dictate text of any length without a timeout. It stops when it hears nothing for 30 seconds.
 
 On 11 December 2026, Apple's [feature availability page](https://www.apple.com/macos/feature-availability/#dictation) listed 63 languages and regions for Dictation, and 48 that run on the Mac once a speech model has downloaded. Keyboard settings show if your general dictation is processed on your device.
-
-If you're wondering where it stops being enough, we compared it with our app in [Apple Dictation vs abble](/vs/apple-dictation).
 
 ## Windows voice typing works anywhere you can type
 
@@ -97,7 +95,7 @@ On a Mac, start with Apple Dictation. If you want a key you hold in any app, you
 
 If you need any of these to work with no internet, read our guide to [offline speech to text on a Mac](/blog/offline-speech-to-text) before you rely on it. For phones and Windows, see our list of [the best voice to text apps](/blog/voice-to-text-app).
 
-abble has no free plan, so it isn't on this list: it costs {price} once, with a 7 day money back guarantee. If your post about abble on X hits 1k views, you [get it all back](/refund#x). If you're on a recent Apple silicon Mac and also want Claude Code in the notch, you can [download abble](/#install). And when you're ready to pay for something better, [the best dictation software](/blog/best-dictation-software) compares the paid apps.
+And when you're ready to pay for something better, [the best dictation software](/blog/best-dictation-software) compares the paid apps.
 
 ## Sources
 

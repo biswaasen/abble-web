@@ -6,7 +6,7 @@ description: "How accurate is lip reading AI? What the best open models score on
 keyword: "lip reading ai"
 cluster: "silent"
 date: "2026-12-11"
-updated: "2026-12-14"
+updated: "2027-01-02"
 faqs:
   - q: "How accurate is lip reading AI?"
     a: "The best open model, FLARE-LLM from October 2026, scores 13.2% word error rate on clean, voiced TED clips and 34.3% on varied online video. Open source webcam apps report about 31% word error rate from lips alone."
@@ -86,7 +86,7 @@ For real work, today's quiet option is still your voice, kept low. Whispering in
 
 Next, we'll test silent replies to real agent questions. That means 10 to 20 people mouthing answers to the questions Claude Code actually asks, with the agent's own options as the candidate list. My pass mark is the right first guess 95% of the time, on sets of about 10. The full plan is in [our silent speech research](/blog/silent-speech).
 
-Until then, abble does the spoken version. You [talk to Claude Code](/blog/claude-code-voice) by holding fn, and answer its questions from the notch. You can [download it](/#install). No account needed: it's {price} once, with a 7 day money back guarantee.
+Until then, there's the spoken version: [talk to Claude Code](/blog/claude-code-voice) while you hold a key.
 
 ## Sources
 

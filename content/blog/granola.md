@@ -5,7 +5,7 @@ description: "The best Granola AI alternatives: Notion, Jamie, Wispr Flow, Fatho
 keyword: "granola ai alternatives"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "Does Granola use a bot?"
     a: "No. Granola's docs say the desktop app captures audio directly from your device, so no bot joins your call. The audio goes to Granola's transcription provider in real time and isn't saved afterwards."
@@ -21,7 +21,7 @@ Granola got the hard part right. You jot rough lines during a call, and later it
 
 The best Granola AI alternatives are Notion, Jamie and Wispr Flow's Notetaker if you want AI notes with no bot, Fathom and Otter if you'd like a bot for some calls and none for others, and MacWhisper if you want the audio to stay on your Mac.
 
-I'm building abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings, so it isn't on this list. We checked every fact below on each vendor's own pages on 11 December 2026, and our guide to [AI note takers that don't join your call](/blog/ai-note-taker) has the wider picture.
+I'm building abble, a Mac app that gives you quick reads of Claude's long answers and lets you dictate into any app, launching soon. It doesn't record meetings, so it isn't on this list. We checked every fact below on each vendor's own pages on 11 December 2026, and our guide to [AI note takers that don't join your call](/blog/ai-note-taker) has the wider picture.
 
 ## What Granola does well, and where it falls short
 
@@ -71,7 +71,7 @@ Wispr Flow is a dictation app first, and its [Notetaker](https://wisprflow.ai/no
 
 Free includes dictation with a weekly allowance. Pro is $15 a month, or $12 billed yearly, for unlimited dictation and Notetaker history, on Wispr's [pricing page](https://wisprflow.ai/pricing). Paid yearly, that's less than Granola Business, and dictation is Wispr's main product, not a beta.
 
-Both run in the cloud, though. Wispr's [help centre](https://docs.wisprflow.ai/articles/3467817258-security-and-compliance-faq) says uploaded meeting audio is kept for 7 days, then deleted, while transcripts and summaries stay. More in [whether Wispr Flow is safe](/blog/is-wispr-flow-safe) and [abble vs Wispr Flow](/vs/wispr-flow).
+Both run in the cloud, though. Wispr's [help centre](https://docs.wisprflow.ai/articles/3467817258-security-and-compliance-faq) says uploaded meeting audio is kept for 7 days, then deleted, while transcripts and summaries stay.
 
 ## A bot for some calls, none for others
 

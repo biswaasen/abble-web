@@ -5,7 +5,7 @@ description: "Cursor voice mode, now in Grok Build: the dictation shortcuts, liv
 keyword: "cursor voice mode"
 cluster: "agents"
 date: "2026-12-11"
-updated: "2026-12-23"
+updated: "2027-01-02"
 faqs:
   - q: "Does Cursor have a voice mode?"
     a: "Yes, two kinds. Dictation, which Cursor first called Voice Mode, turns your speech into text in the chat input, and voice chat is a live spoken call with the agent, which answers out loud. Both are still there now that Cursor is called Grok Build."
@@ -16,7 +16,7 @@ faqs:
   - q: "Can I use Cursor voice chat with an API key?"
     a: "No. The docs say you need to be signed in to an account, and sessions that use an API key can't start voice chat. It's also unavailable for teams that use a custom LLM gateway, enforce Private Inference or allow only first party models."
   - q: "Can abble answer Cursor's agent for me?"
-    a: "Not its own approval prompts. abble lets you hold fn and dictate into Cursor's chat, editor and terminal, and Claude Code's cards work in Cursor's terminal. Add abble to Cursor as an MCP server, and its agent can also ask you a question in the notch when it needs you."
+    a: "No. abble, our Mac app that launches soon, lets you hold fn and dictate into Cursor's chat, editor and terminal. It doesn't answer the agent's approval prompts."
 ---
 
 Say you're in Cursor with an empty agent chat, and the change you want takes a paragraph to explain: which route, which client to reuse, where the limit should live. Typing all that is the slow part.
@@ -66,19 +66,13 @@ Apple says you can dictate anywhere you can type, which includes Cursor's chat i
 
 It's free, and for many languages Apple processes it on the Mac. It stops by itself after 30 seconds without speech, which can catch you out when you pause to read code. Our guide to [using dictation on a Mac](/blog/how-to-use-dictation-on-mac) covers setup.
 
-abble is the other route, and it's ours, so weigh this part with that in mind. You hold fn, talk and let go, and the text lands wherever your cursor is: the agent's chat, a code comment, a commit message, a pull request description or the integrated terminal. It works the same in every other app.
+A dictation app is the other route. We're making one called abble, launching soon: you hold fn, talk and let go, and the text lands wherever your cursor is: the agent's chat, a code comment, a commit message, a pull request description or the integrated terminal. It works the same in every other app.
 
-It turns your speech into text on the Mac, with Apple's speech engine as a backup, so dictation works with no connection and the audio never leaves your Mac. Fix a file or function name once it's typed, and abble learns the spelling.
-
-It's Mac only and needs macOS 26 or later on Apple silicon. abble costs {price} once, with no subscription and a 7 day money back guarantee.
+It turns speech into text in the cloud, so it needs a connection. Fix a file or function name once it's typed, and abble learns the spelling.
 
 ## If you run Claude Code inside Cursor
 
-Many people run Claude Code in Cursor's integrated terminal. abble connects to Claude Code through its hooks, so while Claude works, its questions, permission requests and plans drop from the MacBook notch as cards over whatever app you're in. You answer with a click, or hold fn and say it: "go ahead", "use the second option", or a longer instruction.
-
-Risky or destructive commands still need a click. Several requests queue up ("1 of 3") with a badge on the notch, and a "Claude finished" pill shows when it's done.
-
-Cursor's own agent can ask you in the notch too, once you [connect it with one command](/support#agents). It decides when to ask, and abble doesn't read or answer Cursor's own approval prompts. For those, answer in Cursor.
+Many people run Claude Code in Cursor's integrated terminal. Its answers can be long, so abble opens a short version of each one by itself and can read it aloud. It doesn't answer Claude's or Cursor's approval prompts. For those, answer in the window that asks.
 
 ## An example prompt
 
@@ -90,17 +84,17 @@ Most people speak far faster than they type, and our post on [average typing spe
 
 ## Which one I'd use
 
-|  | Cursor dictation | Cursor voice chat | macOS Dictation | abble |
-|---|---|---|---|---|
-| Where it works | Cursor's chat input | Agents Window, IDE, web, iOS | Any text field | Any text field on the Mac |
-| Talks back | No | Yes | No | No |
-| Answers agent prompts | No | A conversation with it | No | Claude Code's only, from the notch |
-| Where audio goes | Not stated in the docs | Grok Voice, zero retention with Privacy Mode | On the Mac in many languages | On the Mac |
-| Needs | Cursor | Sign in, not an API key | Nothing extra | macOS 26, Apple silicon |
+|  | Cursor dictation | Cursor voice chat | macOS Dictation |
+|---|---|---|---|
+| Where it works | Cursor's chat input | Agents Window, IDE, web, iOS | Any text field |
+| Talks back | No | Yes | No |
+| Answers agent prompts | No | A conversation with it | No |
+| Where audio goes | Not stated in the docs | Grok Voice, zero retention with Privacy Mode | On the Mac in many languages |
+| Needs | Cursor | Sign in, not an API key | Nothing extra |
 
 If you only want to speak prompts to Cursor's agent, its own dictation is already there and costs nothing extra. If you'd rather talk things through and hear progress, try voice chat. If you want one key for the chat, the editor, the terminal and every other app, use macOS Dictation or a dictation app. Our roundup of [the best dictation software](/blog/best-dictation-software) compares them.
 
-For the wider picture, see [voice coding in 2027](/blog/voice-coding). For Claude Code, start with [how to talk to Claude Code with your voice](/blog/claude-code-voice). And to hold fn and talk into Cursor on your Mac, [download abble](/#install). No account needed: it's {price} once, with a 7 day money back guarantee.
+For the wider picture, see [voice coding in 2027](/blog/voice-coding). For Claude Code, start with [how to talk to Claude Code with your voice](/blog/claude-code-voice).
 
 ## Sources
 

@@ -5,7 +5,7 @@ description: "Voice coding in 2027: Talon's spoken commands compared with talkin
 keyword: "voice coding"
 cluster: "agents"
 date: "2026-12-11"
-updated: "2026-12-23"
+updated: "2027-01-02"
 faqs:
   - q: "What is voice coding?"
     a: "Voice coding is writing software by speaking instead of typing. With a command tool like Talon you speak letters, symbols and editing commands. With an AI coding agent such as Claude Code, Codex or Grok Build (formerly Cursor), you describe the change in plain sentences and the agent writes the code."
@@ -16,7 +16,7 @@ faqs:
   - q: "Is talking faster than typing for coding?"
     a: "For prompts in plain language, usually. In a study by researchers at Stanford, the University of Washington and Baidu, people entered English text by speech at 153 words per minute against 52 on a phone keyboard, corrections included. For exact symbols and small edits, a keyboard or Talon's commands are more precise."
   - q: "Does abble work with Codex and Grok Build (formerly Cursor)?"
-    a: "You can hold fn and dictate into Codex, Grok Build or any other app on your Mac. Claude Code's questions, permission requests and plans come to the notch as cards by themselves. Codex and Grok Build's agent can send you a card too, once you add abble to them as an MCP server."
+    a: "Its dictation will work in Codex, Grok Build and any other app on your Mac: hold fn, talk and let go. Its quick reads are for Claude's answers only. abble is launching soon."
 ---
 
 Say "air bat cap" to a Mac running Talon and it types `abc`. Say "add a retry with backoff to the upload function and test it" to Claude Code and it edits the files. Both are voice coding, and they have very little in common.
@@ -73,13 +73,11 @@ Dictation gives you text to read before you send it, which suits a detailed prom
 
 Agents stop and wait. Claude Code asks permission to run commands, asks multiple choice questions, and shows plans for approval. A spoken prompt doesn't help if you then go back to the terminal for every "can I run this?"
 
-That's the part abble handles. Claude Code's questions, permission requests and plans drop from the MacBook notch as cards, and you click or hold fn and say the answer. Risky or destructive commands still need a click. Requests queue up ("1 of 3") with a badge on the notch, and a "Claude finished" pill tells you when it's done.
+For now, you answer those in the window that asks. What you can make shorter is the reading: abble, the app we're making, opens a short version of each of Claude's long answers and can read it aloud.
 
-It works through Claude Code's hooks, in Terminal or in Grok Build's or VS Code's terminal. Codex, Grok Build's own agent and others can ask you in the notch too, once you [connect them with one command](/support#agents). They choose when to ask: abble doesn't read or answer their own approval prompts.
+It does dictation too. Hold fn, talk and let go, and the text lands in Terminal, the Codex composer, Grok Build's chat, a code comment or a commit message. It turns speech into text in the cloud, so it needs a connection. abble is launching soon.
 
-For everything else, abble is dictation. Hold fn, talk and let go, and the text lands in Terminal, the Codex composer, Grok Build's chat, a code comment or a commit message. It turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so it works offline. Fix a name or a code term once it's typed, and abble learns the spelling. The audio, the words it learns and text from your screen never leave the Mac.
-
-It isn't hands free, since you hold a key while you talk, and it's Mac only, on macOS 26 or later with Apple silicon. It costs {price} once, with the notch cards included, no subscription and a 7 day money back guarantee.
+It isn't hands free, since you hold a key while you talk, and it's Mac only, on macOS 26 or later with Apple silicon.
 
 ## An example prompt
 
@@ -89,9 +87,9 @@ With Talon you'd write that fix yourself, command by command. With the agent, th
 
 ## Which approach suits you?
 
-If you can't or shouldn't use a keyboard and mouse, start with Talon. If you mostly direct agents on a Mac, use hold to talk dictation for prompts, plus your agent's own voice features. If you like to think out loud, try Codex's ChatGPT Voice or Grok Build's voice chat, which talk back. If you run long Claude Code sessions and switch away, the notch cards save trips back to the terminal.
+If you can't or shouldn't use a keyboard and mouse, start with Talon. If you mostly direct agents on a Mac, use hold to talk dictation for prompts, plus your agent's own voice features. If you like to think out loud, try Codex's ChatGPT Voice or Grok Build's voice chat, which talk back.
 
-Whatever you use, lead with the outcome, name the file, function and test, read before you send, and approve risky commands by hand. To go deeper, see [our Claude Code voice guide](/blog/claude-code-voice). To try the notch cards, [download abble](/#install). No account needed: it's {price} once, with a 7 day money back guarantee.
+Whatever you use, lead with the outcome, name the file, function and test, read before you send, and approve risky commands by hand. To go deeper, see [our Claude Code voice guide](/blog/claude-code-voice).
 
 ## Sources
 

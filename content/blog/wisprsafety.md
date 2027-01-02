@@ -5,7 +5,7 @@ description: "Is Wispr Flow safe? Where your audio, screen text and transcripts 
 keyword: "is wispr flow safe"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "Is Wispr Flow safe to use?"
     a: "For everyday writing, yes, by the standards of cloud software. It encrypts data in transit and at rest, holds a SOC 2 Type II report, lets you switch off model training and storage, and promises not to sell your data. Every dictation is still transcribed in the cloud in the US, and on Free and Pro plans model training is on until you turn it off."
@@ -16,14 +16,14 @@ faqs:
   - q: "Does Wispr Flow use my voice to train its AI?"
     a: "Only if Improve the model for everyone is on, which Wispr's help centre says is the default for Free and Pro and locked off for Growth and Enterprise. Wispr says its outside AI providers don't train on your data. A dictation you report to Wispr can be used for training even with sharing off."
   - q: "Does Wispr Flow work offline?"
-    a: "No. Wispr's help centre says transcription needs an internet connection, and its security page says there is no offline version. abble, the Mac app we make, turns speech into text on the Mac, so it works offline."
+    a: "No. Wispr's help centre says transcription needs an internet connection, and its security page says there is no offline version."
 ---
 
 Say you're a lawyer dictating a quick note about a client into Slack. Before the words appear, the audio has gone to Wispr's servers in the US, with the app's name and, by default, some of the text on your screen.
 
 Is Wispr Flow safe? For everyday writing, **yes, by the standards of cloud software**. It encrypts your data, holds a SOC 2 Type II report, says it never sells your data, and lets you opt out of model training. But every word you dictate goes to the cloud, and on the Free and Pro plans your recordings can be used to improve Wispr's models until you switch that off.
 
-I'm building abble, a rival Mac dictation app, and our guide to [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives) covers the other options. Here I've stuck to Wispr's own words: its privacy policy, security page, Trust Center and help centre, read on 11 December 2026 and linked where I use them.
+I'm building abble, a Mac app with dictation that launches soon, and our guide to [the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives) covers the other options. Here I've stuck to Wispr's own words: its privacy policy, security page, Trust Center and help centre, read on 11 December 2026 and linked where I use them.
 
 ## Where your audio goes
 
@@ -81,13 +81,7 @@ And don't report a dictation that contains anything private.
 
 ## How abble handles your voice
 
-abble is the Mac dictation app we make. You hold fn and talk, and the text lands in any app. abble turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so dictation works offline and the audio never leaves your Mac.
-
-Your vocabulary list and learned words stay on your Mac too. abble has no accounts, and its server keeps your purchase, never your text or audio.
-
-abble is behind in places. Wispr Flow cleans up filler words and spoken corrections today, and abble's version is only planned. Wispr runs on Mac, Windows, iPhone and Android, while abble is Mac only and needs macOS 26 or later on Apple silicon.
-
-abble costs {price} once, with no subscription and a 7 day money back guarantee, against $15 a month for Wispr Flow Pro. Our [Wispr Flow pricing guide](/blog/wispr-flow-pricing) has every plan, and [abble vs Wispr Flow](/vs/wispr-flow) puts the two side by side. You can also go back to [our list of Wispr Flow alternatives](/blog/wispr-flow-alternatives), or [download abble](/#install), with a 7 day money back guarantee.
+abble, the Mac app we're making, turns speech into text in the cloud too, with Groq. It records only while you hold fn, and your history stays on your Mac. Our [privacy page](/privacy) says what is sent.
 
 ## Sources
 

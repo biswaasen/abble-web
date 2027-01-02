@@ -6,7 +6,7 @@ description: "Can you talk to AI agents on a Mac without being heard, using only
 keyword: "silent speech"
 cluster: "silent"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 featured: true
 faqs:
   - q: "Can you dictate silently on a Mac today?"
@@ -37,7 +37,7 @@ What surprised me was how whispers fail. They mostly aren't misheard. They vanis
 
 The same Whisper model, on a private server, scored 10.1% WER when its voice detector only trimmed the audio. It scored 51.4% when the detector discarded what it judged to be silence, and 80.7% behind a voice gate in the app.
 
-On a Mac, a whisper passes three gates tuned for voiced speech: the earbuds' firmware, macOS voice processing (Voice Isolation and automatic gain control), and the app's or vendor's detector for when you start and stop talking. Holding a key removes the last one. In abble you hold fn, so everything between press and release gets transcribed. I chose that for dictation, and it matters more for whispers.
+On a Mac, a whisper passes three gates tuned for voiced speech: the earbuds' firmware, macOS voice processing (Voice Isolation and automatic gain control), and the app's or vendor's detector for when you start and stop talking. Holding a key removes the last one. In abble, the app we're making, you hold fn, so everything between press and release gets transcribed. I chose that for dictation, and it matters more for whispers.
 
 ## How quiet is private?
 
@@ -98,7 +98,7 @@ Each early experiment has a kill criterion. If no common mic reaches about 10% W
 
 Some of this rests on thin evidence, like late 2026 preprints and Lipflow's own figures. I also can't yet say whether AirPods gate out whispers, or how gpt-4o-transcribe, Parakeet, Voxtral and Apple's own dictation handle them. Nor do I know whether an app can turn off Center Stage for its own capture, or how comfortable people will be mouthing at a webcam.
 
-If you need quiet today, whisper close to the mic into an app that records while you hold a key. For real silence, nothing on a Mac does it yet. We'll publish what we find. Until then, abble does the spoken version: [hold fn to dictate into any app](/blog/how-to-use-dictation-on-mac) and answer Claude Code from the notch. You can [download it](/#install). No account needed: it's {price} once, with a 7 day money back guarantee.
+If you need quiet today, whisper close to the mic into an app that records while you hold a key. For real silence, nothing on a Mac does it yet. We'll publish what we find. Until then, there's the spoken version: [dictation on a Mac](/blog/how-to-use-dictation-on-mac).
 
 ## Sources
 

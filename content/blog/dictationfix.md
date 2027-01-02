@@ -5,7 +5,7 @@ description: "Mac dictation not working? The fixes in the order I'd try them: th
 keyword: "dictation not working on mac"
 cluster: "mac"
 date: "2026-12-11"
-updated: "2026-12-23"
+updated: "2027-01-02"
 faqs:
   - q: "Why did dictation suddenly stop working on my Mac?"
     a: "Usually a setting changed: a different shortcut, a different microphone after you connected headphones, or the wrong dictation language. Check each one in System Settings > Keyboard > Dictation. Also check Voice Control, because standard Dictation isn't available while it's on."
@@ -107,9 +107,9 @@ Some problems aren't faults. Apple Dictation stops after 30 seconds of silence a
 
 My advice is to fix the settings first and give the free tool a fair run. If its limits still slow you down, a dictation app may suit you better.
 
-We make one called abble. You hold fn to dictate into any app, and it listens for as long as you hold the key, up to 10 minutes, however long you pause. It turns speech into text on the Mac, with Apple's speech engine as a backup, so it works with no connection, and it learns the names you fix. It needs macOS 26 or later on Apple silicon.
+abble is our Mac app, and it's launching soon. Hold fn in any app, talk and let go, and your words are typed where the cursor is, for as long as you hold the key, up to 10 minutes. It also gives you a short version of Claude's long answers and can read it aloud. It turns speech into text in the cloud, so it needs a connection, and it will need macOS 26 or later on Apple silicon.
 
-You can [download it](/#install) for {price} once, with a 7 day money back guarantee, or read our comparison of [when the free Apple Dictation is enough](/vs/apple-dictation). Coming from Dragon? See [what to use now that Dragon for Mac is gone](/blog/dragon-for-mac-alternatives). For everything else about Dictation itself, from voice commands to languages, see [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac).
+Coming from Dragon? See [what to use now that Dragon for Mac is gone](/blog/dragon-for-mac-alternatives). For everything else about Dictation itself, from voice commands to languages, see [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac).
 
 ## Sources
 

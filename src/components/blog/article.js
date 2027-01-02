@@ -1,19 +1,17 @@
 import Link from 'next/link';
-import AppleMark from '@/components/ui/applemark';
 import Faq from '@/components/ui/faq';
 import Banner from '@/components/blog/banner';
 import Scene from '@/components/ui/scene';
 import PostCard from '@/components/blog/postcard';
-import Priceline from '@/components/ui/priceline';
 import { CLUSTERS, getAll, niceDate, pathOf } from '@/lib/content';
 import { JsonLd, breadcrumbJsonLd } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 
 export default async function Article({ post }) {
   const path = pathOf(post);
-  const section = post.kind === 'vs' ? { name: 'Compare', path: '/vs' } : { name: 'Blog', path: '/blog' };
+  const section = { name: 'Blog', path: '/blog' };
   const updated = post.updated || post.date;
-  const all = [...(await getAll('blog')), ...(await getAll('vs'))].filter((p) => p.key !== post.key);
+  const all = [...getAll('blog'), ...getAll('vs')].filter((p) => p.key !== post.key);
   const related = [...all.filter((p) => p.cluster === post.cluster), ...all.filter((p) => p.cluster !== post.cluster)].slice(0, 3);
 
   const article = {
@@ -58,7 +56,7 @@ export default async function Article({ post }) {
           </span>
         </div>
         </div>
-        <Scene name="field" eager />
+        <Scene />
       </header>
 
       <div className="wrap article-banner">
@@ -79,12 +77,8 @@ export default async function Article({ post }) {
           <aside className="callout">
             <img src="/mascot.png" alt="" width="64" height="64" />
             <div>
-              <h3>talk to <em>Claude Code</em>. type less everywhere else.</h3>
-              <p>abble pings you in the notch when your agent needs you. answer with a click, or hold fn and talk.</p>
-              <div className="callout-go">
-                <a href="/#install" className="gbtn sm"><AppleMark size={15} />install abble<span className="go" aria-hidden="true">→</span></a>
-                <span className="needs"><Priceline /> {SITE.needs}.</span>
-              </div>
+              <h3>hold fn and talk in <em>any app</em>.</h3>
+              <p>let go, it&rsquo;s typed. and when Claude writes a lot, abble tells you what matters. launching soon.</p>
             </div>
           </aside>
         </div>

@@ -5,7 +5,7 @@ description: "Assistive technology for dyslexia, from dictation to text to speec
 keyword: "assistive technology for dyslexia"
 cluster: "work"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "What assistive technology helps with dyslexia?"
     a: "The common tools are dictation (speech to text), text to speech, spell checking and word prediction, and reading views that change fonts, spacing and colours. The British Dyslexia Association's workplace guidance lists speech to text software, screen reading software, mind mapping software and spell checkers among typical adjustments."
@@ -23,7 +23,7 @@ In its guide for employers, the British Dyslexia Association makes a point I did
 
 Assistive technology for dyslexia mostly means four kinds of tools: dictation, which types what you say; text to speech, which reads text aloud; spelling help and word prediction; and reading views that change how text looks. Macs, Windows PCs, iPhones, Android phones and Chromebooks all include them. Talking can also be quick: in one lab study, people entered text by voice about three times faster than on a phone keyboard ([Ruan and others, 2017](https://faculty.washington.edu/wobbrock/pubs/ubicomp-17.pdf)), which I cover in [average typing speed vs speaking speed](/blog/average-typing-speed).
 
-I'm building abble, a Mac dictation app, so I'm not neutral about dictation. abble is ours, and it's one option among several here; the free tools come first. I read Apple's, Microsoft's and Google's own help pages and the British Dyslexia Association's guidance on 11 December 2026. I'm not a dyslexia specialist, and nothing here is medical or educational advice.
+I'm building abble, a Mac app with dictation, so I'm not neutral about dictation. The free tools come first here. I read Apple's, Microsoft's and Google's own help pages and the British Dyslexia Association's guidance on 11 December 2026. I'm not a dyslexia specialist, and nothing here is medical or educational advice.
 
 ## What the British Dyslexia Association suggests
 
@@ -79,9 +79,9 @@ That costs nothing and needs no new app. If one step doesn't suit you, swap it: 
 
 ## Where abble fits
 
-abble is the Mac app we make. Hold fn anywhere, talk, let go, and the text lands in whatever app you're using. It turns your speech into text on your Mac, with Apple's speech engine as a backup, so it works with no connection and the audio never leaves your Mac. It's Mac only, for macOS 26 or later on Apple silicon. It costs {price} once, with a 7 day money back guarantee, and there's no subscription.
+abble is our Mac app, and it's launching soon. Hold fn in any app, talk and let go, and your words are typed where the cursor is, for as long as you hold the key, up to 10 minutes. It also gives you a short version of Claude's long answers and can read it aloud. It turns speech into text in the cloud, so it needs a connection, and it will need macOS 26 or later on Apple silicon.
 
-Of the four kinds of tools above, it only does dictation. It doesn't read text aloud, and it doesn't tidy your wording for you yet; that's planned. If Apple's own Dictation already works for you, you may not need it. If you'd like to try it, you can [download it](/#install). For other options, our roundups of [the best dictation software](/blog/best-dictation-software) and [voice to text apps for Mac, iPhone and Windows](/blog/voice-to-text-app) cover free and paid picks.
+Of the four kinds of tools above, it only does dictation. It doesn't read text aloud, and it doesn't tidy your wording for you yet; that's planned. If Apple's own Dictation already works for you, you may not need it. For other options, our roundups of [the best dictation software](/blog/best-dictation-software) and [voice to text apps for Mac, iPhone and Windows](/blog/voice-to-text-app) cover free and paid picks.
 
 ## What I'd do
 

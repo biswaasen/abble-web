@@ -3,50 +3,27 @@ import { SITE } from '@/lib/site';
 
 const COLS = [
   {
-    title: 'abble',
-    links: [
-      ['/#agents', 'Agents'],
-      ['/#dictation', 'Dictation'],
-      ['/pricing', 'Pricing'],
-      ['/teams', 'Teams'],
-      ['/#install', 'Install'],
-    ],
-  },
-  {
-    title: 'Compare',
-    links: [
-      ['/vs/wispr-flow', 'abble vs Wispr Flow'],
-      ['/vs/superwhisper', 'abble vs Superwhisper'],
-      ['/vs/superwhisper-vs-wispr-flow', 'Superwhisper vs Wispr Flow'],
-      ['/blog/wispr-flow-alternatives', 'Wispr Flow alternatives'],
-      ['/blog/wispr-flow-pricing', 'Wispr Flow pricing'],
-    ],
-  },
-  {
     title: 'Guides',
     links: [
       ['/blog/how-to-use-dictation-on-mac', 'Dictation on a Mac'],
-      ['/blog/best-dictation-software', 'Best dictation software'],
       ['/blog/claude-code-voice', 'Talk to Claude Code'],
-      ['/blog/silent-speech', 'Silent speech research'],
+      ['/blog/best-dictation-software', 'Best dictation software'],
+      ['/vs/superwhisper-vs-wispr-flow', 'Superwhisper vs Wispr Flow'],
     ],
   },
   {
-    title: 'Company',
+    title: 'abble',
     links: [
       ['/blog', 'Blog'],
-      ['/vs', 'Comparisons'],
+      ['/support', 'Support'],
       ['/privacy', 'Privacy'],
       ['/terms', 'Terms'],
-      ['/refund', 'Refunds'],
-      ['/support', 'Support'],
-      [SITE.hunt, 'Product Hunt'],
       [`mailto:${SITE.email}`, SITE.email],
     ],
   },
 ];
 
-export default function Footer({ price }) {
+export default function Footer() {
   return (
     <footer className="foot">
       <div className="wrap foot-in">
@@ -55,11 +32,7 @@ export default function Footer({ price }) {
             <img src="/mascot96.png" alt="" width="32" height="32" />
             abble
           </Link>
-          <p className="foot-line">talk to <em>Claude Code</em>.<br /> type less everywhere else.</p>
-          <div className="foot-go">
-            <a className="act white" href="/buy">buy · {price}</a>
-            <a className="act" href="/#install">install</a>
-          </div>
+          <p className="foot-line">launching <em>soon</em>.</p>
         </div>
         <nav className="foot-cols" aria-label="Footer">
           {COLS.map((c) => (
@@ -76,7 +49,7 @@ export default function Footer({ price }) {
       </div>
       <div className="wrap foot-base">
         <span>© {new Date().getFullYear()} abble. made by {SITE.founder}.</span>
-        <span>needs {SITE.requirements}.</span>
+        <span>for {SITE.requirements}.</span>
       </div>
     </footer>
   );

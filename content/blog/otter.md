@@ -5,7 +5,7 @@ description: "Otter.ai alternatives with and without a bot in your call: Fathom,
 keyword: "otter ai alternatives"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "What is the best free alternative to Otter.ai?"
     a: "Fathom's free plan lists unlimited recordings and transcripts with AI summaries, using its bot or, in a beta on the Mac, no bot. Fireflies' free plan has unlimited transcription with limited AI summaries and 400 minutes of storage, and Granola's free Basic plan keeps 30 days of meeting history. All were checked on 11 December 2026."
@@ -21,7 +21,7 @@ Say your calls on Otter's free plan keep getting cut off at 30 minutes. Or a cli
 
 The best Otter.ai alternatives are Fathom, Fireflies and Read if you don't mind a bot joining your calls, and Granola, Jamie and MacWhisper if you'd rather nothing joined at all.
 
-I'm building abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings, so it isn't on this list. We checked every price and feature below on each vendor's own pages on 11 December 2026. Our guide to [AI note takers that don't join your call](/blog/ai-note-taker) explains how bot and botless tools differ.
+I'm building abble, a Mac app that gives you quick reads of Claude's long answers and lets you dictate into any app, launching soon. It doesn't record meetings, so it isn't on this list. We checked every price and feature below on each vendor's own pages on 11 December 2026. Our guide to [AI note takers that don't join your call](/blog/ai-note-taker) explains how bot and botless tools differ.
 
 ## Why people leave Otter
 

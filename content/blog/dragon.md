@@ -1,11 +1,11 @@
 ---
 slug: dragon-for-mac-alternatives
 title: "Dragon for Mac is gone: what to use instead"
-description: "Nuance discontinued Dragon for Mac in 2018. The Mac options I'd try now, from free Apple Dictation and Voice Control to Superwhisper, VoiceInk and abble."
+description: "Nuance discontinued Dragon for Mac in 2018. The Mac options I'd try now, from free Apple Dictation and Voice Control to Superwhisper, VoiceInk and MacWhisper."
 keyword: "dragon for mac"
 cluster: "mac"
 date: "2026-12-11"
-updated: "2026-12-23"
+updated: "2027-01-02"
 faqs:
   - q: "Is Dragon still available for Mac?"
     a: "No. Nuance discontinued Dragon Professional Individual for Mac effective 22 October 2018, and its knowledge base says it's no longer available to buy. Nuance's current Dragon products run on Windows, in the cloud with a Windows app, or on iOS and Android."
@@ -19,7 +19,7 @@ faqs:
 
 If you're looking for Dragon for Mac, you've probably found it isn't sold anymore. Nuance stopped selling Dragon Professional Individual for Mac on **22 October 2018**, and the Dragon products it sells today run on Windows, in the cloud with a Windows app, or on phones and tablets.
 
-On a Mac, I'd start with Apple's free Dictation and Voice Control, then look at Superwhisper, VoiceInk, MacWhisper, Wispr Flow and abble. abble is ours, so keep that in mind. Every fact below comes from each company's own pages, checked on 11 December 2026. Our [guide to using dictation on a Mac](/blog/how-to-use-dictation-on-mac) covers the free tool step by step.
+On a Mac, I'd start with Apple's free Dictation and Voice Control, then look at Superwhisper, VoiceInk, MacWhisper and Wispr Flow. We're making a Mac app with dictation too, abble, so keep that in mind. Every fact below comes from each company's own pages, checked on 11 December 2026. Our [guide to using dictation on a Mac](/blog/how-to-use-dictation-on-mac) covers the free tool step by step.
 
 ## What happened to Dragon for Mac
 
@@ -47,7 +47,6 @@ Dragon Anywhere Mobile runs on iOS and Android, in the US and Canada only, and n
 | VoiceInk | $25 to $159, paid once | Yes, with local models |
 | MacWhisper | Free, or Pro for €64 once | Yes |
 | Wispr Flow | Free with a weekly limit, or Pro from $12 a month | No |
-| abble | [{price} once](/pricing) | Yes, on the Mac |
 
 ## Start with what Apple gives you
 
@@ -71,11 +70,11 @@ Google Docs voice typing works in the latest Chrome, Edge and Safari; choose Too
 
 ### Superwhisper
 
-The free plan gives unlimited dictation with local Whisper models, plus custom vocabulary and text replacements, and Superwhisper says nothing you dictate on it leaves your device. Pro costs $8.49 a month, $84.99 a year or $249.99 once, and adds cloud models, AI modes and file transcription. One Pro licence covers unlimited Macs and Windows PCs, plus an iPhone and an Android phone. More in [abble vs Superwhisper](/vs/superwhisper).
+The free plan gives unlimited dictation with local Whisper models, plus custom vocabulary and text replacements, and Superwhisper says nothing you dictate on it leaves your device. Pro costs $8.49 a month, $84.99 a year or $249.99 once, and adds cloud models, AI modes and file transcription. One Pro licence covers unlimited Macs and Windows PCs, plus an iPhone and an Android phone.
 
 ### VoiceInk
 
-VoiceInk suits people who'd rather pay once, as they did for Dragon. Licences cost $25 for one Mac, $39 for two, $49 for three and $159 for ten, with a free trial of 7 days and a money back guarantee for 14. With a local Whisper or Parakeet model, it transcribes on your Mac without an internet connection. It's open source under the GPL v3 and needs macOS 15 or later. See [abble vs VoiceInk](/vs/voiceink).
+VoiceInk suits people who'd rather pay once, as they did for Dragon. Licences cost $25 for one Mac, $39 for two, $49 for three and $159 for ten, with a free trial of 7 days and a money back guarantee for 14. With a local Whisper or Parakeet model, it transcribes on your Mac without an internet connection. It's open source under the GPL v3 and needs macOS 15 or later.
 
 ### MacWhisper
 
@@ -83,27 +82,23 @@ If you used Dragon to transcribe recordings, look here. Drag in a recording and 
 
 ### Wispr Flow
 
-Wispr Flow says it removes filler words, adds punctuation and formats your writing automatically, in more than 100 languages, on Mac, Windows, iPhone, iPad and Android. Its help centre says transcription needs an internet connection. Pro is $15 a month, or $12 a month billed yearly. See [abble vs Wispr Flow](/vs/wispr-flow).
+Wispr Flow says it removes filler words, adds punctuation and formats your writing automatically, in more than 100 languages, on Mac, Windows, iPhone, iPad and Android. Its help centre says transcription needs an internet connection. Pro is $15 a month, or $12 a month billed yearly.
 
 ## abble, the one we make
 
-You hold fn and talk, and the text lands in whatever app you're in. Your speech is turned into text on the Mac, with Apple's speech engine as a backup, so it works offline and the audio never leaves your Mac. It learns the names you fix, and keeps a history of what you dictated.
-
-Claude Code's questions, permission requests and plans drop from the MacBook notch as cards you answer with a click or by voice; risky commands still need a click.
-
-It's a dictation app, not a Voice Control replacement, and it needs macOS 26 or later on Apple silicon. It costs {price} once, with a 7 day money back guarantee. It's yours to keep, with no subscription.
+abble is our Mac app, and it's launching soon. Hold fn in any app, talk and let go, and your words are typed where the cursor is, for as long as you hold the key, up to 10 minutes. It also gives you a short version of Claude's long answers and can read it aloud. It turns speech into text in the cloud, so it needs a connection, and it will need macOS 26 or later on Apple silicon.
 
 ## What a year costs, as an example
 
-Say you dictate on one Mac and want more than the free tools. For a year, VoiceInk is $25 paid once, abble is {price} paid once, Superwhisper Pro is $84.99, and Wispr Flow Pro comes to $144 at $12 a month billed yearly.
+Say you dictate on one Mac and want more than the free tools.
 
 ## What I'd do
 
-If you need to run the Mac by voice, because typing hurts or for accessibility, use Voice Control. If you mostly dictate into apps, start with Apple Dictation, and if it cuts you off or mangles your terms, try Superwhisper's free plan, VoiceInk's trial or abble. For recordings I'd pick MacWhisper. If you also dictate on Windows or your phone, pick Wispr Flow or Superwhisper.
+If you need to run the Mac by voice, because typing hurts or for accessibility, use Voice Control. If you mostly dictate into apps, start with Apple Dictation, and if it cuts you off or mangles your terms, try Superwhisper's free plan or VoiceInk's trial. For recordings I'd pick MacWhisper. If you also dictate on Windows or your phone, pick Wispr Flow or Superwhisper.
 
 If you want Dragon itself, the closest you'll get on Apple hardware is Dragon Anywhere Mobile on an iPhone or iPad (US and Canada only). Otherwise it's Dragon Professional v16 on a Windows PC.
 
-If Apple's tool misbehaves, see our fixes for [Mac dictation that isn't working](/blog/mac-dictation-not-working). [Apple Dictation vs abble](/vs/apple-dictation) covers when the free tool is enough, and [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) is the full walkthrough. See [abble's pricing](/pricing), or [download abble](/#install). No account needed: it's {price} once, with a 7 day money back guarantee.
+If Apple's tool misbehaves, see our fixes for [Mac dictation that isn't working](/blog/mac-dictation-not-working).
 
 ## Sources
 

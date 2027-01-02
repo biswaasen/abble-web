@@ -2,7 +2,6 @@ import { Analytics } from '@vercel/analytics/next';
 import Nav from '@/components/layout/nav';
 import Footer from '@/components/layout/footer';
 import Track from '@/components/layout/track';
-import { paid, pricing } from '@/lib/pricing';
 import { SITE } from '@/lib/site';
 import { JsonLd, siteJsonLd } from '@/lib/seo';
 import './globals.css';
@@ -10,7 +9,7 @@ import './globals.css';
 export const metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "abble: Answer AI Agents and Dictate from Your Mac's Notch",
+    default: 'abble: hold fn and talk in any app on your Mac',
     template: '%s | abble',
   },
   description: SITE.description,
@@ -25,12 +24,9 @@ export const metadata = {
   },
 };
 
-export const viewport = { themeColor: '#0b7fe6' };
+export const viewport = { themeColor: '#fafafa' };
 
-export const revalidate = 600;
-
-export default async function RootLayout({ children }) {
-  const price = await pricing();
+export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
@@ -42,10 +38,10 @@ export default async function RootLayout({ children }) {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" />
       </head>
       <body>
-        <JsonLd data={siteJsonLd(price)} />
+        <JsonLd data={siteJsonLd} />
         <Nav />
         <main>{children}</main>
-        <Footer price={price} />
+        <Footer />
         <Track />
         <Analytics />
       </body>

@@ -14,7 +14,6 @@ export function ogImage({ kicker, title, cluster = 'rivals' }) {
     (
       <div style={{ width: '100%', height: '100%', display: 'flex', position: 'relative', background: '#3f86e0' }}>
         <img src={dataUri(ogBackground(cluster), 'image/jpeg')} width={1200} height={630} alt="" style={{ position: 'absolute', inset: 0 }} />
-        <img src={dataUri(pub('og', 'notch.png'), 'image/png')} width={444} height={57} alt="" style={{ position: 'absolute', top: 0, left: 378, borderRadius: '0 0 14px 14px' }} />
         <div
           style={{
             position: 'absolute', left: 56, right: 56, bottom: 56, display: 'flex', flexDirection: 'column', gap: 26,

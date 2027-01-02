@@ -1,36 +1,35 @@
 ---
 slug: offline-speech-to-text
 title: "Offline speech to text on a Mac: what works with no internet"
-description: "Which Mac speech to text tools work offline, from Apple Dictation to abble, Superwhisper and VoiceInk, what to set up first, and how to test it."
+description: "Which Mac speech to text tools work offline, from Apple Dictation to Superwhisper and VoiceInk, what to set up first, and how to test it."
 keyword: "offline speech to text"
 cluster: "apps"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "Can a Mac do speech to text without the internet?"
-    a: "Yes. Apple Dictation runs on the Mac for 48 languages and regions in macOS 27, once its speech model has downloaded. Apps like abble, Superwhisper, VoiceInk, MacWhisper and Spokenly can also turn speech into text on the Mac with no connection."
+    a: "Yes. Apple Dictation runs on the Mac for 48 languages and regions in macOS 27, once its speech model has downloaded. Apps like Superwhisper, VoiceInk, MacWhisper and Spokenly can also turn speech into text on the Mac with no connection."
   - q: "Does Wispr Flow work offline?"
     a: "No. Wispr Flow's own help centre says transcription needs an internet connection, because dictation is transcribed in the cloud."
   - q: "How do I know if Mac dictation is processed on my Mac?"
     a: "Turn Dictation on, open System Settings, choose Keyboard and read the text under Dictation. It tells you if your dictation is processed on your Mac. If your language isn't on Apple's list for dictation on the device, it needs a connection."
   - q: "What is the best free offline speech to text app for Mac?"
-    a: "Apple Dictation is free and comes with every Mac. For an app, Superwhisper's free plan includes unlimited dictation with local Whisper models, and Spokenly's free plan includes unlimited transcription on the device. abble is {price} once, with a 7 day money back guarantee, and it turns speech into text on the Mac, online or off."
+    a: "Apple Dictation is free and comes with every Mac. For an app, Superwhisper's free plan includes unlimited dictation with local Whisper models, and Spokenly's free plan includes unlimited transcription on the device."
   - q: "Can AI clean-up of filler words work offline?"
-    a: "Sometimes. VoiceInk Refine runs on the Mac with no API key or internet, on Apple silicon with at least 8 GB of memory. Superwhisper's AI formatting works offline only with its local S1-mini model in Message or Mail mode, and abble's AI clean up is planned."
+    a: "Sometimes. VoiceInk Refine runs on the Mac with no API key or internet, on Apple silicon with at least 8 GB of memory. Superwhisper's AI formatting works offline only with its local S1-mini model in Message or Mail mode."
 ---
 
 Say you're on a train with no signal and want to talk a quick note into your Mac. Whether that works has nothing to do with your microphone. It depends on where the speech model runs.
 
-Yes, offline speech to text works on a Mac. **Apple's Dictation runs on the Mac for 48 languages and regions in macOS 27**, and abble, Superwhisper, VoiceInk, MacWhisper and Spokenly can turn your voice into text with the Wi-Fi off. Wispr Flow and Word's Dictate can't, because both vendors say they need a connection. For a wider comparison, online and off, see [the best dictation software](/blog/best-dictation-software).
+Yes, offline speech to text works on a Mac. **Apple's Dictation runs on the Mac for 48 languages and regions in macOS 27**, and Superwhisper, VoiceInk, MacWhisper and Spokenly can turn your voice into text with the Wi-Fi off. Wispr Flow and Word's Dictate can't, because both vendors say they need a connection. For a wider comparison, online and off, see [the best dictation software](/blog/best-dictation-software).
 
-I'm building abble, one of the apps here, so keep that in mind when you reach its section. We checked every claim on the vendor's own pages on 11 December 2026.
+I'm building abble, a Mac app with dictation. It needs a connection, so it isn't on this list. We checked every claim on the vendor's own pages on 11 December 2026.
 
 ## What works with no connection
 
 | Tool | Offline? | What to know | Price |
 | --- | --- | --- | --- |
 | Apple Dictation | Yes, for 48 of 63 languages and regions | A speech model downloads first | Free |
-| abble (ours) | Yes, on the Mac | Runs on the Mac online or off, with Apple's engine as a backup | [{price} once](/pricing) |
 | Superwhisper | With a local model | Setup starts you on cloud models | Free; Pro from $8.49 a month |
 | VoiceInk | With a local model | Download a model, or use Apple Speech on macOS 26 | $25 once for one Mac |
 | MacWhisper | Yes | Built for transcribing files | Free; Pro €64 once |
@@ -53,33 +52,25 @@ To check your own Mac, go back to Keyboard in System Settings and read the text 
 
 It has limits. Dictation stops after 30 seconds of silence, listens for one language at a time, and Apple's guide doesn't describe a custom word list. Our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) covers setup in full.
 
-## abble runs on the Mac
-
-You hold fn, talk and let go, and the text is pasted into whatever app you're in. abble turns your speech into text on the Mac with an on-device speech model, online or off, and Apple's speech engine is its backup. So dictation works with the Wi-Fi off, and the audio never leaves your Mac.
-
-Your vocabulary list, learned words and dictation history stay on the Mac too. abble has no accounts, and its server keeps your purchase, never your text or audio. abble is {price} once, a one-time purchase with no subscription.
-
-abble needs macOS 26 or later on Apple silicon, and AI clean up of filler words is planned. You can [download abble](/#install) now. No account needed: it's {price} once, with a 7 day money back guarantee.
-
 ## Superwhisper and VoiceInk need a local model
 
 Superwhisper's free plan gives unlimited dictation with local Whisper models, and Superwhisper says nothing you dictate on that plan leaves your device. Its [docs](https://superwhisper.com/docs/get-started/introduction) say local voice models transcribe without a connection.
 
-Two things need setting up. Its [quickstart](https://superwhisper.com/docs/get-started/quickstart) creates your first mode with cloud models, so choose a local model if offline is the point. And AI formatting works offline only with its local S1-mini model in Message or Mail mode, while other AI processing needs the internet. Its [pricing page](https://superwhisper.com/pricing) adds that offline models run really well only on Apple silicon Macs. Pro is $8.49 a month, $84.99 a year or $249.99 once. More in [abble vs Superwhisper](/vs/superwhisper).
+Two things need setting up. Its [quickstart](https://superwhisper.com/docs/get-started/quickstart) creates your first mode with cloud models, so choose a local model if offline is the point. And AI formatting works offline only with its local S1-mini model in Message or Mail mode, while other AI processing needs the internet. Its [pricing page](https://superwhisper.com/pricing) adds that offline models run really well only on Apple silicon Macs. Pro is $8.49 a month, $84.99 a year or $249.99 once.
 
 VoiceInk's [docs](https://tryvoiceink.com/docs/local-models) say its local models transcribe on your Mac, your audio never leaves it, and they work offline. You pick from Parakeet (it suggests Parakeet Ultra for English), Whisper, Nemotron, Cohere Transcribe, SenseVoice, or Apple Speech, which needs macOS 26 and has nothing to download.
 
-Cleaning up text is where VoiceInk can go online. Its [privacy page](https://tryvoiceink.com/docs/privacy-and-data) says AI enhancement sends your transcript to the provider you choose. To stay local, use VoiceInk Refine or Ollama on your Mac. [Refine Mini](https://tryvoiceink.com/docs/voiceink-refine) needs Apple silicon, 8 GB of memory and a download of about 445 MB, and VoiceInk says it needs no API key or internet. VoiceInk needs macOS 15 or later and recommends cloud transcription on Intel Macs, so offline use is best on Apple silicon. See [abble vs VoiceInk](/vs/voiceink).
+Cleaning up text is where VoiceInk can go online. Its [privacy page](https://tryvoiceink.com/docs/privacy-and-data) says AI enhancement sends your transcript to the provider you choose. To stay local, use VoiceInk Refine or Ollama on your Mac. [Refine Mini](https://tryvoiceink.com/docs/voiceink-refine) needs Apple silicon, 8 GB of memory and a download of about 445 MB, and VoiceInk says it needs no API key or internet. VoiceInk needs macOS 15 or later and recommends cloud transcription on Intel Macs, so offline use is best on Apple silicon.
 
 ## MacWhisper and Spokenly
 
-[MacWhisper](/vs/macwhisper) is built for transcribing audio and video files. Drop in an interview or lecture and you get a transcript with timestamps, and [its site](https://www.macwhisper.com/) says all transcription runs on your device. It does dictation across the system too, and Pro is €64, paid once.
+Drop in an interview or lecture and you get a transcript with timestamps, and [its site](https://www.macwhisper.com/) says all transcription runs on your device. It does dictation across the system too, and Pro is €64, paid once.
 
 Spokenly's free plan gives unlimited transcription on the device with Whisper and Parakeet models, and it works offline. The Mac app needs macOS 13.3 or later and runs on Intel, though some newer features need Apple silicon.
 
 ## What needs a connection
 
-Wispr Flow is the clearest case. [Its help centre](https://docs.wisprflow.ai/articles/2772472373-what-is-flow) says transcription requires an internet connection, and that dictation is transcribed in the cloud. It's a good app with strong clean up, but it won't type on a plane. More in [abble vs Wispr Flow](/vs/wispr-flow).
+Wispr Flow is the clearest case. [Its help centre](https://docs.wisprflow.ai/articles/2772472373-what-is-flow) says transcription requires an internet connection, and that dictation is transcribed in the cloud. It's a good app with strong clean up, but it won't type on a plane.
 
 Microsoft says Word's Dictate needs a Microsoft 365 subscription and a reliable internet connection. Google says your browser runs the speech to text step in Google Docs voice typing and decides how your speech is processed, so don't count on it offline. Aqua Voice describes no offline mode, so plan on a connection.
 
@@ -100,7 +91,7 @@ An app can transcribe offline and still send something out, usually through text
 
 For short notes in a supported language, use Apple Dictation. For a free app with more control, use Superwhisper or Spokenly with a local model. To pay once, pick VoiceInk, which can also clean up text on the Mac with Refine. For recordings, use MacWhisper.
 
-If you want dictation that keeps working offline on a recent Apple silicon Mac, for {price} once, that's why I built abble. You can [download it](/#install) now, with a 7 day money back guarantee. For price, platforms and clean up across every major app, see [the best dictation software](/blog/best-dictation-software).
+For price, platforms and clean up across every major app, see [the best dictation software](/blog/best-dictation-software).
 
 ## Sources
 

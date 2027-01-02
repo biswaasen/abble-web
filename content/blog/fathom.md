@@ -5,7 +5,7 @@ description: "The best Fathom alternatives, with or without a bot in your call: 
 keyword: "fathom alternatives"
 cluster: "meetings"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "What is the best free alternative to Fathom?"
     a: "Fathom's own free plan is hard to beat, with unlimited recordings and transcripts. Of the alternatives, Fireflies' free plan lists unlimited transcription with limited AI summaries, Otter's gives 300 minutes a month, and Granola's keeps 30 days of meeting history. All checked on 11 December 2026."
@@ -21,7 +21,7 @@ Fathom's free plan is generous: unlimited recordings and transcripts, with AI su
 
 The best Fathom alternatives are Otter, Fireflies and Read if a bot joining the call is fine, and Granola and Jamie if you'd rather nothing joins. For how bot and botless note takers differ in general, start with our guide to [AI note takers that don't join your call](/blog/ai-note-taker).
 
-We checked every price and feature below on each vendor's own pages on 11 December 2026. We make abble, a Mac app that pings you when Claude Code needs you and lets you dictate into any app. It doesn't record meetings, so it isn't on this list.
+We checked every price and feature below on each vendor's own pages on 11 December 2026. I'm building abble, a Mac app that gives you quick reads of Claude's long answers and lets you dictate into any app, launching soon. It doesn't record meetings, so it isn't on this list.
 
 ## What Fathom gives you, and why people switch
 

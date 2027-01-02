@@ -6,7 +6,7 @@ description: "Whisper dictation works on a Mac with the right setup, at about 2 
 keyword: "whisper dictation"
 cluster: "silent"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "Can you use dictation while whispering?"
     a: "Yes. With the best cloud recognizers, normal whispers transcribe at about 2 to 9% word error rate. The usual failure is a voice detector dropping the whisper as silence, so use an app that records everything while you hold a key."
@@ -38,7 +38,7 @@ On a Mac, your whisper passes through three layers, and each was built for norma
 
 The first is your earbuds' firmware, which decides what counts as you talking. The second is macOS voice processing. Voice Isolation and automatic gain control are designed to clean up voices, and to them a whisper can look like noise. The third is the app's own voice detector. Many apps listen for speech to start and stop recording, or cut "silence" before sending audio to a server.
 
-Any one of them can delete a whisper. The third is the easiest to fix: hold a key while you talk. Then the app can send every bit of audio between pressing and releasing the key, without guessing whether it was speech. That's how abble works. You hold fn while you talk and let go when you're done.
+Any one of them can delete a whisper. The third is the easiest to fix: hold a key while you talk. Then the app can send every bit of audio between pressing and releasing the key, without guessing whether it was speech. That's how abble, the app we're making, works. You hold fn while you talk and let go when you're done.
 
 Take an example. You whisper "move the standup to Thursday" through AirPods into an app that waits for speech. The AirPods may decide you're silent. If they don't, macOS may treat the whisper as background noise. If it gets past both, the app's detector may still decide you never started. With a held key, at least the last of those can't happen.
 
@@ -68,7 +68,7 @@ These are the changes I'd make, starting with the one that matters most.
 
 Open models that run on your own machine lose far more to whispering than the best cloud services. Fine tuning fixes most of it: about 30 hours of paired whispered and normal speech took one Mandarin model from 18.93% to 4.53% character error rate. Until the models on your Mac are tuned like that, the best whisper accuracy usually comes from the cloud.
 
-abble turns dictation into text on your Mac, with an on-device speech model and Apple's speech engine as a backup, so your audio never leaves the Mac. We haven't measured either on whispers yet. It's one of the open questions in our research.
+abble turns speech into text with a Whisper model in the cloud. We haven't measured it on whispers yet. It's one of the open questions in our research.
 
 ## How private is a whisper?
 
@@ -83,8 +83,6 @@ So whispering is a good quiet mode today, but it isn't silent. For the silent en
 If you want to dictate quietly now, whisper close to a mic you control, into an app you hold a key to talk to. Then check the result on your own voice and accent before you trust it with anything long.
 
 Our own first experiment measures accuracy against whisper loudness: normal whispers, whispers inaudible at 1 m and whispers inaudible at 30 cm. We'll run them on AirPods Pro, the MacBook's mics with voice processing on and off, and a wired earbud, across several recognizers. If no common mic reaches about 10% WER at "inaudible at 1 m", the right feature is a whisper mode, not "silent dictation". The whole plan is in [silent speech without new hardware](/blog/silent-speech).
-
-Meanwhile, you can [hold fn and dictate into any app](/#install) with abble. No account needed: it's {price} once, with a 7 day money back guarantee.
 
 ## Sources
 

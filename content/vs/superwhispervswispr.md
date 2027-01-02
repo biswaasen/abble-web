@@ -5,7 +5,7 @@ description: "Superwhisper vs Wispr Flow, compared from each app's own pages on 
 keyword: "superwhisper vs wispr flow"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 rival: "Superwhisper and Wispr Flow"
 faqs:
   - q: "Is Superwhisper or Wispr Flow cheaper?"
@@ -22,7 +22,7 @@ Say you dictate on a train with patchy signal, or you'd rather your voice didn't
 
 Superwhisper is the better pick if you want offline dictation, your choice of speech model, or a licence you pay for once. Wispr Flow is the better pick if you want AI editing without choosing models or writing prompts, or admin tools for a team. Superwhisper Pro costs $8.49 a month, $84.99 a year or $249.99 once, and Wispr Flow Pro costs $15 a month, or $12 billed yearly.
 
-We make abble, a third Mac dictation app, so we compete with both, and we wrote this page. For a wider list, see our [guide to the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives). Here I've kept to facts from Superwhisper's and Wispr's own pages, read on 11 December 2026 and linked, and abble gets one short section at the end.
+We're making abble, a Mac app with dictation, so we'll compete with both, and we wrote this page. For a wider list, see our [guide to the best Wispr Flow alternatives for Mac](/blog/wispr-flow-alternatives). Here I've kept to facts from Superwhisper's and Wispr's own pages, read on 11 December 2026 and linked, and abble gets one short section at the end.
 
 ## Superwhisper and Wispr Flow side by side
 
@@ -88,11 +88,7 @@ So I'd choose Superwhisper if privacy, offline use or price matters most, or you
 
 ## Where abble fits
 
-abble is a dictation app for the Mac that lives in the MacBook's notch: hold fn, talk, let go. It costs {price} once, with no subscription, which is less than a year of either Pro plan and less than Superwhisper's lifetime licence (see [abble's pricing](/pricing)). It turns your dictation into text on the Mac with an on-device speech model, with Apple's speech engine as a backup, so you have no model to choose, it works offline, and your audio never leaves the Mac.
-
-One more thing sets it apart. Claude Code's questions and permission prompts drop from the notch, and you answer with a click or your voice.
-
-Where it falls short: it has no free plan, it needs macOS 26 on Apple silicon, its AI editing is still planned, and it works in one language at a time. You can [download it](/#install). No account needed: it's {price} once, with a 7 day money back guarantee. Compare it in detail in [abble vs Superwhisper](/vs/superwhisper) and [abble vs Wispr Flow](/vs/wispr-flow), or see the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives).
+abble is our Mac app, and it's launching soon. Hold fn in any app, talk and let go, and your words are typed where the cursor is, for as long as you hold the key, up to 10 minutes. It also gives you a short version of Claude's long answers and can read it aloud. It turns speech into text in the cloud, so it needs a connection, and it will need macOS 26 or later on Apple silicon.
 
 ## Sources
 

@@ -12,49 +12,30 @@ export function pageMeta({ title, description, path, type = 'website', noindex =
   };
 }
 
-export function siteJsonLd(price) {
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'Organization',
-        '@id': `${SITE.url}/#organization`,
-        name: SITE.name,
-        url: SITE.url,
-        email: SITE.email,
-        logo: `${SITE.url}/icon512.png`,
-        description: SITE.description,
-        founder: { '@type': 'Person', name: SITE.founder },
-      },
-      {
-        '@type': 'WebSite',
-        '@id': `${SITE.url}/#website`,
-        url: SITE.url,
-        name: SITE.name,
-        alternateName: ['abble for Mac'],
-        publisher: { '@id': `${SITE.url}/#organization` },
-        inLanguage: 'en',
-      },
-      {
-        '@type': 'SoftwareApplication',
-        '@id': `${SITE.url}/#app`,
-        name: 'abble',
-        applicationCategory: 'ProductivityApplication',
-        operatingSystem: 'macOS 26 or later',
-        description: SITE.description,
-        url: SITE.url,
-        image: `${SITE.url}/icon512.png`,
-        publisher: { '@id': `${SITE.url}/#organization` },
-        offers: {
-          '@type': 'Offer',
-          name: 'abble, one-time purchase',
-          price: price.replace(/[^\d.]/g, ''),
-          priceCurrency: 'USD',
-        },
-      },
-    ],
-  };
-}
+export const siteJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE.url}/#organization`,
+      name: SITE.name,
+      url: SITE.url,
+      email: SITE.email,
+      logo: `${SITE.url}/icon512.png`,
+      description: SITE.description,
+      founder: { '@type': 'Person', name: SITE.founder },
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE.url}/#website`,
+      url: SITE.url,
+      name: SITE.name,
+      alternateName: ['abble for Mac'],
+      publisher: { '@id': `${SITE.url}/#organization` },
+      inLanguage: 'en',
+    },
+  ],
+};
 
 export function faqJsonLd(faqs) {
   return {

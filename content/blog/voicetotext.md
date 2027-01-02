@@ -5,25 +5,25 @@ description: "The best voice to text apps for Mac, iPhone, Windows and Android, 
 keyword: "voice to text app"
 cluster: "apps"
 date: "2026-12-11"
-updated: "2026-12-23"
+updated: "2027-01-02"
 faqs:
   - q: "What is the best free voice to text app?"
     a: "The one that came with your device. Dictation on a Mac, iPhone or iPad, voice typing on Windows (press the Windows key and H) and Gboard voice typing on Android are all free. On a Mac, the free plans from Superwhisper and Spokenly add unlimited dictation with speech models that run on your computer."
   - q: "Is there a voice to text app that works offline?"
-    a: "Yes. Apple Dictation runs on the device for many languages on Mac and iPhone, and voice access on Windows 11 works without the internet once its language files are downloaded. On a Mac, abble, Superwhisper, VoiceInk, MacWhisper and Spokenly can all turn speech into text with no connection."
+    a: "Yes. Apple Dictation runs on the device for many languages on Mac and iPhone, and voice access on Windows 11 works without the internet once its language files are downloaded. On a Mac, Superwhisper, VoiceInk, MacWhisper and Spokenly can all turn speech into text with no connection."
   - q: "What is the best talk to text app for iPhone?"
     a: "For most people, the dictation in the iPhone keyboard. Apple says it runs on the iPhone in many languages with no internet needed. If you want the same app on your phone and your computer, Wispr Flow, Superwhisper, Spokenly and Aqua Voice all list iPhone apps."
   - q: "Which voice to text app works on Mac, iPhone and Windows?"
     a: "Wispr Flow, Superwhisper, Spokenly and Aqua Voice all list apps for Mac, Windows, iPhone and Android. Superwhisper's Pro licence covers all of them at once."
   - q: "Does abble work on iPhone or Windows?"
-    a: "No. abble is a Mac app and needs macOS 26 or later on Apple silicon. On other devices, use the dictation that comes with them or one of the apps in this guide that run everywhere."
+    a: "No. abble is a Mac app, launching soon, and needs macOS 26 or later on Apple silicon. On other devices, use the dictation that comes with them or one of the apps in this guide that run everywhere."
 ---
 
 Think about how much typing you do on a normal day. Slack on a laptop, texts on your phone, a document on another computer at home. You could talk through most of it.
 
-The best voice to text app is usually the one already on your device. Dictation on a Mac or iPhone, voice typing on Windows and Gboard on Android are free and fine for messages and notes. If you talk to your computer for hours a day, a dedicated app pays off. On a Mac my pick is abble, which we make, with Superwhisper, VoiceInk and Wispr Flow close behind. For one app across Mac, iPhone and Windows, look at Superwhisper or Wispr Flow. Desktop tools, including Dragon, get more room in [the best dictation software](/blog/best-dictation-software).
+The best voice to text app is usually the one already on your device. Dictation on a Mac or iPhone, voice typing on Windows and Gboard on Android are free and fine for messages and notes. If you talk to your computer for hours a day, a dedicated app pays off. On a Mac, look at Superwhisper, VoiceInk and Wispr Flow. For one app across Mac, iPhone and Windows, look at Superwhisper or Wispr Flow. Desktop tools, including Dragon, get more room in [the best dictation software](/blog/best-dictation-software).
 
-We read each vendor's pricing page, help centre and docs on 11 December 2026 and linked them below. We ran no accuracy test of our own, and I found no independent one covering all these apps, so try two or three with your own voice and jargon. Most have a free plan or a trial. abble is ours, so I say where the others are better.
+We read each vendor's pricing page, help centre and docs on 11 December 2026 and linked them below. We ran no accuracy test of our own, and I found no independent one covering all these apps, so try two or three with your own voice and jargon. Most have a free plan or a trial. We're making a Mac app too, abble, which isn't out yet.
 
 ## The apps side by side
 
@@ -33,7 +33,6 @@ We read each vendor's pricing page, help centre and docs on 11 December 2026 and
 | Windows voice typing | Windows 10 and 11 | Free | No |
 | Windows voice access | Windows 11 (22H2 or later) | Free | Yes, after a download |
 | Gboard voice typing | Android | Free | Not stated by Google |
-| abble (ours) | Mac, macOS 26 on Apple silicon | [{price} once](/pricing) | Yes, on the Mac |
 | Superwhisper | Mac, Windows, iPhone, Android | Free; Pro $8.49 a month, $84.99 a year or $249.99 once | Yes, with local models |
 | Wispr Flow | Mac, Windows, iPhone, Android | Free with a weekly limit; Pro $15 a month, or $12 a month yearly | No |
 | VoiceInk | Mac, plus a separate iPhone and iPad app | $25 to $159 once, for the Mac | Yes, with local models |
@@ -42,25 +41,23 @@ We read each vendor's pricing page, help centre and docs on 11 December 2026 and
 
 ## On a Mac
 
-abble lives in the MacBook's notch. Hold fn, talk, let go, and the text is pasted into whatever app you're in: Slack, Gmail, Notion, a code editor. It turns your speech into text on the Mac, with Apple's speech engine as a backup, so it works with no connection and the audio never leaves your Mac. It learns the names you fix, and keeps your dictation history local.
+abble is our Mac app, and it's launching soon. Hold fn in any app, talk and let go, and your words are typed where the cursor is, for as long as you hold the key, up to 10 minutes. It also gives you a short version of Claude's long answers and can read it aloud. It turns speech into text in the cloud, so it needs a connection, and it will need macOS 26 or later on Apple silicon.
 
-It also does something most dictation apps don't. Claude Code's questions, permission requests and plans drop from the notch as cards you answer with a click or by holding fn and speaking. Risky commands still need a click.
-
-It costs {price} once, with no subscription, and Claude Code in the notch is included. If your post about abble on X hits 1k views, you [get it all back](/refund#x). It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned. You can [download abble](/#install) now, with a 7 day money back guarantee.
+It's Mac only, needs macOS 26 on Apple silicon, and doesn't clean up filler words yet, though that's planned.
 
 If you dictate only now and then, Apple Dictation is already on your Mac. Turn it on under Keyboard in System Settings, then press the Microphone key or your shortcut. Apple listed 48 languages and regions with dictation on the device in macOS 27. It stops after 30 seconds of silence and listens for one language at a time. Our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) has every step.
 
-Superwhisper suits people who like control. Its free plan gives unlimited dictation with local Whisper models, custom vocabulary and text replacements, and Pro adds cloud models, AI modes, file transcription and meetings on macOS. More in [abble vs Superwhisper](/vs/superwhisper).
+Superwhisper suits people who like control. Its free plan gives unlimited dictation with local Whisper models, custom vocabulary and text replacements, and Pro adds cloud models, AI modes, file transcription and meetings on macOS.
 
-VoiceInk is for people who'd rather pay once: $25 for one Mac, up to $159 for ten, with lifetime updates. It's open source, runs local models offline, offers AI clean up and needs macOS 15 or later. See [abble vs VoiceInk](/vs/voiceink).
+VoiceInk is for people who'd rather pay once: $25 for one Mac, up to $159 for ten, with lifetime updates. It's open source, runs local models offline, offers AI clean up and needs macOS 15 or later.
 
-Wispr Flow is the best known cloud app. It removes filler words, copes when you correct yourself, matches its tone to the app you're in and claims more than 100 languages. [Its help centre](https://docs.wisprflow.ai/articles/2772472373-what-is-flow) says transcription needs an internet connection. See [abble vs Wispr Flow](/vs/wispr-flow).
+Wispr Flow is the best known cloud app. It removes filler words, copes when you correct yourself, matches its tone to the app you're in and claims more than 100 languages. [Its help centre](https://docs.wisprflow.ai/articles/2772472373-what-is-flow) says transcription needs an internet connection.
 
 ## On an iPhone
 
 For most people, the best talk to text app on an iPhone is the free one in the keyboard. Turn on Enable Dictation in Settings under General and Keyboard, then tap the microphone. [Apple says](https://support.apple.com/guide/iphone/dictate-text-iph2c0651d2/ios) dictation is processed on the iPhone in many languages with no internet needed. You can type and talk at the same time, and edit by saying "select" or "delete" followed by a phrase, or "undo".
 
-Wispr Flow, Superwhisper, Spokenly and Aqua Voice have iPhone apps too. VoiceInk sells a separate App Store app for iOS and iPadOS 17 or later, with speech models on the device or an optional cloud provider, and a VoiceInk Mac licence doesn't cover it. abble doesn't have an iPhone app.
+Wispr Flow, Superwhisper, Spokenly and Aqua Voice have iPhone apps too. VoiceInk sells a separate App Store app for iOS and iPadOS 17 or later, with speech models on the device or an optional cloud provider, and a VoiceInk Mac licence doesn't cover it.
 
 ## On Windows and Android
 
@@ -76,7 +73,7 @@ On Android, tap the microphone at the top of Gboard and talk. You can say "perio
 
 Say you write on a Mac at work, a Windows PC at home and an iPhone in between. The free route is the tool on each device: Dictation on the Mac and iPhone, voice typing or voice access on the PC. It costs nothing, but you learn three sets of habits.
 
-To learn one app instead, Superwhisper fits best. One Pro licence covers unlimited Macs and Windows PCs plus your iPhone and Android phone, so all three cost $84.99 a year, and the free plan already includes local dictation. Wispr Flow runs on all of them with AI clean up for $12 a month billed yearly, if you're happy for your audio to be processed in the cloud. Spokenly has a free plan that transcribes on the device and a Linux app too, and Aqua Voice adds an Edit Mode for changing selected text by voice. abble would only cover the Mac.
+To learn one app instead, Superwhisper fits best. One Pro licence covers unlimited Macs and Windows PCs plus your iPhone and Android phone, so all three cost $84.99 a year, and the free plan already includes local dictation. Wispr Flow runs on all of them with AI clean up for $12 a month billed yearly, if you're happy for your audio to be processed in the cloud. Spokenly has a free plan that transcribes on the device and a Linux app too, and Aqua Voice adds an Edit Mode for changing selected text by voice.
 
 ## What to check before you pick
 
@@ -86,7 +83,7 @@ Start with where your voice goes. Cloud apps send audio to a server, while local
 
 If you dictate now and then, use what each device came with, and on Windows turn on voice access if you need to work offline. For one app on your computer and phone, choose Superwhisper or Wispr Flow. On a Mac, if you hate subscriptions, VoiceInk is paid once.
 
-If you're on a recent Apple silicon Mac and want dictation and Claude Code in one app that works offline, that's what I'm building with abble. You can [download it](/#install) now. No account needed: it's {price} once, with a 7 day money back guarantee. For Word's Dictate, Dragon and other desktop tools, read the full roundup of [the best dictation software](/blog/best-dictation-software).
+For Word's Dictate, Dragon and other desktop tools, read the full roundup of [the best dictation software](/blog/best-dictation-software).
 
 ## Sources
 

@@ -1,11 +1,11 @@
 ---
 slug: claude-code-voice
 title: "How to talk to Claude Code with your voice"
-description: "Talk to Claude Code with your voice on a Mac: its own /voice dictation, macOS Dictation, and answering Claude's questions by voice from the notch."
+description: "Talk to Claude Code with your voice on a Mac: its own /voice dictation, macOS Dictation and dictation apps, with setup, limits and where your audio goes."
 keyword: "claude code voice"
 cluster: "agents"
 date: "2026-12-11"
-updated: "2026-12-23"
+updated: "2027-01-02"
 faqs:
   - q: "Does Claude Code have a voice mode?"
     a: "Yes. The Claude Code CLI has its own voice dictation: run /voice, then hold Space while you talk, or switch to tap mode with /voice tap. Your speech is transcribed into the prompt, and you can mix it with typing."
@@ -14,16 +14,16 @@ faqs:
   - q: "Does Claude Code voice dictation work offline?"
     a: "No. Claude Code streams your audio to Anthropic's servers for transcription, so it needs a connection. For speech that stays on your Mac, use macOS Dictation in a language Apple processes on the Mac, or a dictation app that runs locally."
   - q: "Can I answer Claude Code's permission prompts by voice?"
-    a: "Not with Claude Code's own /voice, which only fills in the prompt box. abble, our Mac app, shows Claude Code's questions, permission requests and plans as cards from the MacBook notch, and you can hold fn and say \"allow\". Risky commands still need a click."
+    a: "Not with Claude Code's own /voice, which only fills in the prompt box. A hook can answer a permission request for you, as Anthropic's hooks reference describes, but nothing in Claude Code itself listens for a spoken answer."
   - q: "What languages does Claude Code voice dictation support?"
     a: "Anthropic lists 20, including English, Spanish, French, German, Hindi, Japanese and Korean. Dictation follows Claude Code's language setting and falls back to English if your language isn't supported."
 ---
 
 Say you've asked Claude Code to fix a failing test, and gone to your browser while it works. Soon it wants to run a command. It asks, then waits, and you only find out when you switch back.
 
-That gap shapes how I think about Claude Code voice input. You can talk to Claude Code three ways today: its own `/voice` dictation, macOS Dictation, or a dictation app that types into any window. All three help you speak a prompt. None lets you answer Claude while it works, and that's what abble adds: **when Claude Code asks a question or wants permission, a card drops from the MacBook notch and you answer it by voice.**
+That gap shapes how I think about Claude Code voice input. You can talk to Claude Code three ways today: its own `/voice` dictation, macOS Dictation, or a dictation app that types into any window. All three help you speak a prompt. None lets you answer a permission prompt by voice, so you still go back to the window for those.
 
-I'm building abble, so it's ours, and I'll say plainly where it stops. Everything else comes from Anthropic's Claude Code docs and Apple's Dictation guide, checked on 11 December 2026.
+I'm building abble, a Mac app with dictation, so it's ours. Everything else comes from Anthropic's Claude Code docs and Apple's Dictation guide, checked on 11 December 2026.
 
 ## Two jobs for your voice
 
@@ -66,41 +66,35 @@ Anthropic's docs describe three moments when Claude Code waits for you. It asks 
 
 If you've switched away, you don't see any of it. Hooks are how other programs find out. A hook is a command or HTTP call that Claude Code runs on events such as `PermissionRequest`, `PreToolUse`, `Notification` and `Stop`.
 
-The docs say a `PermissionRequest` hook can return allow or deny, and a hook can supply answers to `AskUserQuestion`. Hooks live in settings files such as `~/.claude/settings.json`, and they're the door abble uses.
+The docs say a `PermissionRequest` hook can return allow or deny, and a hook can supply answers to `AskUserQuestion`. Hooks live in settings files such as `~/.claude/settings.json`.
 
-## How abble's notch cards work
+## Where abble fits
 
-abble lives in the MacBook's notch. Hold fn, talk and let go, and it types into any app. For the second job it listens to Claude Code's hooks.
+The other half of talking to Claude is reading what it says back, and its answers are often long. abble opens a short version of each answer by itself and can read it aloud. It doesn't answer Claude's questions for you.
 
-When Claude Code asks a question, wants permission or proposes a plan, a blue card drops from the notch over whatever you're doing. That works with Claude Code in Terminal, Grok Build (formerly Cursor) or VS Code. Click an answer, or hold fn and say it: "go ahead", "allow", or a longer instruction. When Claude finishes, a notice tells you to look back.
-
-One rule we didn't bend: risky commands like `rm -rf` or `sudo` need a click. A word said across the room shouldn't be enough to delete a folder.
-
-abble is Mac only, on macOS 26 or later with Apple silicon, and connects to Claude Code through its hooks. A Claude Code session in the Claude desktop app takes answers only in its own window, so there abble shows a notice pointing you back to it. Other agents can ask you in the notch once you [add abble to them as an MCP server](/support#agents). abble costs {price} once, with the Claude Code cards and dictation both included, no subscription and a 7 day money back guarantee; see [pricing](/pricing).
-
-Dictation runs on the Mac, with an on-device speech model and Apple's speech engine as a backup, so the audio never leaves your Mac and it works offline. The Claude Code cards stay on the Mac too.
+abble is our Mac app, and it's launching soon. Hold fn in any app, talk and let go, and your words are typed where the cursor is, for as long as you hold the key, up to 10 minutes. It also gives you a short version of Claude's long answers and can read it aloud. It turns speech into text in the cloud, so it needs a connection, and it will need macOS 26 or later on Apple silicon.
 
 ## An example, start to finish
 
-This is an example, not a recorded session. You hold fn and say: "Fix the failing login test. It broke after the token refresh change in the auth middleware. Don't touch the session code, and run the auth tests when you're done." That's 29 words, and Claude gets the goal, the likely cause, a limit and a finish line.
+This is an example, not a recorded session. You hold the key and say: "Fix the failing login test. It broke after the token refresh change in the auth middleware. Don't touch the session code, and run the auth tests when you're done." That's 29 words, and Claude gets the goal, the likely cause, a limit and a finish line.
 
-You switch to your browser. In plan mode, a card shows Claude's plan, and you hold fn and say "go ahead". Later a permission card asks to run the test suite, and you say "allow". Had it wanted to clear a build folder with `rm -rf`, that card would wait for your click.
+You switch to your browser. Later Claude asks to run the test suite, and waits until you're back to allow it. Then it finishes, and explains what it changed.
 
 ## Which one I'd use
 
-|  | Claude Code `/voice` | macOS Dictation | abble |
-|---|---|---|---|
-| Where it works | Claude Code CLI, VS Code extension | Any text field on the Mac | Any text field on the Mac |
-| Where audio goes | Anthropic's servers | On the Mac, many languages | On the Mac |
-| Answers Claude's questions | No | No | Yes, from the notch |
-| Needs | A Claude.ai account | Nothing extra | macOS 26, Apple silicon |
-| Cost | Included, not counted against usage | Free | [{price} once](/pricing) |
+|  | Claude Code `/voice` | macOS Dictation |
+|---|---|---|
+| Where it works | Claude Code CLI, VS Code extension | Any text field on the Mac |
+| Where audio goes | Anthropic's servers | On the Mac, many languages |
+| Answers permission prompts | No | No |
+| Needs | A Claude.ai account | Nothing extra |
+| Cost | Included, not counted against usage | Free |
 
-Only `/voice` runs on Linux and Windows, so start there if that's your system, or if you only want to speak prompts. If you want your speech to stay on your Mac, use macOS Dictation or an app that runs on the device. If you run long sessions and switch away while Claude works, the notch cards save you the trips back.
+Only `/voice` runs on Linux and Windows, so start there if that's your system, or if you only want to speak prompts. If you want your speech to stay on your Mac, use macOS Dictation or an app that runs on the device.
 
 Whichever you pick, say the goal first. Read the transcript before you press Enter, since file names and libraries are where any speech engine slips, and leave auto send off until you trust it. And read every command before you allow it.
 
-For the wider picture, see [voice coding in 2027](/blog/voice-coding). To try the notch cards, [download abble](/#install). No account needed: it's {price} once, with a 7 day money back guarantee.
+For the wider picture, see [voice coding in 2027](/blog/voice-coding).
 
 ## Sources
 

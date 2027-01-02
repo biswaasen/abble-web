@@ -12,7 +12,7 @@ finish() {
 }
 
 install() {
-  latest=https://abble.abbleapp.workers.dev/version.json
+  latest=https://abble.abbleapp.workers.dev/new.json
   app=/Applications/abble.app
   running='^/([^ ]| [^-/])*/Contents/MacOS/abble$'
 
@@ -27,9 +27,9 @@ install() {
   trap 'exit 1' HUP INT TERM
 
   say "downloading abble"
-  curl -fsSL "$latest" -o "$tmp/version.json" || stop "couldn't reach abble. check your internet and try again."
-  url=$(plutil -extract url raw -o - "$tmp/version.json")
-  sum=$(plutil -extract sha256 raw -o - "$tmp/version.json")
+  curl -fsSL "$latest" -o "$tmp/new.json" || stop "couldn't reach abble. check your internet and try again."
+  url=$(plutil -extract url raw -o - "$tmp/new.json")
+  sum=$(plutil -extract sha256 raw -o - "$tmp/new.json")
   curl -fL --progress-bar "$url" -o "$tmp/abble.zip" || stop "the download stopped. try again."
   printf '%s  %s\n' "$sum" "$tmp/abble.zip" | shasum -a 256 -c - >/dev/null 2>&1 || stop "the download didn't match. nothing was installed. try again."
   ditto -xk "$tmp/abble.zip" "$tmp/new"
@@ -47,10 +47,8 @@ install() {
   fi
   mv "$side/new.app" "$app" || stop "couldn't add abble to Applications. try again."
 
-  say "connecting your agents"
-  "$app/Contents/MacOS/abble" connect </dev/null || true
   open "$app"
-  say "done. abble is in your notch."
+  say "done. abble is open. paste your groq key to start: you get one at https://console.groq.com/keys"
 }
 
 install

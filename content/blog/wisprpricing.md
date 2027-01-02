@@ -1,11 +1,11 @@
 ---
 slug: wispr-flow-pricing
-title: "Wispr Flow pricing in 2027, and a {price} one-time alternative"
-description: "What Wispr Flow costs in 2027, plan by plan, from its own pricing page and help centre, and how abble, at {price} once with no subscription, compares on a Mac."
+title: "Wispr Flow pricing in 2027, plan by plan"
+description: "What Wispr Flow costs in 2027, plan by plan, from its own pricing page and help centre: the free plan, Pro monthly and yearly, teams and students."
 keyword: "wispr flow pricing"
 cluster: "rivals"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "Is Wispr Flow free?"
     a: "Yes. Wispr Flow has a free plan that needs no credit card and comes with a weekly word allowance. Wispr doesn't publish the number, and its help centre says the allowance differs by platform and account."
@@ -23,7 +23,7 @@ Say you've been on Wispr Flow's free plan for a while, and one Thursday it start
 
 So what does upgrading cost? Wispr Flow pricing comes down to four plans: Free ($0), Pro (**$15 a month, or $12 a month billed yearly**), Growth ($23 or $33 per seat a month, or $18 or $26 billed yearly) and Enterprise (custom pricing). The free plan has a weekly word limit, but Wispr no longer prints the number on its [pricing page](https://wisprflow.ai/pricing).
 
-If you're comparing several apps, our [roundup of the best Wispr Flow alternatives](/blog/wispr-flow-alternatives) covers the field. I'm building abble, a rival Mac dictation app, so here I kept to Wispr's own pricing page and help centre, read on 11 December 2026, and linked each one. abble's price is at the end.
+If you're comparing several apps, our [roundup of the best Wispr Flow alternatives](/blog/wispr-flow-alternatives) covers the field. I'm building abble, a Mac app with dictation that launches soon, so here I kept to Wispr's own pricing page and help centre, read on 11 December 2026, and linked each one.
 
 ## Every Wispr Flow plan
 
@@ -69,21 +69,9 @@ Wispr Flow is a good product, and Pro makes sense if you dictate a lot. It can r
 
 I'd weigh two things before paying. The first is cost: $144 a year per person is a lot for typing with your voice. The second is that Wispr's help centre says [transcription requires an internet connection](https://docs.wisprflow.ai/articles/2772472373-what-is-flow), so it won't type on a plane or when your Wi-Fi drops.
 
-## abble, a {price} one-time alternative
-
-abble is the Mac dictation app we're building. It lives in the MacBook's notch: you hold fn, talk and let go, and the text is pasted into whatever app you're in. Speech is turned into text on your Mac, by an on-device speech model with Apple's own engine as a backup, so it works offline and your audio never leaves the Mac. I built it that way because needing a connection is one of the two things I'd hold against Wispr. The other is price.
-
-abble costs {price}, once, with a 7 day money back guarantee. It's a one-time purchase with no subscription, yours to keep with every 1.x update, and it includes Claude Code cards in the notch. If your post about abble on X hits 1k views, you [get it all back](/refund#x).
-
-[abble's pricing](/pricing) has the details. Over a year, the gap is $144 for Wispr Flow Pro billed yearly against {price} for abble, paid once.
-
-abble gives up some things for that price. There's no free trial, but there's a 7 day money back guarantee. It's Mac only and needs macOS 26 on Apple silicon. It doesn't clean up ums and false starts yet, though that's planned. It works in one language at a time.
-
 ## What I'd do
 
-If you only dictate now and then, start on a free plan and see if you hit the weekly limit before paying anyone. If you dictate for hours on Windows or your phone, Wispr Pro billed yearly is the plan to buy, and students should claim the 50% off. If you're on a recent Mac and mostly want your words typed, offline, abble costs {price} once instead of $144 a year, and you can [download it](/#install), with a 7 day money back guarantee.
-
-For a feature by feature look, read our [abble vs Wispr Flow comparison](/vs/wispr-flow), or go back to the [full list of Wispr Flow alternatives](/blog/wispr-flow-alternatives) to see other apps and their prices.
+If you only dictate now and then, start on a free plan and see if you hit the weekly limit before paying anyone. If you dictate for hours on Windows or your phone, Wispr Pro billed yearly is the plan to buy, and students should claim the 50% off.
 
 ## Sources
 

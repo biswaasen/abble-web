@@ -5,7 +5,7 @@ description: "How to set up Hindi voice typing on a Mac with Apple Dictation, wh
 keyword: "hindi voice typing"
 cluster: "india"
 date: "2026-12-11"
-updated: "2026-12-15"
+updated: "2027-01-02"
 faqs:
   - q: "Does Mac dictation support Hindi?"
     a: "Yes. Apple's macOS feature availability page lists Hindi (India) for Dictation. It isn't on Apple's list of languages processed on the Mac itself, so Hindi dictation is sent to Apple and needs an internet connection."
@@ -16,7 +16,7 @@ faqs:
   - q: "Is Hindi dictation on a Mac private?"
     a: "Apple says that unless your device shows dictation is processed on the device, what you say is sent to and processed by Apple. Its privacy page says your audio isn't stored unless you opt in to Improve Siri and Dictation, and requests are tied to a random identifier rather than your Apple Account."
   - q: "Does abble support Hindi?"
-    a: "Not in a way we can promise yet. We haven't confirmed Hindi in abble. It turns speech into text on the Mac, and its backup, Apple's speech engine, doesn't list Hindi for dictation on the Mac itself. For Hindi today, use Apple Dictation or Google Docs voice typing."
+    a: "Not in a way we can promise yet. abble isn't out, and we haven't measured how well it hears Hindi. For Hindi today, use Apple Dictation or Google Docs voice typing."
 ---
 
 Say you're replying to a family group in Hindi from your Mac. Typing Devanagari on an English keyboard is slow, so you wonder if you could just say it instead.
@@ -25,7 +25,7 @@ You can. **Your Mac already does Hindi voice typing** through Apple Dictation, w
 
 ## How I checked
 
-I read Apple's Dictation guide, its macOS feature availability page and its Siri and Dictation privacy page, plus Google's help pages for Docs and Gboard, on 11 December 2026. I haven't tested Hindi accuracy for this post, so nothing here is a claim about how well any of these understands you. abble is our app, and I'll be plain about where it stands for Hindi further down.
+I read Apple's Dictation guide, its macOS feature availability page and its Siri and Dictation privacy page, plus Google's help pages for Docs and Gboard, on 11 December 2026. I haven't tested Hindi accuracy for this post, so nothing here is a claim about how well any of these understands you. abble is our app, and I say where it stands for Hindi further down.
 
 ## How to add Hindi to Dictation on a Mac
 
@@ -66,11 +66,9 @@ The clearest Hindi mention is [Rambler](https://support.google.com/gboard/answer
 
 ## Where abble stands for Hindi
 
-abble is a Mac app we make. You hold fn, talk and let go, and the text goes into whatever app you're in. abble turns your speech into text on the Mac, with an on-device speech model and Apple's speech engine as a backup, so the audio never leaves your Mac.
+abble is our Mac app, and it's launching soon. Hold fn in any app, talk and let go, and your words are typed where the cursor is, for as long as you hold the key, up to 10 minutes. It also gives you a short version of Claude's long answers and can read it aloud. It turns speech into text in the cloud, so it needs a connection, and it will need macOS 26 or later on Apple silicon.
 
-We haven't confirmed that Hindi works in abble, and its backup, Apple's engine, doesn't list Hindi among the languages it processes on the Mac. So I won't promise it. If Hindi is the language you dictate in today, use Apple Dictation or Google Docs voice typing.
-
-If you're weighing Apple's free tool against an app more generally, we cover that in [Apple Dictation vs abble](/vs/apple-dictation).
+We haven't measured how well it hears Hindi, so I won't promise it. If Hindi is the language you dictate in today, use Apple Dictation or Google Docs voice typing.
 
 ## An example: a Hindi note from your Mac
 
@@ -86,7 +84,7 @@ For Hindi on a Mac today, I'd use Apple Dictation. It comes with macOS, it works
 
 If you also use a Windows PC, [Microsoft lists Hindi](https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f) for voice typing in Windows 11, with Hindi commands and punctuation. Press Windows key + H to start. For more free options in any language, see [free speech to text apps that are actually good](/blog/free-speech-to-text-apps).
 
-For Dictation beyond Hindi, from shortcuts to commands, our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) covers it. And if you want abble for English dictation or Claude Code, you can [download it](/#install). No account needed: it's {price} once, with a 7 day money back guarantee.
+For Dictation beyond Hindi, from shortcuts to commands, our guide on [how to use dictation on a Mac](/blog/how-to-use-dictation-on-mac) covers it.
 
 ## Sources
 

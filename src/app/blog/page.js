@@ -8,12 +8,12 @@ import { JsonLd, breadcrumbJsonLd, pageMeta } from '@/lib/seo';
 export const metadata = pageMeta({
   title: 'The abble Blog: Dictation, Speech to Text and Voice on Mac',
   description:
-    'Guides to dictation and speech to text on a Mac, fair comparisons of Wispr Flow, Superwhisper and other apps, talking to your AI agents, and our silent speech research.',
+    'Guides to dictation and speech to text on a Mac, fair comparisons of Wispr Flow, Superwhisper and other apps, talking to AI agents, and our silent speech research.',
   path: '/blog',
 });
 
 export default async function Blog() {
-  const posts = [...(await getAll('blog')), ...(await getAll('vs'))];
+  const posts = [...getAll('blog'), ...getAll('vs')];
   const featured = posts.find((p) => p.featured) || posts[0];
   const groups = Object.entries(CLUSTERS)
     .map(([key, name]) => ({ key, name, posts: posts.filter((p) => p.cluster === key && p !== featured) }))
